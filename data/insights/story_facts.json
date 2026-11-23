@@ -6,13 +6,13 @@
    "unit": "open roles",
    "size": {
     "metric": "Anthropic open roles",
-    "week": "2026-11-09",
-    "value": 676.0
+    "week": "2026-11-16",
+    "value": 661.0
    },
-   "postings_analysed": 661,
-   "change_6m_pct": 62,
-   "forecast_next_8_weeks_pct": 0,
-   "technical_share_pct": 39,
+   "postings_analysed": 634,
+   "change_6m_pct": 69,
+   "forecast_next_8_weeks_pct": -3,
+   "technical_share_pct": 40,
    "pay_mid_usd": 402500.0,
    "top_roles": [
     [
@@ -21,48 +21,48 @@
     ],
     [
      "Software Engineering",
-     11
+     12
     ],
     [
      "Finance, Legal & People",
-     10
+     9
     ]
    ],
    "distinctive_skills": [
     [
      "AI Safety",
-     4.5
+     4.4
     ],
     [
      "AWS",
-     3.7
+     3.9
+    ],
+    [
+     "Audit & SOX",
+     3.3
     ],
     [
      "Security Compliance (SOC 2, ISO, FedRAMP)",
-     3.1
-    ],
-    [
-     "Reinforcement Learning",
      3.1
     ]
    ],
    "top_hubs": [
     [
      "San Francisco",
-     61
+     59
     ],
     [
-     "Remote",
+     "London",
      7
     ],
     [
      "New York",
-     6
+     7
     ]
    ],
    "nearest_peer": [
     "OpenAI",
-    0.998
+    0.9979
    ],
    "recent_models": [
     [
@@ -99,13 +99,13 @@
     {
      "event": "Series H: $65B at $965B post-money valuation",
      "date": "2026-05-28",
-     "open_roles_change_26w_after": 308
+     "open_roles_change_26w_after": 293
     }
    ]
   },
   "claims": [
    {
-    "key_fact": "95 → 197 new roles per 13 weeks (2.1×)",
+    "key_fact": "118 → 169 new roles per 13 weeks (1.4×)",
     "concentrated_in": [
      "San Francisco",
      "New York"
@@ -114,12 +114,12 @@
     "label": "Scaling the sales machine",
     "reading": "A growing sales force means the company is chasing revenue in new segments or regions.",
     "confidence": "likely",
-    "open_roles": 153,
-    "share_of_open": 0.231,
-    "lift_vs_peers": 1.43,
-    "new_13w": 197,
-    "prior_13w": 95,
-    "growth": 2.07,
+    "open_roles": 150,
+    "share_of_open": 0.237,
+    "lift_vs_peers": 1.46,
+    "new_13w": 169,
+    "prior_13w": 118,
+    "growth": 1.43,
     "cities": [
      [
       "San Francisco",
@@ -127,7 +127,7 @@
      ],
      [
       "New York",
-      76
+      78
      ],
      [
       "Seattle",
@@ -136,34 +136,33 @@
     ],
     "examples": [
      "Enterprise Account Executive, DoW/IC",
-     "Enterprise Account Executive - DNB",
-     "Enterprise Account Executive - Semiconductors",
-     "Enterprise Account Executive"
+     "Enterprise Account Executive, Digital Native Business - Munich",
+     "Enterprise Account Executive",
+     "Enterprise Account Executive, Enterprise Account Executive, Hedge Funds & Quantitative Trading"
     ],
     "corroboration": [],
     "signal": [
-     "153 open roles (23% of Anthropic's open postings)",
-     "1.4× the share at the other three companies",
-     "197 new in the last 13 weeks vs 95 in the 13 weeks before"
+     "150 open roles (24% of Anthropic's open postings)",
+     "1.5× the share at the other three companies",
+     "169 new in the last 13 weeks vs 118 in the 13 weeks before"
     ],
-    "strength": 452.51
+    "strength": 312.59
    },
    {
-    "key_fact": "7 → 24 new roles per 13 weeks (3.4×)",
+    "key_fact": "12 → 19 new roles per 13 weeks (1.6×)",
     "concentrated_in": [
-     "Washington",
-     "San Francisco"
+     "Washington"
     ],
     "id": "government",
     "label": "Selling to government and defense",
     "reading": "Security-clearance and public-sector roles point to contracts with government and defense customers, which need cleared staff on site.",
     "confidence": "likely",
-    "open_roles": 26,
-    "share_of_open": 0.039,
-    "lift_vs_peers": 3.41,
-    "new_13w": 24,
-    "prior_13w": 7,
-    "growth": 3.43,
+    "open_roles": 24,
+    "share_of_open": 0.038,
+    "lift_vs_peers": 3.53,
+    "new_13w": 19,
+    "prior_13w": 12,
+    "growth": 1.58,
     "cities": [
      [
       "Washington",
@@ -171,29 +170,29 @@
      ],
      [
       "San Francisco",
-      6
+      3
      ],
      [
       "New York",
-      4
+      2
      ]
     ],
     "examples": [
      "Enterprise Account Executive, Federal Partners Sales",
      "Enterprise Account Executive, Federal Civilian Sales",
-     "Enterprise Account Executive, Public Sector, DACH",
-     "Applied AI Architect, Public Sector"
+     "Enterprise Account Executive, Public Sector",
+     "Applied AI Architect, Public Sector (State & Local Government)"
     ],
     "corroboration": [],
     "signal": [
-     "26 open roles (4% of Anthropic's open postings)",
-     "3.4× the share at the other three companies",
-     "24 new in the last 13 weeks vs 7 in the 13 weeks before"
+     "24 open roles (4% of Anthropic's open postings)",
+     "3.5× the share at the other three companies",
+     "19 new in the last 13 weeks vs 12 in the 13 weeks before"
     ],
-    "strength": 425.25
+    "strength": 214.73
    },
    {
-    "key_fact": "46 → 65 new roles per 13 weeks (1.4×)",
+    "key_fact": "55 open roles, 3.8× the share at peers",
     "concentrated_in": [
      "San Francisco",
      "New York",
@@ -203,42 +202,42 @@
     "label": "Investing in safety and policy",
     "reading": "Safety, alignment and policy roles show how much the company invests in governing its models.",
     "confidence": "likely",
-    "open_roles": 62,
-    "share_of_open": 0.094,
-    "lift_vs_peers": 4.36,
-    "new_13w": 65,
-    "prior_13w": 46,
-    "growth": 1.41,
+    "open_roles": 55,
+    "share_of_open": 0.087,
+    "lift_vs_peers": 3.77,
+    "new_13w": 55,
+    "prior_13w": 57,
+    "growth": 0.96,
     "cities": [
      [
       "San Francisco",
-      48
+      43
      ],
      [
       "New York",
-      30
+      28
      ],
      [
       "Washington",
-      18
+      15
      ]
     ],
     "examples": [
      "Staff+ Software Engineer, Safeguards",
      "Staff+ Software Engineer, Account Abuse",
      "Staff+ Software Engineer, Safeguards Infrastructure",
-     "Staff+ Software Engineer, Safeguards Data"
+     "Staff+ Software Engineer, Safeguards Human Review Tooling"
     ],
     "corroboration": [],
     "signal": [
-     "62 open roles (9% of Anthropic's open postings)",
-     "4.4× the share at the other three companies",
-     "65 new in the last 13 weeks vs 46 in the 13 weeks before"
+     "55 open roles (9% of Anthropic's open postings)",
+     "3.8× the share at the other three companies",
+     "55 new in the last 13 weeks vs 57 in the 13 weeks before"
     ],
-    "strength": 350.43
+    "strength": 199.88
    },
    {
-    "key_fact": "5 → 26 new roles per 13 weeks (5.2×)",
+    "key_fact": "7 → 20 new roles per 13 weeks (2.9×)",
     "concentrated_in": [
      "San Francisco",
      "New York"
@@ -247,16 +246,16 @@
     "label": "Building its own data centers",
     "reading": "Power, cooling, construction and site roles mean the company is building or running its own compute sites instead of only renting cloud capacity.",
     "confidence": "likely",
-    "open_roles": 19,
-    "share_of_open": 0.029,
-    "lift_vs_peers": 1.86,
-    "new_13w": 26,
-    "prior_13w": 5,
-    "growth": 5.2,
+    "open_roles": 15,
+    "share_of_open": 0.024,
+    "lift_vs_peers": 1.31,
+    "new_13w": 20,
+    "prior_13w": 7,
+    "growth": 2.86,
     "cities": [
      [
       "San Francisco",
-      6
+      5
      ],
      [
       "New York",
@@ -275,11 +274,11 @@
     ],
     "corroboration": [],
     "signal": [
-     "19 open roles (3% of Anthropic's open postings)",
-     "1.9× the share at the other three companies",
-     "26 new in the last 13 weeks vs 5 in the 13 weeks before"
+     "15 open roles (2% of Anthropic's open postings)",
+     "1.3× the share at the other three companies",
+     "20 new in the last 13 weeks vs 7 in the 13 weeks before"
     ],
-    "strength": 169.91
+    "strength": 89.86
    }
   ],
   "expansions": [
@@ -349,7 +348,7 @@
     "event": null,
     "source": null,
     "examples": [
-     "Community Engagement Manager, Data Centers (Texas)",
+     "Community Engagement Manager, Data Centers (West Texas)",
      "Head of State and Local Government Sales"
     ]
    },
@@ -415,11 +414,11 @@
    "unit": "open roles",
    "size": {
     "metric": "OpenAI open roles",
-    "week": "2026-11-09",
-    "value": 813.0
+    "week": "2026-11-16",
+    "value": 838.0
    },
-   "postings_analysed": 839,
-   "change_6m_pct": 23,
+   "postings_analysed": 852,
+   "change_6m_pct": 24,
    "forecast_next_8_weeks_pct": 5,
    "technical_share_pct": 48,
    "pay_mid_usd": 355500.0,
@@ -440,11 +439,11 @@
    "distinctive_skills": [
     [
      "LLM APIs",
-     4.7
+     4.4
     ],
     [
      "Causal Inference & Experimentation",
-     4.2
+     4.1
     ],
     [
      "Observability",
@@ -452,26 +451,26 @@
     ],
     [
      "Go-to-Market Strategy",
-     2.6
+     2.7
     ]
    ],
    "top_hubs": [
     [
      "San Francisco",
-     66
-    ],
-    [
-     "Singapore",
-     4
+     65
     ],
     [
      "New York",
+     5
+    ],
+    [
+     "Singapore",
      4
     ]
    ],
    "nearest_peer": [
     "Anthropic",
-    0.998
+    0.9979
    ],
    "recent_models": [
     [
@@ -494,19 +493,19 @@
     "change_pct": 127,
     "source": "EPO Open Patent Services (publications naming the company as applicant)",
     "recent_patent_titles": [
+     "System and method for providing structured terminal data to an ai model for automated software development",
+     "Isolation of automated software development with generative response engines using two different network interfaces",
+     "Repository code change proposal for automated software development by generative response engines",
+     "Agentic software development system using mirrored containerized environments",
      "Assisted debugging with generative response engine",
-     "Conditional inference-time policy enforcement system for generative ai models",
-     "Detecting vulnerabilities in code commits utilizing generative model agents",
-     "Remote control and monitoring of a locally executing generative agent",
-     "Obfuscating and mediating sensitive credentials for generative agent environments",
-     "Safety engine processing of generative response engine output"
+     "Conditional inference-time policy enforcement system for generative ai models"
     ]
    },
    "funding": []
   },
   "claims": [
    {
-    "key_fact": "221 open roles, 1.7× the share at peers",
+    "key_fact": "222 open roles, 1.7× the share at peers",
     "concentrated_in": [
      "San Francisco",
      "New York"
@@ -515,20 +514,20 @@
     "label": "Scaling the sales machine",
     "reading": "A growing sales force means the company is chasing revenue in new segments or regions.",
     "confidence": "confirmed",
-    "open_roles": 221,
-    "share_of_open": 0.263,
-    "lift_vs_peers": 1.72,
-    "new_13w": 239,
-    "prior_13w": 199,
-    "growth": 1.2,
+    "open_roles": 222,
+    "share_of_open": 0.261,
+    "lift_vs_peers": 1.69,
+    "new_13w": 258,
+    "prior_13w": 193,
+    "growth": 1.34,
     "cities": [
      [
       "San Francisco",
-      100
+      102
      ],
      [
       "New York",
-      54
+      66
      ],
      [
       "Tokyo",
@@ -536,10 +535,10 @@
      ]
     ],
     "examples": [
-     "Account Director, Digital Native New Business",
-     "Account Director, Life Sciences",
      "Account Director, Large Enterprise (FSI)",
-     "Account Director, Digital Natives"
+     "Account Director, Life Sciences",
+     "Account Director, Digital Natives",
+     "Account Director, Digital Native Large Enterprise"
     ],
     "corroboration": [
      {
@@ -562,14 +561,14 @@
      }
     ],
     "signal": [
-     "221 open roles (26% of OpenAI's open postings)",
+     "222 open roles (26% of OpenAI's open postings)",
      "1.7× the share at the other three companies",
-     "239 new in the last 13 weeks vs 199 in the 13 weeks before"
+     "258 new in the last 13 weeks vs 193 in the 13 weeks before"
     ],
-    "strength": 456.76
+    "strength": 502.68
    },
    {
-    "key_fact": "69 open roles, 13.7× the share at peers",
+    "key_fact": "57 → 87 new roles per 13 weeks (1.5×)",
     "concentrated_in": [
      "San Francisco",
      "New York"
@@ -578,20 +577,20 @@
     "label": "Monetising consumers",
     "reading": "Ads, growth and subscription roles mean the company is turning a large user base into revenue.",
     "confidence": "confirmed",
-    "open_roles": 69,
-    "share_of_open": 0.082,
-    "lift_vs_peers": 13.69,
-    "new_13w": 79,
-    "prior_13w": 59,
-    "growth": 1.34,
+    "open_roles": 66,
+    "share_of_open": 0.077,
+    "lift_vs_peers": 12.79,
+    "new_13w": 87,
+    "prior_13w": 57,
+    "growth": 1.53,
     "cities": [
      [
       "San Francisco",
-      51
+      50
      ],
      [
       "New York",
-      20
+      25
      ],
      [
       "Seattle",
@@ -600,8 +599,8 @@
     ],
     "examples": [
      "Software Engineer, Ad Formats",
-     "Software Engineer, Ads Integrity",
      "Software Engineer, Shop/Feed Ads",
+     "Software Engineer, Monetization Product & Platform",
      "Software Engineer, Monetization ML Infrastructure"
     ],
     "corroboration": [
@@ -625,14 +624,14 @@
      }
     ],
     "signal": [
-     "69 open roles (8% of OpenAI's open postings)",
-     "13.7× the share at the other three companies",
-     "79 new in the last 13 weeks vs 59 in the 13 weeks before"
+     "66 open roles (8% of OpenAI's open postings)",
+     "12.8× the share at the other three companies",
+     "87 new in the last 13 weeks vs 57 in the 13 weeks before"
     ],
-    "strength": 369.56
+    "strength": 402.95
    },
    {
-    "key_fact": "21 → 32 new roles per 13 weeks (1.5×)",
+    "key_fact": "38 open roles, 7.1× the share at peers",
     "concentrated_in": [
      "San Francisco"
     ],
@@ -640,42 +639,42 @@
     "label": "Building hardware devices",
     "reading": "Hardware, manufacturing and supply-chain roles suggest a physical product in development.",
     "confidence": "likely",
-    "open_roles": 36,
-    "share_of_open": 0.043,
-    "lift_vs_peers": 5.67,
-    "new_13w": 32,
-    "prior_13w": 21,
-    "growth": 1.52,
+    "open_roles": 38,
+    "share_of_open": 0.045,
+    "lift_vs_peers": 7.07,
+    "new_13w": 31,
+    "prior_13w": 24,
+    "growth": 1.29,
     "cities": [
      [
       "San Francisco",
       28
      ],
      [
-      "Tokyo",
-      1
+      "Seattle",
+      2
      ],
      [
-      "Seattle",
+      "Tokyo",
       1
      ]
     ],
     "examples": [
      "Software Engineer, Private Computing",
-     "Software Engineer, HSM Infrastructure Security, Consumer Devices",
      "Software Engineer, Manufacturing Infrastructure",
-     "Firmware Engineer, Robotics"
+     "Software Engineer, HSM Infrastructure Security, Consumer Devices",
+     "Manufacturing Quality Engineer, Data Center Equipment"
     ],
     "corroboration": [],
     "signal": [
-     "36 open roles (4% of OpenAI's open postings)",
-     "5.7× the share at the other three companies",
-     "32 new in the last 13 weeks vs 21 in the 13 weeks before"
+     "38 open roles (4% of OpenAI's open postings)",
+     "7.1× the share at the other three companies",
+     "31 new in the last 13 weeks vs 24 in the 13 weeks before"
     ],
-    "strength": 351.09
+    "strength": 314.13
    },
    {
-    "key_fact": "58 → 99 new roles per 13 weeks (1.7×)",
+    "key_fact": "57 → 101 new roles per 13 weeks (1.8×)",
     "concentrated_in": [
      "San Francisco",
      "New York"
@@ -684,33 +683,39 @@
     "label": "Deploying inside large enterprises",
     "reading": "Engineers who work at customer sites mean the product is being rolled out inside large organisations, not only sold self-serve.",
     "confidence": "confirmed",
-    "open_roles": 103,
-    "share_of_open": 0.123,
-    "lift_vs_peers": 1.58,
-    "new_13w": 99,
-    "prior_13w": 58,
-    "growth": 1.71,
+    "open_roles": 102,
+    "share_of_open": 0.12,
+    "lift_vs_peers": 1.53,
+    "new_13w": 101,
+    "prior_13w": 57,
+    "growth": 1.77,
     "cities": [
      [
       "San Francisco",
-      37
+      33
      ],
      [
       "New York",
-      24
+      23
      ],
      [
-      "Munich",
-      9
+      "London",
+      11
      ]
     ],
     "examples": [
      "Applied AI Engineer, Enterprise",
      "Applied AI Engineer, Codex",
      "Applied AI Engineer",
-     "Applied AI Engineer, Enterprise - EDU"
+     "Applied AI Engineer, Digital Natives"
     ],
     "corroboration": [
+     {
+      "date": "2026-11-19",
+      "title": "Deploying Daybreak Red",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "source": "OpenAI newsroom"
+     },
      {
       "date": "2026-11-18",
       "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
@@ -722,28 +727,22 @@
       "title": "Managing frontier AI risk: From training to deployment",
       "url": "https://openai.com/index/managing-frontier-ai-risk",
       "source": "OpenAI newsroom"
-     },
-     {
-      "date": "2026-11-16",
-      "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-      "url": "https://openai.com/index/lvmh-media-division-partnership",
-      "source": "OpenAI newsroom"
      }
     ],
     "signal": [
-     "103 open roles (12% of OpenAI's open postings)",
-     "1.6× the share at the other three companies",
-     "99 new in the last 13 weeks vs 58 in the 13 weeks before"
+     "102 open roles (12% of OpenAI's open postings)",
+     "1.5× the share at the other three companies",
+     "101 new in the last 13 weeks vs 57 in the 13 weeks before"
     ],
-    "strength": 277.31
+    "strength": 277.43
    }
   ],
   "expansions": [
    {
-    "summary": "Vancouver: looks like a sales office (1 postings, first 2026-11-16; no announcement yet)",
+    "summary": "Vancouver: looks like a sales office (1 postings, first 2026-11-11; no announcement yet)",
     "city": "Vancouver",
     "country": "CA",
-    "first_posting": "2026-11-16",
+    "first_posting": "2026-11-11",
     "status": "watch",
     "postings": 1,
     "kind": "sales office",
@@ -800,60 +799,6 @@
     "source": null,
     "examples": [
      "Incident Commander, Detection & Response - APAC"
-    ]
-   },
-   {
-    "summary": "Berlin: looks like a sales office (3 postings, first 2026-06-23; announced 52 days after the first posting)",
-    "city": "Berlin",
-    "country": "DE",
-    "first_posting": "2026-06-23",
-    "status": "hiring led",
-    "postings": 3,
-    "kind": "sales office",
-    "role_mix": [
-     [
-      "Sales & Go-to-Market",
-      2
-     ],
-     [
-      "Marketing & Communications",
-      1
-     ]
-    ],
-    "lead_days": 52,
-    "event": "Second German office announced by Sam Altman (Handelsblatt interview)",
-    "source": "https://invest-in.berlin/n/openai-picks-berlin-for-its-second-german-office/",
-    "examples": [
-     "Sales and Partnerships",
-     "Head of Community, EMEA",
-     "Account Director, Large Enterprise"
-    ]
-   },
-   {
-    "summary": "Stockholm: looks like a sales office (7 postings, first 2026-06-18; announced the same day)",
-    "city": "Stockholm",
-    "country": "SE",
-    "first_posting": "2026-06-18",
-    "status": "simultaneous",
-    "postings": 7,
-    "kind": "sales office",
-    "role_mix": [
-     [
-      "Sales & Go-to-Market",
-      6
-     ],
-     [
-      "Software Engineering",
-      1
-     ]
-    ],
-    "lead_days": 0,
-    "event": "First Nordic office announced (opening H2 2026)",
-    "source": "https://swedenherald.com/article/openai-to-open-its-first-nordic-office-in-stockholm-in-the-second-half-of-2026",
-    "examples": [
-     "Account Director, Digital Natives - Nordics",
-     "Account Director, Startups - Nordics",
-     "Account Director, Large Enterprise"
     ]
    },
    {
@@ -917,6 +862,68 @@
      "Technical Success - EMEA",
      "Forward Deployed Engineer - UAE"
     ]
+   },
+   {
+    "summary": "Berlin: looks like a sales office (4 postings, first 2026-05-07; announced 99 days after the first posting)",
+    "city": "Berlin",
+    "country": "DE",
+    "first_posting": "2026-05-07",
+    "status": "hiring led",
+    "postings": 4,
+    "kind": "sales office",
+    "role_mix": [
+     [
+      "Sales & Go-to-Market",
+      2
+     ],
+     [
+      "ML / AI Engineering",
+      1
+     ],
+     [
+      "Marketing & Communications",
+      1
+     ]
+    ],
+    "lead_days": 99,
+    "event": "Second German office announced by Sam Altman (Handelsblatt interview)",
+    "source": "https://invest-in.berlin/n/openai-picks-berlin-for-its-second-german-office/",
+    "examples": [
+     "Sales and Partnerships",
+     "Applied AI Engineer - Startups",
+     "Head of Community, EMEA"
+    ]
+   },
+   {
+    "summary": "Stockholm: looks like a sales office (8 postings, first 2026-05-07; announced 42 days after the first posting)",
+    "city": "Stockholm",
+    "country": "SE",
+    "first_posting": "2026-05-07",
+    "status": "hiring led",
+    "postings": 8,
+    "kind": "sales office",
+    "role_mix": [
+     [
+      "Sales & Go-to-Market",
+      6
+     ],
+     [
+      "ML / AI Engineering",
+      1
+     ],
+     [
+      "Software Engineering",
+      1
+     ]
+    ],
+    "lead_days": 42,
+    "event": "First Nordic office announced (opening H2 2026)",
+    "source": "https://swedenherald.com/article/openai-to-open-its-first-nordic-office-in-stockholm-in-the-second-half-of-2026",
+    "examples": [
+     "Account Director, Digital Natives - Nordics",
+     "Account Director, Startups - Nordics",
+     "Account Director, Large Enterprise"
+    ]
    }
   ]
  },
@@ -952,18 +959,18 @@
    "distinctive_skills": [
     [
      "CUDA",
-     11.1
+     11.6
     ],
     [
      "Networking Hardware (InfiniBand, Ethernet)",
-     6.6
+     6.3
+    ],
+    [
+     "EDA Tools",
+     5.8
     ],
     [
      "Parallel Programming",
-     5.9
-    ],
-    [
-     "Deep Learning",
      5.7
     ]
    ],
@@ -982,8 +989,8 @@
     ]
    ],
    "nearest_peer": [
-    "OpenAI",
-    0.5751
+    "Google",
+    0.5771
    ],
    "recent_models": [
     [
@@ -1011,12 +1018,12 @@
     "change_pct": 72,
     "source": "EPO Open Patent Services (publications naming the company as applicant)",
     "recent_patent_titles": [
+     "Restructured key value data compression",
      "Image synthesis using one or more neural networks",
-     "Identity-based speaker targeting for automatic speech translation systems and applications",
      "Interposer on pcb system assembly",
+     "Identity-based speaker targeting for automatic speech translation systems and applications",
      "Compiler-scheduled triangular update neural network",
-     "Method to compensate supply voltage fluctuation in an integrated circuit",
-     "Bi-directional optical interconnect"
+     "Method to compensate supply voltage fluctuation in an integrated circuit"
     ]
    },
    "funding": []
@@ -1033,7 +1040,7 @@
     "confidence": "confirmed",
     "open_roles": 227,
     "share_of_open": 0.085,
-    "lift_vs_peers": 4.19,
+    "lift_vs_peers": 5.0,
     "new_13w": 198,
     "prior_13w": 28,
     "growth": 7.07,
@@ -1079,7 +1086,7 @@
     ],
     "signal": [
      "227 open roles (9% of NVIDIA's open postings)",
-     "4.2× the share at the other three companies",
+     "5.0× the share at the other three companies",
      "198 new in the last 13 weeks vs 28 in the 13 weeks before"
     ],
     "strength": 2724
@@ -1095,7 +1102,7 @@
     "confidence": "likely",
     "open_roles": 111,
     "share_of_open": 0.042,
-    "lift_vs_peers": 7.72,
+    "lift_vs_peers": 10.87,
     "new_13w": 107,
     "prior_13w": 3,
     "growth": 35.67,
@@ -1122,7 +1129,7 @@
     "corroboration": [],
     "signal": [
      "111 open roles (4% of NVIDIA's open postings)",
-     "7.7× the share at the other three companies",
+     "10.9× the share at the other three companies",
      "107 new in the last 13 weeks vs 3 in the 13 weeks before"
     ],
     "strength": 1332
@@ -1138,7 +1145,7 @@
     "confidence": "confirmed",
     "open_roles": 65,
     "share_of_open": 0.024,
-    "lift_vs_peers": 3.92,
+    "lift_vs_peers": 3.37,
     "new_13w": 60,
     "prior_13w": 4,
     "growth": 15.0,
@@ -1178,10 +1185,10 @@
     ],
     "signal": [
      "65 open roles (2% of NVIDIA's open postings)",
-     "3.9× the share at the other three companies",
+     "3.4× the share at the other three companies",
      "60 new in the last 13 weeks vs 4 in the 13 weeks before"
     ],
-    "strength": 1221.77
+    "strength": 1051.2
    },
    {
     "key_fact": "24 → 319 new roles per 13 weeks (13.3×)",
@@ -1194,7 +1201,7 @@
     "confidence": "confirmed",
     "open_roles": 335,
     "share_of_open": 0.126,
-    "lift_vs_peers": 0.57,
+    "lift_vs_peers": 0.56,
     "new_13w": 319,
     "prior_13w": 24,
     "growth": 13.29,
@@ -1231,7 +1238,7 @@
      "0.6× the share at the other three companies",
      "319 new in the last 13 weeks vs 24 in the 13 weeks before"
     ],
-    "strength": 568.68
+    "strength": 561.88
    }
   ],
   "expansions": []
@@ -1243,13 +1250,13 @@
    "unit": "open roles",
    "size": {
     "metric": "Google open roles",
-    "week": "2026-11-16",
-    "value": 3081.5
+    "week": "2026-11-23",
+    "value": 2946.0
    },
-   "postings_analysed": 911,
-   "change_6m_pct": -24,
-   "forecast_next_8_weeks_pct": -1,
-   "technical_share_pct": 40,
+   "postings_analysed": 865,
+   "change_6m_pct": -30,
+   "forecast_next_8_weeks_pct": 20,
+   "technical_share_pct": 38,
    "pay_mid_usd": null,
    "top_roles": [
     [
@@ -1258,29 +1265,29 @@
     ],
     [
      "Infrastructure & SRE",
-     13
+     11
     ],
     [
      "Software Engineering",
-     10
+     9
     ]
    ],
    "distinctive_skills": [
     [
+     "Natural Language Processing",
+     6.7
+    ],
+    [
      "Java",
-     5.6
-    ],
-    [
-     "Generative AI",
-     3.8
-    ],
-    [
-     "Google Cloud",
-     3.5
+     4.6
     ],
     [
      "People Management",
-     3.5
+     4.0
+    ],
+    [
+     "Google Cloud",
+     3.9
     ]
    ],
    "top_hubs": [
@@ -1289,17 +1296,17 @@
      7
     ],
     [
-     "Tokyo",
+     "Bangalore",
      6
     ],
     [
-     "Bangalore",
+     "Tokyo",
      6
     ]
    ],
    "nearest_peer": [
     "OpenAI",
-    0.589
+    0.5873
    ],
    "recent_models": [
     [
@@ -1327,122 +1334,126 @@
     "change_pct": -18,
     "source": "EPO Open Patent Services (publications naming the company as applicant)",
     "recent_patent_titles": [
-     "Low latency integration of contextually relevant content within artificial intelligence generated responses",
-     "Efficient processing of data requests",
-     "Artificial intelligence (ai) generated answer with an embedded content item",
-     "Next intent content targeting for search artificial intelligence (ai) assistant",
-     "Uniform resource identifier discovery system",
-     "Multi-level redundancy in die-to-die"
+     "Live multimodal generative chat interface",
+     "Object attribute editing in images using generative neural networks",
+     "Systems and methods for real-time multi-document capture using machine learning models",
+     "Seamless connection, authentication, and encryption for nearby network devices",
+     "Methods and devices using advertisement frames for nearby network communication",
+     "Flexible carrier aggregation methods for wireless communication devices"
     ]
    },
    "funding": []
   },
   "claims": [
    {
-    "key_fact": "32 open roles, 3.1× the share at peers",
+    "key_fact": "30 open roles, 4.0× the share at peers",
     "concentrated_in": [
      "Tel Aviv",
-     "Haifa"
+     "Haifa",
+     "Bangalore"
     ],
     "id": "chips",
     "label": "Designing its own chips",
     "reading": "Chip-design and verification roles mean in-house silicon, which cuts dependence on GPU suppliers.",
     "confidence": "likely",
-    "open_roles": 32,
+    "open_roles": 30,
     "share_of_open": 0.035,
-    "lift_vs_peers": 3.1,
+    "lift_vs_peers": 3.96,
     "new_13w": null,
     "prior_13w": null,
     "growth": null,
     "cities": [
      [
       "Tel Aviv",
-      16
+      15
      ],
      [
       "Haifa",
-      16
+      15
      ],
      [
       "Bangalore",
-      6
+      7
      ]
     ],
     "examples": [
-     "Senior Design Verification Engineer, MicroLED/VR",
-     "Senior Design Verification Engineer, Google Cloud",
-     "Silicon Manufacturing Intern, 2027",
-     "Lead CPU Design Verification Engineer, gCPU"
+     "RTL Design Engineer, Silicon Engineering",
+     "RTL Design Engineer, Google",
+     "CPU RTL Design Engineer, Datapath and Execution Units",
+     "Edge-AI SOC Verification Lead, Google Cloud"
     ],
     "corroboration": [],
     "signal": [
-     "32 open roles (4% of Google's open postings)",
-     "3.1× the share at the other three companies"
+     "30 open roles (3% of Google's open postings)",
+     "4.0× the share at the other three companies"
     ],
-    "strength": 158.69
+    "strength": 190.29
    },
    {
-    "key_fact": "22 open roles, 1.5× the share at peers",
+    "key_fact": "27 open roles, 2.4× the share at peers",
     "concentrated_in": [
-     "Sunnyvale"
+     "Sunnyvale",
+     "New York",
+     "Reston"
     ],
     "id": "dc_build",
     "label": "Building its own data centers",
     "reading": "Power, cooling, construction and site roles mean the company is building or running its own compute sites instead of only renting cloud capacity.",
     "confidence": "likely",
-    "open_roles": 22,
-    "share_of_open": 0.024,
-    "lift_vs_peers": 1.51,
+    "open_roles": 27,
+    "share_of_open": 0.031,
+    "lift_vs_peers": 2.44,
     "new_13w": null,
     "prior_13w": null,
     "growth": null,
     "cities": [
      [
       "Sunnyvale",
-      5
+      6
      ],
      [
-      "Atlanta",
-      4
+      "New York",
+      6
      ],
      [
       "Reston",
-      4
+      6
      ]
     ],
     "examples": [
      "Technical Program Manager, Data Center Construction/Projects",
-     "Technical Program Manager, Data Center Infrastructure Delivery",
+     "Senior Operations Engineer, Third Party Data Center Facilities",
      "Data Center Electrical Engineer",
-     "Data Center Operations Facilities Manager"
+     "Electrical Engineer, Data Center"
     ],
     "corroboration": [],
     "signal": [
-     "22 open roles (2% of Google's open postings)",
-     "1.5× the share at the other three companies"
+     "27 open roles (3% of Google's open postings)",
+     "2.4× the share at the other three companies"
     ],
-    "strength": 53.13
+    "strength": 105.46
    },
    {
-    "key_fact": "17 open roles",
+    "key_fact": "15 open roles",
     "concentrated_in": [
      "Washington",
-     "Reston"
+     "Reston",
+     "Austin"
     ],
     "id": "government",
     "label": "Selling to government and defense",
     "reading": "Security-clearance and public-sector roles point to contracts with government and defense customers, which need cleared staff on site.",
     "confidence": "watch",
-    "open_roles": 17,
-    "share_of_open": 0.019,
-    "lift_vs_peers": 1.3,
+    "open_roles": 15,
+    "share_of_open": 0.017,
+    "lift_vs_peers": 1.29,
     "new_13w": null,
     "prior_13w": null,
     "growth": null,
     "cities": [
      [
       "Washington",
-      9
+      7
      ],
      [
       "Reston",
@@ -1454,17 +1465,17 @@
      ]
     ],
     "examples": [
-     "Customer Engineer, Platform, Public Sector, Google Cloud",
      "Customer Engineer, Platform, Federal Financials, Google Public Sector",
+     "Customer Engineer, Platform, Public Sector, Google Cloud",
      "Customer Engineer, Databases, Google Public Sector",
-     "Manager, Campaigns and Advocacy, Government Affairs and Public Policy"
+     "Field Sales Representative, U.S. Department of Energy, Google Public Sector"
     ],
     "corroboration": [],
     "signal": [
-     "17 open roles (2% of Google's open postings)",
+     "15 open roles (2% of Google's open postings)",
      "1.3× the share at the other three companies"
     ],
-    "strength": 35.26
+    "strength": 30.87
    }
   ],
   "expansions": []

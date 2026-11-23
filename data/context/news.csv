@@ -1,5 +1,21 @@
 date,company,title,url,source,kind,topics
+2026-11-23,Google,A more tailored Google Search that’s uniquely yours,https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/,Google newsroom,official,
+2026-11-23,NVIDIA,"Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/,NVIDIA newsroom,official,
+2026-11-23,NVIDIA,"NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director,NVIDIA newsroom,official,
+2026-11-22,OpenAI,Perplexity and Intelligence,https://openai.com/index/perplexity-and-intelligence,OpenAI newsroom,official,
+2026-11-20,OpenAI,Combatting adversarial distillation,https://openai.com/index/combatting-adversarial-distillation,OpenAI newsroom,official,
+2026-11-20,OpenAI,Hebbia sees improvements in financial research with GPT-6 Astra,https://openai.com/business/customer-stories/hebbia,OpenAI newsroom,official,launch
+2026-11-20,OpenAI,Can AI help scientists identify promising drug candidates?,https://openai.com/index/introducing-medchembench,OpenAI newsroom,official,
 2026-11-19,NVIDIA,Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW,https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/,NVIDIA newsroom,official,
+2026-11-19,OpenAI,How OpenAI’s Performance Factory keeps ChatGPT fast,https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast,OpenAI newsroom,official,
+2026-11-19,OpenAI,Deploying Daybreak Red,https://openai.com/business/learn/deploying-daybreak-red,OpenAI newsroom,official,
+2026-11-19,OpenAI,See PR scans in action,https://openai.com/business/learn/pr-scans-demo,OpenAI newsroom,official,
+2026-11-19,OpenAI,Get started with Daybreak Blue,https://openai.com/business/learn/daybreak-blue-onboarding-demo,OpenAI newsroom,official,
+2026-11-19,OpenAI,Explore the Codex Security Plugin,https://openai.com/business/learn/codex-security-plugin-demo,OpenAI newsroom,official,
+2026-11-19,Google,Introducing Tool Retrieval in the Gemini API,https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/,Google newsroom,official,launch
+2026-11-19,Google,Walter Isaacson on curiosity and creativity in the AI age.,https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/,Google newsroom,official,
+2026-11-19,NVIDIA,NVIDIA Announces Upcoming Event for Financial Community,https://nvidianews.nvidia.com/news/nvidia-announces-upcoming-event-for-financial-community-6929322,NVIDIA newsroom,official,
+2026-11-19,NVIDIA,NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs,https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/,NVIDIA newsroom,official,expansion
 2026-11-18,OpenAI,The Silent Consensus,https://openai.com/index/the-silent-consensus,OpenAI newsroom,official,
 2026-11-18,OpenAI,Research acceleration: The jagged frontier,https://openai.com/index/research-acceleration-jagged-frontier,OpenAI newsroom,official,
 2026-11-18,OpenAI,How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise,https://openai.com/business/customer-stories/sumitomo-life,OpenAI newsroom,official,

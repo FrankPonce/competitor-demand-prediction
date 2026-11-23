@@ -4,38 +4,40 @@ Anthropic,Bengaluru,IN,12.97194,77.59369,4
 Anthropic,Boston,US,42.35843,-71.05977,12
 Anthropic,Canberra,AU,-35.28346,149.12807,1
 Anthropic,Dublin,IE,53.33306,-6.24889,9
-Anthropic,London,GB,51.50853,-0.12574,41
+Anthropic,London,GB,51.50853,-0.12574,45
 Anthropic,Madrid,ES,40.4165,-3.70256,1
 Anthropic,Milan,IT,45.46427,9.18951,2
 Anthropic,Mumbai,IN,19.07283,72.88261,2
 Anthropic,Munich,DE,48.13743,11.57549,15
-Anthropic,New York City,US,40.71427,-74.00597,360
-Anthropic,Ottawa,CA,45.41117,-75.69812,7
-Anthropic,Paris,FR,48.85341,2.3488,11
-Anthropic,San Francisco,US,37.77493,-122.41942,474
-Anthropic,Seattle,US,47.60621,-122.33207,185
+Anthropic,New York City,US,40.71427,-74.00597,343
+Anthropic,Ottawa,CA,45.41117,-75.69812,8
+Anthropic,Paris,FR,48.85341,2.3488,9
+Anthropic,San Francisco,US,37.77493,-122.41942,449
+Anthropic,Seattle,US,47.60621,-122.33207,171
 Anthropic,Seoul,KR,37.566,126.9784,12
-Anthropic,Singapore,SG,1.28967,103.85007,11
-Anthropic,Sydney,AU,-33.86785,151.20732,15
+Anthropic,Singapore,SG,1.28967,103.85007,9
+Anthropic,Sydney,AU,-33.86785,151.20732,16
 Anthropic,Tokyo,JP,35.6895,139.69171,14
-Anthropic,Washington,US,38.89511,-77.03637,57
-Anthropic,Zürich,CH,47.36667,8.55,5
-Baseten,London,GB,51.50853,-0.12574,6
+Anthropic,Washington,US,38.89511,-77.03637,52
+Anthropic,Zürich,CH,47.36667,8.55,4
+Baseten,London,GB,51.50853,-0.12574,5
 Baseten,Montréal,CA,45.50884,-73.58781,23
-Baseten,New York City,US,40.71427,-74.00597,62
-Baseten,San Francisco,US,37.77493,-122.41942,91
+Baseten,New York City,US,40.71427,-74.00597,67
+Baseten,San Francisco,US,37.77493,-122.41942,96
+Baseten,Santa Clara,CU,22.40711,-79.96581,1
 Baseten,Seattle,US,47.60621,-122.33207,24
 Baseten,Toronto,CA,43.70643,-79.39864,23
+Baseten,Westlake,US,41.45532,-81.91792,1
 Cohere,Abu Dhabi,AE,24.45118,54.39696,3
 Cohere,Apac,UG,1.97556,32.53861,1
 Cohere,Atlanta,US,33.749,-84.38798,1
-Cohere,Austin,US,30.26715,-97.74306,4
-Cohere,Berlin,DE,52.52437,13.41053,8
+Cohere,Austin,US,30.26715,-97.74306,5
+Cohere,Berlin,DE,52.52437,13.41053,9
 Cohere,Boston,US,42.35843,-71.05977,4
 Cohere,Brussels,BE,50.85045,4.34878,1
-Cohere,Calgary,CA,51.05011,-114.08529,7
+Cohere,Calgary,CA,51.05011,-114.08529,6
 Cohere,Chicago,US,41.85003,-87.65005,1
-Cohere,Dallas,US,32.78306,-96.80667,1
+Cohere,Dallas,US,32.78306,-96.80667,2
 Cohere,Denver,US,39.73915,-104.9847,2
 Cohere,Dubai,AE,25.07725,55.30927,6
 Cohere,Edinburgh,GB,55.95206,-3.19648,2
@@ -43,176 +45,176 @@ Cohere,Edmonton,CA,53.55014,-113.46871,3
 Cohere,Frankfurt am Main,DE,50.11552,8.68417,1
 Cohere,Halifax,CA,44.64269,-63.57688,4
 Cohere,Hong Kong,HK,22.27832,114.17469,2
-Cohere,Houston,US,29.76328,-95.36327,1
+Cohere,Houston,US,29.76328,-95.36327,2
 Cohere,London,GB,51.50853,-0.12574,34
 Cohere,Miami,US,25.77427,-80.19366,1
-Cohere,Montréal,CA,45.50884,-73.58781,39
+Cohere,Montréal,CA,45.50884,-73.58781,36
 Cohere,Munich,DE,48.13743,11.57549,1
 Cohere,Nashville,US,36.16589,-86.78444,1
-Cohere,New York City,US,40.71427,-74.00597,49
-Cohere,Ottawa,CA,45.41117,-75.69812,45
+Cohere,New York City,US,40.71427,-74.00597,52
+Cohere,Ottawa,CA,45.41117,-75.69812,44
 Cohere,Paris,FR,48.85341,2.3488,13
 Cohere,Phoenix,US,33.44838,-112.07404,3
 Cohere,Richmond,US,37.55376,-77.46026,2
 Cohere,Riyadh,SA,24.68773,46.72185,4
-Cohere,San Antonio,US,29.42412,-98.49363,1
-Cohere,San Francisco,US,37.77493,-122.41942,29
+Cohere,San Antonio,US,29.42412,-98.49363,2
+Cohere,San Francisco,US,37.77493,-122.41942,32
 Cohere,Seattle,US,47.60621,-122.33207,13
 Cohere,Seoul,KR,37.566,126.9784,4
 Cohere,Singapore,SG,1.28967,103.85007,3
 Cohere,Stockholm,SE,59.32938,18.06871,2
 Cohere,Tokyo,JP,35.6895,139.69171,4
-Cohere,Toronto,CA,43.70643,-79.39864,65
-Cohere,Vancouver,CA,49.24966,-123.11934,11
-Cohere,Washington,US,38.89511,-77.03637,40
+Cohere,Toronto,CA,43.70643,-79.39864,64
+Cohere,Vancouver,CA,49.24966,-123.11934,10
+Cohere,Washington,US,38.89511,-77.03637,42
 Cohere,Winnipeg,CA,49.8844,-97.14704,3
 Cursor,Austin,US,30.26715,-97.74306,6
-Cursor,Bengaluru,IN,12.97194,77.59369,3
-Cursor,Berlin,DE,52.52437,13.41053,1
+Cursor,Bengaluru,IN,12.97194,77.59369,4
 Cursor,Canberra,AU,-35.28346,149.12807,8
 Cursor,Chicago,US,41.85003,-87.65005,1
-Cursor,Delhi,IN,28.65195,77.23149,4
+Cursor,Delhi,IN,28.65195,77.23149,5
 Cursor,Jakarta,ID,-6.21462,106.84513,1
-Cursor,London,GB,51.50853,-0.12574,3
+Cursor,London,GB,51.50853,-0.12574,2
 Cursor,Los Angeles,US,34.05223,-118.24368,1
-Cursor,Mumbai,IN,19.07283,72.88261,4
+Cursor,Mumbai,IN,19.07283,72.88261,5
 Cursor,New York City,US,40.71427,-74.00597,26
-Cursor,Palo Alto,US,37.44188,-122.14302,8
-Cursor,San Francisco,US,37.77493,-122.41942,29
+Cursor,Palo Alto,US,37.44188,-122.14302,5
+Cursor,San Francisco,US,37.77493,-122.41942,26
 Cursor,Seattle,US,47.60621,-122.33207,1
 Cursor,Seoul,KR,37.566,126.9784,2
-Cursor,Singapore,SG,1.28967,103.85007,10
+Cursor,Singapore,SG,1.28967,103.85007,9
+Cursor,São Paulo,BR,-23.5475,-46.63611,2
 Cursor,Tokyo,JP,35.6895,139.69171,7
 Cursor,Washington,US,38.89511,-77.03637,4
 Databricks,Abu Dhabi,AE,24.45118,54.39696,1
-Databricks,Amsterdam,NL,52.37403,4.88969,31
-Databricks,Arizona,HN,15.63333,-87.31667,1
+Databricks,Amsterdam,NL,52.37403,4.88969,30
+Databricks,Arizona,HN,15.63333,-87.31667,2
 Databricks,Auckland,NZ,-36.84853,174.76349,3
-Databricks,Austin,US,30.26715,-97.74306,7
+Databricks,Austin,US,30.26715,-97.74306,8
 Databricks,Beijing,CN,39.9075,116.39723,2
 Databricks,Belgrade,RS,44.80401,20.46513,16
-Databricks,Bellevue,US,47.61038,-122.20068,39
-Databricks,Bengaluru,IN,12.97194,77.59369,75
+Databricks,Bellevue,US,47.61038,-122.20068,34
+Databricks,Bengaluru,IN,12.97194,77.59369,67
 Databricks,Berkeley,US,37.87159,-122.27275,1
 Databricks,Berlin,DE,52.52437,13.41053,15
 Databricks,Bern,CH,46.94809,7.44744,1
-Databricks,Boston,US,42.35843,-71.05977,7
+Databricks,Boston,US,42.35843,-71.05977,8
 Databricks,Brasília,BR,-15.77972,-47.92972,2
 Databricks,Brisbane,AU,-27.46794,153.02809,1
 Databricks,Brussels,BE,50.85045,4.34878,1
-Databricks,Calgary,CA,51.05011,-114.08529,4
+Databricks,Calgary,CA,51.05011,-114.08529,3
 Databricks,Canberra,AU,-35.28346,149.12807,6
 Databricks,Charlotte,US,35.22709,-80.84313,1
-Databricks,Chicago,US,41.85003,-87.65005,23
+Databricks,Chicago,US,41.85003,-87.65005,25
 Databricks,Columbus,US,39.96118,-82.99879,1
-Databricks,Dallas,US,32.78306,-96.80667,7
+Databricks,Dallas,US,32.78306,-96.80667,9
 Databricks,Delaware,US,40.29867,-83.06797,1
-Databricks,Delhi,IN,28.65195,77.23149,3
-Databricks,Denver,US,39.73915,-104.9847,11
+Databricks,Delhi,IN,28.65195,77.23149,2
+Databricks,Denver,US,39.73915,-104.9847,10
 Databricks,Dublin,IE,53.33306,-6.24889,3
 Databricks,Floridablanca,CO,7.06222,-73.08644,3
 Databricks,Helsinki,FI,60.16952,24.93545,4
 Databricks,Heredia,CR,9.99872,-84.11587,1
 Databricks,Herzliya,IL,32.16627,34.82536,2
-Databricks,Houston,US,29.76328,-95.36327,1
+Databricks,Houston,US,29.76328,-95.36327,2
 Databricks,Jerusalem,IL,31.76904,35.21633,3
 Databricks,Kansas City,US,39.09973,-94.57857,1
 Databricks,Lisbon,PT,38.72509,-9.1498,1
-Databricks,London,GB,51.50853,-0.12574,43
-Databricks,Los Angeles,US,34.05223,-118.24368,3
+Databricks,London,GB,51.50853,-0.12574,44
+Databricks,Los Angeles,US,34.05223,-118.24368,5
 Databricks,Madrid,ES,40.4165,-3.70256,2
-Databricks,Maryland City,US,39.09205,-76.81775,8
+Databricks,Maryland City,US,39.09205,-76.81775,10
 Databricks,McLean,US,38.93428,-77.17748,6
-Databricks,Melbourne,AU,-37.814,144.96332,6
+Databricks,Melbourne,AU,-37.814,144.96332,4
 Databricks,Mexico City,MX,19.42847,-99.12766,1
 Databricks,Milan,IT,45.46427,9.18951,5
 Databricks,Montréal,CA,45.50884,-73.58781,2
-Databricks,Mountain View,US,37.38605,-122.08385,96
+Databricks,Mountain View,US,37.38605,-122.08385,89
 Databricks,Mumbai,IN,19.07283,72.88261,9
-Databricks,Munich,DE,48.13743,11.57549,19
+Databricks,Munich,DE,48.13743,11.57549,21
 Databricks,Nanuque,BR,-17.83917,-40.35389,1
-Databricks,New York City,US,40.71427,-74.00597,38
+Databricks,New York City,US,40.71427,-74.00597,44
 Databricks,Oklahoma City,US,35.46756,-97.51643,1
 Databricks,Oslo,NO,59.91273,10.74609,1
 Databricks,Ottawa,CA,45.41117,-75.69812,5
-Databricks,Paris,FR,48.85341,2.3488,17
-Databricks,Philadelphia,US,39.95238,-75.16362,4
+Databricks,Paris,FR,48.85341,2.3488,18
+Databricks,Philadelphia,US,39.95238,-75.16362,5
 Databricks,Phoenix,US,33.44838,-112.07404,2
 Databricks,Plano,US,33.01984,-96.69889,3
 Databricks,Portland,US,45.52345,-122.67621,1
 Databricks,Raleigh,US,35.7721,-78.63861,1
 Databricks,Riyadh,SA,24.68773,46.72185,1
 Databricks,San Diego,US,32.71571,-117.16472,2
-Databricks,San Francisco,US,37.77493,-122.41942,135
+Databricks,San Francisco,US,37.77493,-122.41942,129
 Databricks,San José,CR,9.93388,-84.08489,3
 Databricks,Seattle,US,47.60621,-122.33207,52
-Databricks,Seoul,KR,37.566,126.9784,19
-Databricks,Singapore,SG,1.28967,103.85007,36
+Databricks,Seoul,KR,37.566,126.9784,17
+Databricks,Singapore,SG,1.28967,103.85007,33
 Databricks,St. Louis,US,38.62727,-90.19789,1
-Databricks,Stockholm,SE,59.32938,18.06871,14
-Databricks,Sydney,AU,-33.86785,151.20732,14
-Databricks,São Paulo,BR,-23.5475,-46.63611,7
+Databricks,Stockholm,SE,59.32938,18.06871,15
+Databricks,Sydney,AU,-33.86785,151.20732,17
+Databricks,São Paulo,BR,-23.5475,-46.63611,5
 Databricks,Tbilisi,GE,41.69143,44.83412,14
 Databricks,Tokyo,JP,35.6895,139.69171,32
 Databricks,Toronto,CA,43.70643,-79.39864,12
-Databricks,Vancouver,CA,49.24966,-123.11934,10
-Databricks,Virginia,ZA,-28.10391,26.86593,10
-Databricks,Washington,US,38.89511,-77.03637,107
+Databricks,Vancouver,CA,49.24966,-123.11934,8
+Databricks,Virginia,ZA,-28.10391,26.86593,12
+Databricks,Washington,US,38.89511,-77.03637,112
 Databricks,Zagreb,HR,45.81444,15.97798,1
 Databricks,Zürich,CH,47.36667,8.55,11
 Databricks,Århus,DK,56.15674,10.21076,6
-Decagon,Amsterdam,NL,52.37403,4.88969,2
+Decagon,Amsterdam,NL,52.37403,4.88969,1
 Decagon,Atlanta,US,33.749,-84.38798,1
 Decagon,Austin,US,30.26715,-97.74306,2
-Decagon,Berlin,DE,52.52437,13.41053,2
-Decagon,Bern,CH,46.94809,7.44744,2
+Decagon,Berlin,DE,52.52437,13.41053,1
+Decagon,Bern,CH,46.94809,7.44744,1
 Decagon,Boston,US,42.35843,-71.05977,1
-Decagon,Brasília,BR,-15.77972,-47.92972,1
+Decagon,Brasília,BR,-15.77972,-47.92972,2
 Decagon,Canberra,AU,-35.28346,149.12807,7
 Decagon,Dallas,US,32.78306,-96.80667,1
-Decagon,London,GB,51.50853,-0.12574,12
-Decagon,Mexico City,MX,19.42847,-99.12766,1
+Decagon,London,GB,51.50853,-0.12574,10
 Decagon,New York City,US,40.71427,-74.00597,49
-Decagon,Paris,FR,48.85341,2.3488,1
-Decagon,San Francisco,US,37.77493,-122.41942,68
-Decagon,Toronto,CA,43.70643,-79.39864,5
-Decagon,Vienna,AT,48.20849,16.37208,2
+Decagon,San Francisco,US,37.77493,-122.41942,62
+Decagon,Toronto,CA,43.70643,-79.39864,3
+Decagon,Vienna,AT,48.20849,16.37208,1
 Decagon,Washington,US,38.89511,-77.03637,1
-ElevenLabs,Abu Dhabi,AE,24.45118,54.39696,5
-ElevenLabs,Amsterdam,NL,52.37403,4.88969,5
+ElevenLabs,Abu Dhabi,AE,24.45118,54.39696,4
+ElevenLabs,Amsterdam,NL,52.37403,4.88969,4
 ElevenLabs,Ankara,TR,39.91987,32.85427,1
-ElevenLabs,Berlin,DE,52.52437,13.41053,10
-ElevenLabs,Bern,CH,46.94809,7.44744,11
+ElevenLabs,Berlin,DE,52.52437,13.41053,11
+ElevenLabs,Bern,CH,46.94809,7.44744,9
 ElevenLabs,Bogotá,CO,4.60971,-74.08175,2
-ElevenLabs,Boston,US,42.35843,-71.05977,4
-ElevenLabs,Brasília,BR,-15.77972,-47.92972,8
-ElevenLabs,Brussels,BE,50.85045,4.34878,3
-ElevenLabs,Budapest,HU,47.49835,19.04045,5
-ElevenLabs,Buenos Aires,AR,-34.61315,-58.37723,6
-ElevenLabs,Canberra,AU,-35.28346,149.12807,2
+ElevenLabs,Boston,US,42.35843,-71.05977,5
+ElevenLabs,Brasília,BR,-15.77972,-47.92972,7
+ElevenLabs,Brussels,BE,50.85045,4.34878,2
+ElevenLabs,Budapest,HU,47.49835,19.04045,6
+ElevenLabs,Buenos Aires,AR,-34.61315,-58.37723,4
+ElevenLabs,Canberra,AU,-35.28346,149.12807,3
 ElevenLabs,Copenhagen,DK,55.67594,12.56553,5
-ElevenLabs,Delhi,IN,28.65195,77.23149,9
-ElevenLabs,Dublin,IE,53.33306,-6.24889,10
-ElevenLabs,Lisbon,PT,38.72509,-9.1498,7
-ElevenLabs,London,GB,51.50853,-0.12574,41
+ElevenLabs,Delhi,IN,28.65195,77.23149,11
+ElevenLabs,Dublin,IE,53.33306,-6.24889,12
+ElevenLabs,Lisbon,PT,38.72509,-9.1498,6
+ElevenLabs,London,GB,51.50853,-0.12574,43
 ElevenLabs,Los Angeles,US,34.05223,-118.24368,2
 ElevenLabs,Madrid,ES,40.4165,-3.70256,12
 ElevenLabs,Mexico City,MX,19.42847,-99.12766,8
-ElevenLabs,New York City,US,40.71427,-74.00597,27
+ElevenLabs,New York City,US,40.71427,-74.00597,29
 ElevenLabs,Ottawa,CA,45.41117,-75.69812,1
 ElevenLabs,Paris,FR,48.85341,2.3488,12
 ElevenLabs,Prague,CZ,50.08804,14.42076,1
 ElevenLabs,Riyadh,SA,24.68773,46.72185,3
-ElevenLabs,Rome,IT,41.89193,12.51133,4
-ElevenLabs,San Francisco,US,37.77493,-122.41942,15
+ElevenLabs,Rome,IT,41.89193,12.51133,6
+ElevenLabs,San Francisco,US,37.77493,-122.41942,16
 ElevenLabs,Santiago,CL,-33.45694,-70.64827,3
-ElevenLabs,Seoul,KR,37.566,126.9784,2
-ElevenLabs,Singapore,SG,1.28967,103.85007,6
+ElevenLabs,Seoul,KR,37.566,126.9784,1
+ElevenLabs,Singapore,SG,1.28967,103.85007,5
 ElevenLabs,Sofia,BG,42.69751,23.32415,10
 ElevenLabs,Stockholm,SE,59.32938,18.06871,7
+ElevenLabs,Taipei,TW,25.05306,121.52639,1
 ElevenLabs,Tokyo,JP,35.6895,139.69171,5
-ElevenLabs,Warsaw,PL,52.22977,21.01178,31
-ElevenLabs,Washington,US,38.89511,-77.03637,37
+ElevenLabs,Warsaw,PL,52.22977,21.01178,32
+ElevenLabs,Washington,US,38.89511,-77.03637,38
+ElevenLabs,Wellington,NZ,-41.28664,174.77557,1
 ElevenLabs,Zagreb,HR,45.81444,15.97798,4
 Figure AI,Asia,PH,9.5506,122.5164,1
 Figure AI,Brasília,BR,-15.77972,-47.92972,1
@@ -220,150 +222,145 @@ Figure AI,Fontana,US,34.09223,-117.43505,2
 Figure AI,Los Angeles,US,34.05223,-118.24368,1
 Figure AI,Mexico City,MX,19.42847,-99.12766,5
 Figure AI,Reno,US,39.52963,-119.8138,1
-Figure AI,San Jose,US,37.33939,-121.89496,81
+Figure AI,San Jose,US,37.33939,-121.89496,78
 Figure AI,Santa Clara,US,37.35411,-121.95524,6
 Figure AI,São Paulo,BR,-23.5475,-46.63611,7
-Google,Abu Dhabi,AE,24.45118,54.39696,1
 Google,Accra,GH,5.55602,-0.1969,1
-Google,Addison,US,41.9317,-87.98896,27
-Google,Amsterdam,NL,52.37403,4.88969,4
+Google,Addison,US,41.9317,-87.98896,25
+Google,Amsterdam,NL,52.37403,4.88969,2
 Google,Ann Arbor,US,42.27756,-83.74088,10
-Google,Atlanta,US,33.749,-84.38798,69
-Google,Austin,US,30.26715,-97.74306,71
+Google,Atlanta,US,33.749,-84.38798,77
+Google,Austin,US,30.26715,-97.74306,73
 Google,Bellevue,US,47.61038,-122.20068,4
-Google,Belo Horizonte,BR,-19.92083,-43.93778,9
-Google,Beloit,US,42.50835,-89.03178,2
-Google,Bengaluru,IN,12.97194,77.59369,58
-Google,Berlin,DE,52.52437,13.41053,15
+Google,Belo Horizonte,BR,-19.92083,-43.93778,10
+Google,Beloit,US,42.50835,-89.03178,3
+Google,Bengaluru,IN,12.97194,77.59369,59
+Google,Berlin,DE,52.52437,13.41053,14
 Google,Bogotá,CO,4.60971,-74.08175,3
-Google,Boulder,US,40.01499,-105.27055,37
+Google,Boulder,US,40.01499,-105.27055,44
 Google,Brasília,BR,-15.77972,-47.92972,1
-Google,Bridgeport,US,41.17923,-73.18945,1
+Google,Bridgeport,US,41.17923,-73.18945,2
 Google,Buenos Aires,AR,-34.61315,-58.37723,4
-Google,Calgary,CA,51.05011,-114.08529,1
-Google,Cambridge,US,42.3751,-71.10561,43
-Google,Canberra,AU,-35.28346,149.12807,38
+Google,Cambridge,US,42.3751,-71.10561,42
+Google,Canberra,AU,-35.28346,149.12807,29
 Google,Chang-hua,TW,24.07327,120.56276,1
-Google,Chicago,US,41.85003,-87.65005,70
-Google,Clarksville,US,36.52977,-87.35945,1
-Google,Columbus,US,39.96118,-82.99879,5
-Google,Council Bluffs,US,41.26194,-95.86083,3
-Google,Dallas,US,32.78306,-96.80667,2
+Google,Chicago,US,41.85003,-87.65005,72
+Google,Columbus,US,39.96118,-82.99879,2
+Google,Council Bluffs,US,41.26194,-95.86083,5
+Google,Dallas,US,32.78306,-96.80667,3
 Google,Delhi,IN,28.65195,77.23149,1
 Google,Detroit,US,42.33143,-83.04575,3
-Google,Dublin,IE,53.33306,-6.24889,50
-Google,Durham,US,35.99403,-78.89862,8
+Google,Dublin,IE,53.33306,-6.24889,49
+Google,Durham,US,35.99403,-78.89862,10
 Google,Fort Wayne,US,41.1306,-85.12886,1
 Google,Frankfurt am Main,DE,50.11552,8.68417,11
 Google,Fremont,US,37.54827,-121.98857,1
-Google,Goleta,US,34.43583,-119.82764,7
+Google,Goleta,US,34.43583,-119.82764,8
 Google,Grenoble,FR,45.17869,5.71479,1
 Google,Gurugram,IN,28.4601,77.02635,14
-Google,Haifa,IL,32.81303,34.99928,31
+Google,Haifa,IL,32.81303,34.99928,30
 Google,Hamburg,DE,53.55073,9.99302,10
-Google,Henderson,US,36.0397,-114.98194,1
+Google,Hanau am Main,DE,50.13423,8.91418,1
+Google,Henderson,US,36.0397,-114.98194,2
 Google,Ho Chi Minh City,VN,10.82302,106.62965,1
 Google,Hong Kong,HK,22.27832,114.17469,1
-Google,Houston,US,29.76328,-95.36327,7
+Google,Houston,US,29.76328,-95.36327,8
 Google,Hutto,US,30.5427,-97.54667,1
 Google,Hyderabad,IN,17.38405,78.45636,41
 Google,Inzai,JP,35.83479,140.16361,1
-Google,Irvine,US,33.66946,-117.82311,13
+Google,Irvine,US,33.66946,-117.82311,11
 Google,Jakarta,ID,-6.21462,106.84513,1
 Google,Kansas City,US,39.09973,-94.57857,2
 Google,Karachi,PK,24.8608,67.0104,1
-Google,Kirkland,US,47.68149,-122.20874,47
-Google,Kraków,PL,50.06143,19.93658,4
+Google,Kirkland,US,47.68149,-122.20874,44
+Google,Kraków,PL,50.06143,19.93658,2
 Google,Lancaster,US,34.69804,-118.13674,1
-Google,Leesburg,US,39.11566,-77.5636,2
-Google,Lenoir,US,35.91402,-81.53898,1
+Google,Leesburg,US,39.11566,-77.5636,3
+Google,Lenoir,US,35.91402,-81.53898,2
 Google,Lincoln,US,40.8,-96.66696,1
 Google,London,GB,51.50853,-0.12574,52
-Google,Los Angeles,US,34.05223,-118.24368,50
+Google,Los Angeles,US,34.05223,-118.24368,46
 Google,Madison,US,43.07305,-89.40123,9
-Google,Madrid,ES,40.4165,-3.70256,2
+Google,Madrid,ES,40.4165,-3.70256,4
 Google,Mesa,US,33.42227,-111.82264,1
 Google,Mexico City,MX,19.42847,-99.12766,5
-Google,Miami,US,25.77427,-80.19366,12
-Google,Midlothian,US,32.48236,-96.99445,2
-Google,Montréal,CA,45.50884,-73.58781,3
-Google,Mountain View,US,37.38605,-122.08385,72
+Google,Miami,US,25.77427,-80.19366,11
+Google,Midlothian,US,32.48236,-96.99445,5
+Google,Montréal,CA,45.50884,-73.58781,1
+Google,Mountain View,US,37.38605,-122.08385,66
 Google,Mumbai,IN,19.07283,72.88261,8
-Google,Munich,DE,48.13743,11.57549,28
-Google,New Britain,US,41.66121,-72.77954,1
-Google,New Brunswick,US,40.48622,-74.45182,1
+Google,Munich,DE,48.13743,11.57549,25
 Google,New Taipei City,TW,25.06199,121.45703,3
-Google,New York City,US,40.71427,-74.00597,116
-Google,Oklahoma City,US,35.46756,-97.51643,1
+Google,New York City,US,40.71427,-74.00597,117
 Google,Omaha,US,41.25626,-95.94043,1
-Google,Ontario,US,34.06334,-117.65089,2
-Google,Ottawa,CA,45.41117,-75.69812,2
+Google,Ontario,US,34.06334,-117.65089,1
 Google,Palo Alto,US,37.44188,-122.14302,6
-Google,Paris,FR,48.85341,2.3488,21
-Google,Pittsburgh,US,40.44062,-79.99589,19
-Google,Portland,US,45.52345,-122.67621,8
+Google,Papillion,US,41.15444,-96.04224,1
+Google,Paris,FR,48.85341,2.3488,20
+Google,Pittsburgh,US,40.44062,-79.99589,18
+Google,Portland,US,45.52345,-122.67621,7
 Google,Poughkeepsie,US,41.70037,-73.92097,1
 Google,Princeton,US,25.53844,-80.40894,1
 Google,Pune,IN,18.51957,73.85535,1
-Google,Raleigh,US,35.7721,-78.63861,8
+Google,Raleigh,US,35.7721,-78.63861,10
 Google,Redmond,US,47.67399,-122.12151,4
-Google,Redwood City,US,37.48522,-122.23635,4
+Google,Redwood City,US,37.48522,-122.23635,5
 Google,Reno,US,39.52963,-119.8138,1
-Google,Reston,US,38.96872,-77.3411,32
-Google,Saint George,US,37.10415,-113.58412,1
-Google,San Bruno,US,37.63049,-122.41108,17
-Google,San Diego,US,32.71571,-117.16472,5
-Google,San Francisco,US,37.77493,-122.41942,62
-Google,San Jose,US,37.33939,-121.89496,12
+Google,Reston,US,38.96872,-77.3411,34
+Google,San Bruno,US,37.63049,-122.41108,14
+Google,San Diego,US,32.71571,-117.16472,6
+Google,San Francisco,US,37.77493,-122.41942,71
+Google,San Jose,US,37.33939,-121.89496,15
 Google,San Salvador,SV,13.68935,-89.18718,1
 Google,Santa Cruz,US,36.97412,-122.0308,4
 Google,Santiago,CL,-33.45694,-70.64827,3
-Google,Seattle,US,47.60621,-122.33207,46
-Google,Singapore,SG,1.28967,103.85007,67
+Google,Seattle,US,47.60621,-122.33207,44
+Google,Seoul,KR,37.566,126.9784,2
+Google,Singapore,SG,1.28967,103.85007,66
 Google,Singānallūr,IN,10.99898,77.03238,1
 Google,South San Francisco,US,37.65466,-122.40775,3
-Google,Sparks,US,39.53491,-119.75269,1
-Google,Sterling,US,39.00622,-77.4286,7
+Google,Sparks,US,39.53491,-119.75269,2
+Google,Sterling,US,39.00622,-77.4286,4
 Google,Stockholm,SE,59.32938,18.06871,2
 Google,Sungai Buloh,MY,3.21,101.561,1
-Google,Sunnyvale,US,37.36883,-122.03635,90
-Google,São Paulo,BR,-23.5475,-46.63611,38
+Google,Sunnyvale,US,37.36883,-122.03635,92
+Google,São Paulo,BR,-23.5475,-46.63611,36
 Google,Taguig,PH,14.5243,121.0792,1
 Google,Taipei,TW,25.05306,121.52639,28
-Google,Tel Aviv,IL,32.08088,34.78057,43
-Google,Thornton,US,39.86804,-104.97192,18
-Google,Tokyo,JP,35.6895,139.69171,51
-Google,Toronto,CA,43.70643,-79.39864,21
-Google,Vancouver,CA,49.24966,-123.11934,1
-Google,Warsaw,PL,52.22977,21.01178,40
+Google,Tel Aviv,IL,32.08088,34.78057,42
+Google,Thornton,US,39.86804,-104.97192,12
+Google,Tokyo,JP,35.6895,139.69171,52
+Google,Toronto,CA,43.70643,-79.39864,14
+Google,Vienna,AT,48.20849,16.37208,1
+Google,Warsaw,PL,52.22977,21.01178,38
 Google,Washington,US,38.89511,-77.03637,42
-Google,Waterloo,CA,43.4668,-80.51639,21
+Google,Waterloo,CA,43.4668,-80.51639,20
 Google,West Memphis,US,35.14648,-90.18454,1
 Google,Wrocław,PL,51.10286,17.03006,6
 Google,Wyoming,US,42.91336,-85.70531,1
 Google,Zhubei,TW,24.83833,121.00778,1
-Google,Zürich,CH,47.36667,8.55,40
-Harvey,Bengaluru,IN,12.97194,77.59369,9
-Harvey,Berlin,DE,52.52437,13.41053,3
+Google,Zürich,CH,47.36667,8.55,38
+Harvey,Bengaluru,IN,12.97194,77.59369,8
+Harvey,Berlin,DE,52.52437,13.41053,4
 Harvey,Boston,US,42.35843,-71.05977,9
-Harvey,Chicago,US,41.85003,-87.65005,18
-Harvey,Dallas,US,32.78306,-96.80667,9
-Harvey,Dublin,IE,53.33306,-6.24889,20
+Harvey,Chicago,US,41.85003,-87.65005,21
+Harvey,Dallas,US,32.78306,-96.80667,11
+Harvey,Dublin,IE,53.33306,-6.24889,21
 Harvey,London,GB,51.50853,-0.12574,28
-Harvey,Madrid,ES,40.4165,-3.70256,4
-Harvey,Mexico City,MX,19.42847,-99.12766,4
-Harvey,Milan,IT,45.46427,9.18951,2
-Harvey,Munich,DE,48.13743,11.57549,13
-Harvey,New York City,US,40.71427,-74.00597,107
-Harvey,Paris,FR,48.85341,2.3488,6
-Harvey,San Francisco,US,37.77493,-122.41942,122
-Harvey,Seoul,KR,37.566,126.9784,2
-Harvey,Singapore,SG,1.28967,103.85007,8
+Harvey,Madrid,ES,40.4165,-3.70256,2
+Harvey,Mexico City,MX,19.42847,-99.12766,5
+Harvey,Munich,DE,48.13743,11.57549,12
+Harvey,New York City,US,40.71427,-74.00597,110
+Harvey,Paris,FR,48.85341,2.3488,5
+Harvey,San Francisco,US,37.77493,-122.41942,123
+Harvey,Seoul,KR,37.566,126.9784,3
+Harvey,Singapore,SG,1.28967,103.85007,7
 Harvey,Stockholm,SE,59.32938,18.06871,2
 Harvey,Sydney,AU,-33.86785,151.20732,17
+Harvey,São Paulo,BR,-23.5475,-46.63611,3
 Harvey,Tokyo,JP,35.6895,139.69171,5
-Harvey,Toronto,CA,43.70643,-79.39864,12
-Harvey,Washington,US,38.89511,-77.03637,4
+Harvey,Toronto,CA,43.70643,-79.39864,10
+Harvey,Washington,US,38.89511,-77.03637,3
 NVIDIA,Austin,US,30.26715,-97.74306,21
 NVIDIA,Beersheba,IL,31.25181,34.7913,5
 NVIDIA,Beijing,CN,39.9075,116.39723,41
@@ -417,33 +414,33 @@ OpenAI,Abu Dhabi,AE,24.45118,54.39696,3
 OpenAI,Amsterdam,NL,52.37403,4.88969,1
 OpenAI,Berlin,DE,52.52437,13.41053,3
 OpenAI,Delhi,IN,28.65195,77.23149,6
-OpenAI,Dublin,IE,53.33306,-6.24889,17
+OpenAI,Dublin,IE,53.33306,-6.24889,20
 OpenAI,London,GB,51.50853,-0.12574,42
 OpenAI,Madrid,ES,40.4165,-3.70256,4
 OpenAI,Melbourne,AU,-37.814,144.96332,1
-OpenAI,Mountain View,US,37.38605,-122.08385,12
-OpenAI,Mumbai,IN,19.07283,72.88261,5
-OpenAI,Munich,DE,48.13743,11.57549,20
-OpenAI,New York City,US,40.71427,-74.00597,126
+OpenAI,Mountain View,US,37.38605,-122.08385,13
+OpenAI,Mumbai,IN,19.07283,72.88261,7
+OpenAI,Munich,DE,48.13743,11.57549,21
+OpenAI,New York City,US,40.71427,-74.00597,140
 OpenAI,Paris,FR,48.85341,2.3488,13
-OpenAI,San Francisco,US,37.77493,-122.41942,581
-OpenAI,Seattle,US,47.60621,-122.33207,79
-OpenAI,Seoul,KR,37.566,126.9784,8
-OpenAI,Singapore,SG,1.28967,103.85007,38
-OpenAI,Stockholm,SE,59.32938,18.06871,3
+OpenAI,San Francisco,US,37.77493,-122.41942,580
+OpenAI,Seattle,US,47.60621,-122.33207,75
+OpenAI,Seoul,KR,37.566,126.9784,9
+OpenAI,Singapore,SG,1.28967,103.85007,39
+OpenAI,Stockholm,SE,59.32938,18.06871,4
 OpenAI,Sydney,AU,-33.86785,151.20732,11
-OpenAI,São Paulo,BR,-23.5475,-46.63611,9
-OpenAI,Tokyo,JP,35.6895,139.69171,32
+OpenAI,São Paulo,BR,-23.5475,-46.63611,8
+OpenAI,Tokyo,JP,35.6895,139.69171,34
 OpenAI,Vancouver,CA,49.24966,-123.11934,1
-OpenAI,Washington,US,38.89511,-77.03637,34
+OpenAI,Washington,US,38.89511,-77.03637,31
 OpenAI,Zürich,CH,47.36667,8.55,3
-Perplexity,Austin,US,30.26715,-97.74306,11
-Perplexity,Belgrade,RS,44.80401,20.46513,23
-Perplexity,Dublin,IE,53.33306,-6.24889,15
-Perplexity,London,GB,51.50853,-0.12574,30
-Perplexity,New York City,US,40.71427,-74.00597,85
-Perplexity,Palo Alto,US,37.44188,-122.14302,14
-Perplexity,San Francisco,US,37.77493,-122.41942,121
+Perplexity,Austin,US,30.26715,-97.74306,14
+Perplexity,Belgrade,RS,44.80401,20.46513,24
+Perplexity,Dublin,IE,53.33306,-6.24889,24
+Perplexity,London,GB,51.50853,-0.12574,33
+Perplexity,New York City,US,40.71427,-74.00597,91
+Perplexity,Palo Alto,US,37.44188,-122.14302,15
+Perplexity,San Francisco,US,37.77493,-122.41942,126
 Perplexity,Seattle,US,47.60621,-122.33207,9
 Perplexity,Toronto,CA,43.70643,-79.39864,4
 Perplexity,Washington,US,38.89511,-77.03637,3
@@ -452,31 +449,34 @@ Scale AI,Colorado Springs,US,38.83388,-104.82136,5
 Scale AI,Dayton,US,39.75895,-84.19161,1
 Scale AI,Delhi,IN,28.65195,77.23149,1
 Scale AI,Denver,US,39.73915,-104.9847,3
+Scale AI,Detroit,US,42.33143,-83.04575,1
 Scale AI,Doha,QA,25.28545,51.53096,6
 Scale AI,Dubai,AE,25.07725,55.30927,2
 Scale AI,Honolulu,US,21.30694,-157.85833,6
+Scale AI,Huntsville,US,34.7304,-86.58594,1
 Scale AI,Kuwait City,KW,29.367,47.97429,8
-Scale AI,London,GB,51.50853,-0.12574,24
+Scale AI,London,GB,51.50853,-0.12574,16
 Scale AI,Los Angeles,US,34.05223,-118.24368,1
 Scale AI,Mexico City,MX,19.42847,-99.12766,3
 Scale AI,Miami,US,25.77427,-80.19366,1
 Scale AI,New York City,US,40.71427,-74.00597,60
 Scale AI,Omaha,US,41.25626,-95.94043,4
-Scale AI,Ottawa,CA,45.41117,-75.69812,4
+Scale AI,Ottawa,CA,45.41117,-75.69812,2
 Scale AI,Riyadh,SA,24.68773,46.72185,4
 Scale AI,San Diego,US,32.71571,-117.16472,1
-Scale AI,San Francisco,US,37.77493,-122.41942,76
+Scale AI,San Francisco,US,37.77493,-122.41942,75
 Scale AI,Seattle,US,47.60621,-122.33207,7
 Scale AI,St. Louis,US,38.62727,-90.19789,6
+Scale AI,Tampa,US,27.94752,-82.45843,1
 Scale AI,Washington,US,38.89511,-77.03637,47
 Sierra,Amsterdam,NL,52.37403,4.88969,1
-Sierra,Atlanta,US,33.749,-84.38798,36
-Sierra,London,GB,51.50853,-0.12574,36
+Sierra,Atlanta,US,33.749,-84.38798,35
+Sierra,London,GB,51.50853,-0.12574,37
 Sierra,Madrid,ES,40.4165,-3.70256,4
 Sierra,Munich,DE,48.13743,11.57549,4
-Sierra,New York City,US,40.71427,-74.00597,73
+Sierra,New York City,US,40.71427,-74.00597,72
 Sierra,Paris,FR,48.85341,2.3488,3
-Sierra,San Francisco,US,37.77493,-122.41942,117
+Sierra,San Francisco,US,37.77493,-122.41942,116
 Sierra,Seoul,KR,37.566,126.9784,4
 Sierra,Singapore,SG,1.28967,103.85007,10
 Sierra,Stockholm,SE,59.32938,18.06871,2
@@ -484,25 +484,25 @@ Sierra,Sydney,AU,-33.86785,151.20732,2
 Sierra,Tokyo,JP,35.6895,139.69171,3
 Sierra,Toronto,CA,43.70643,-79.39864,8
 Sierra,Washington,US,38.89511,-77.03637,6
-Together AI,Amsterdam,NL,52.37403,4.88969,9
-Together AI,Delhi,IN,28.65195,77.23149,5
-Together AI,London,GB,51.50853,-0.12574,3
-Together AI,New York City,US,40.71427,-74.00597,1
-Together AI,San Francisco,US,37.77493,-122.41942,57
+Together AI,Amsterdam,NL,52.37403,4.88969,7
+Together AI,Bengaluru,IN,12.97194,77.59369,1
+Together AI,Delhi,IN,28.65195,77.23149,4
+Together AI,London,GB,51.50853,-0.12574,4
+Together AI,New York City,US,40.71427,-74.00597,2
+Together AI,San Francisco,US,37.77493,-122.41942,53
 Together AI,Singapore,SG,1.28967,103.85007,1
-xAI,Austin,US,30.26715,-97.74306,23
+xAI,Austin,US,30.26715,-97.74306,27
 xAI,Dubai,AE,25.07725,55.30927,1
-xAI,Dublin,IE,53.33306,-6.24889,4
-xAI,Hillsboro,US,45.52289,-122.98983,1
+xAI,Dublin,IE,53.33306,-6.24889,3
 xAI,London,GB,51.50853,-0.12574,8
 xAI,Los Angeles,US,34.05223,-118.24368,5
-xAI,Memphis,US,35.14953,-90.04898,150
+xAI,Memphis,US,35.14953,-90.04898,147
 xAI,Mexico City,MX,19.42847,-99.12766,1
-xAI,New York City,US,40.71427,-74.00597,32
-xAI,Palo Alto,US,37.44188,-122.14302,86
-xAI,San Francisco,US,37.77493,-122.41942,3
-xAI,Seattle,US,47.60621,-122.33207,8
-xAI,Singapore,SG,1.28967,103.85007,6
-xAI,Southaven,US,34.98898,-90.01259,117
+xAI,New York City,US,40.71427,-74.00597,30
+xAI,Palo Alto,US,37.44188,-122.14302,91
+xAI,Seattle,US,47.60621,-122.33207,9
+xAI,Singapore,SG,1.28967,103.85007,5
+xAI,Southaven,US,34.98898,-90.01259,115
+xAI,São Paulo,BR,-23.5475,-46.63611,1
 xAI,Tokyo,JP,35.6895,139.69171,4
-xAI,Washington,US,38.89511,-77.03637,20
+xAI,Washington,US,38.89511,-77.03637,18

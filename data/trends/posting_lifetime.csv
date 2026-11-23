@@ -1,33 +1,33 @@
 company_name,median_days_open,closed_postings,role_family
-Anthropic,41.0,859,All roles
-OpenAI,41.0,1149,All roles
-Anthropic,26.0,21,Data & Analytics
-Anthropic,58.0,45,Data Center & Facilities
-Anthropic,42.0,121,"Finance, Legal & People"
+Anthropic,41.0,927,All roles
+OpenAI,42.0,1216,All roles
+Anthropic,31.0,21,Data & Analytics
+Anthropic,50.5,52,Data Center & Facilities
+Anthropic,46.0,131,"Finance, Legal & People"
 Anthropic,88.0,5,Hardware & Silicon
-Anthropic,47.0,52,Infrastructure & SRE
+Anthropic,47.0,62,Infrastructure & SRE
 Anthropic,64.5,22,ML / AI Engineering
-Anthropic,44.0,59,Marketing & Communications
+Anthropic,44.0,64,Marketing & Communications
 Anthropic,17.0,2,Other
-Anthropic,41.0,35,Product & Design
+Anthropic,41.5,36,Product & Design
 Anthropic,35.5,20,Program Management
-Anthropic,54.0,21,Research
-Anthropic,39.0,79,"Safety, Policy & Trust"
-Anthropic,36.0,297,Sales & Go-to-Market
-Anthropic,42.0,35,Security & Privacy
-Anthropic,47.0,45,Software Engineering
-OpenAI,38.5,26,Data & Analytics
-OpenAI,50.0,48,Data Center & Facilities
-OpenAI,45.0,156,"Finance, Legal & People"
-OpenAI,67.0,34,Hardware & Silicon
-OpenAI,51.0,60,Infrastructure & SRE
-OpenAI,62.5,34,ML / AI Engineering
-OpenAI,31.5,132,Marketing & Communications
-OpenAI,52.0,16,Other
-OpenAI,26.0,57,Product & Design
-OpenAI,35.0,39,Program Management
-OpenAI,31.0,26,Research
+Anthropic,54.0,23,Research
+Anthropic,43.0,87,"Safety, Policy & Trust"
+Anthropic,36.0,317,Sales & Go-to-Market
+Anthropic,44.0,40,Security & Privacy
+Anthropic,42.0,45,Software Engineering
+OpenAI,43.5,28,Data & Analytics
+OpenAI,47.0,50,Data Center & Facilities
+OpenAI,46.0,163,"Finance, Legal & People"
+OpenAI,67.0,35,Hardware & Silicon
+OpenAI,54.0,65,Infrastructure & SRE
+OpenAI,69.5,36,ML / AI Engineering
+OpenAI,32.0,138,Marketing & Communications
+OpenAI,50.0,17,Other
+OpenAI,26.0,59,Product & Design
+OpenAI,35.0,40,Program Management
+OpenAI,40.0,33,Research
 OpenAI,44.5,56,"Safety, Policy & Trust"
-OpenAI,41.0,327,Sales & Go-to-Market
-OpenAI,59.0,31,Security & Privacy
-OpenAI,42.0,107,Software Engineering
+OpenAI,42.0,355,Sales & Go-to-Market
+OpenAI,56.0,32,Security & Privacy
+OpenAI,42.0,109,Software Engineering
