@@ -5,7 +5,7 @@ frozen_file,series,company,h,target_week,actual,point,abs_err,naive_abs_err,in_8
 2026-11-10.csv,openai_open,OpenAI,2,2026-11-16,838.0,823.0,15.0,27.0,True
 2026-11-10.csv,google_open,Google,1,2026-11-09,3229.0,3121.0,108.0,47.0,True
 2026-11-10.csv,google_open,Google,2,2026-11-16,3081.5,3037.0,44.5,100.5,True
-2026-11-10.csv,google_open,Google,3,2026-11-23,2946.0,3011.0,65.0,236.0,True
+2026-11-10.csv,google_open,Google,3,2026-11-23,2981.0,3011.0,30.0,201.0,True
 2026-11-10.csv,anthropic_open_gtm,Anthropic,1,2026-11-09,231.1,222.2,8.900000000000006,8.099999999999994,True
 2026-11-10.csv,anthropic_open_gtm,Anthropic,2,2026-11-16,228.0,221.9,6.099999999999994,5.0,True
 2026-11-10.csv,anthropic_open_research,Anthropic,1,2026-11-09,113.1,117.0,3.9000000000000057,3.9000000000000057,False

@@ -39,11 +39,11 @@
     ],
     [
      "Audit & SOX",
-     3.3
+     3.7
     ],
     [
      "Security Compliance (SOC 2, ISO, FedRAMP)",
-     3.1
+     3.2
     ]
    ],
    "top_hubs": [
@@ -146,7 +146,7 @@
      "1.5× the share at the other three companies",
      "169 new in the last 13 weeks vs 118 in the 13 weeks before"
     ],
-    "strength": 312.59
+    "strength": 313.91
    },
    {
     "key_fact": "12 → 19 new roles per 13 weeks (1.6×)",
@@ -159,7 +159,7 @@
     "confidence": "likely",
     "open_roles": 24,
     "share_of_open": 0.038,
-    "lift_vs_peers": 3.53,
+    "lift_vs_peers": 3.46,
     "new_13w": 19,
     "prior_13w": 12,
     "growth": 1.58,
@@ -189,7 +189,7 @@
      "3.5× the share at the other three companies",
      "19 new in the last 13 weeks vs 12 in the 13 weeks before"
     ],
-    "strength": 214.73
+    "strength": 210.26
    },
    {
     "key_fact": "55 open roles, 3.8× the share at peers",
@@ -248,7 +248,7 @@
     "confidence": "likely",
     "open_roles": 15,
     "share_of_open": 0.024,
-    "lift_vs_peers": 1.31,
+    "lift_vs_peers": 1.56,
     "new_13w": 20,
     "prior_13w": 7,
     "growth": 2.86,
@@ -275,10 +275,10 @@
     "corroboration": [],
     "signal": [
      "15 open roles (2% of Anthropic's open postings)",
-     "1.3× the share at the other three companies",
+     "1.6× the share at the other three companies",
      "20 new in the last 13 weeks vs 7 in the 13 weeks before"
     ],
-    "strength": 89.86
+    "strength": 107.14
    }
   ],
   "expansions": [
@@ -443,14 +443,14 @@
     ],
     [
      "Causal Inference & Experimentation",
-     4.1
-    ],
-    [
-     "Observability",
-     2.8
+     3.9
     ],
     [
      "Go-to-Market Strategy",
+     2.8
+    ],
+    [
+     "Observability",
      2.7
     ]
    ],
@@ -493,12 +493,12 @@
     "change_pct": 127,
     "source": "EPO Open Patent Services (publications naming the company as applicant)",
     "recent_patent_titles": [
-     "System and method for providing structured terminal data to an ai model for automated software development",
      "Isolation of automated software development with generative response engines using two different network interfaces",
+     "System and method for providing structured terminal data to an ai model for automated software development",
      "Repository code change proposal for automated software development by generative response engines",
-     "Agentic software development system using mirrored containerized environments",
-     "Assisted debugging with generative response engine",
-     "Conditional inference-time policy enforcement system for generative ai models"
+     "Change proposal for automated software development by generative response engines",
+     "In-ear silent-speech detection system",
+     "Agentic software development system using mirrored containerized environments"
     ]
    },
    "funding": []
@@ -516,7 +516,7 @@
     "confidence": "confirmed",
     "open_roles": 222,
     "share_of_open": 0.261,
-    "lift_vs_peers": 1.69,
+    "lift_vs_peers": 1.7,
     "new_13w": 258,
     "prior_13w": 193,
     "growth": 1.34,
@@ -542,6 +542,12 @@
     ],
     "corroboration": [
      {
+      "date": "2026-11-24",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": "OpenAI newsroom"
+     },
+     {
       "date": "2026-11-18",
       "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
       "url": "https://openai.com/business/customer-stories/sumitomo-life",
@@ -552,12 +558,6 @@
       "title": "Introducing ChatGPT for Sales",
       "url": "https://openai.com/index/introducing-chatgpt-for-sales",
       "source": "OpenAI newsroom"
-     },
-     {
-      "date": "2026-11-16",
-      "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-      "url": "https://openai.com/index/lvmh-media-division-partnership",
-      "source": "OpenAI newsroom"
      }
     ],
     "signal": [
@@ -565,7 +565,7 @@
      "1.7× the share at the other three companies",
      "258 new in the last 13 weeks vs 193 in the 13 weeks before"
     ],
-    "strength": 502.68
+    "strength": 505.05
    },
    {
     "key_fact": "57 → 87 new roles per 13 weeks (1.5×)",
@@ -734,7 +734,7 @@
      "1.5× the share at the other three companies",
      "101 new in the last 13 weeks vs 57 in the 13 weeks before"
     ],
-    "strength": 277.43
+    "strength": 275.73
    }
   ],
   "expansions": [
@@ -959,19 +959,19 @@
    "distinctive_skills": [
     [
      "CUDA",
-     11.6
+     11.0
     ],
     [
      "Networking Hardware (InfiniBand, Ethernet)",
      6.3
     ],
     [
-     "EDA Tools",
-     5.8
+     "Computer Architecture",
+     6.3
     ],
     [
      "Parallel Programming",
-     5.7
+     5.5
     ]
    ],
    "top_hubs": [
@@ -989,8 +989,8 @@
     ]
    ],
    "nearest_peer": [
-    "Google",
-    0.5771
+    "OpenAI",
+    0.5694
    ],
    "recent_models": [
     [
@@ -1018,12 +1018,12 @@
     "change_pct": 72,
     "source": "EPO Open Patent Services (publications naming the company as applicant)",
     "recent_patent_titles": [
-     "Restructured key value data compression",
-     "Image synthesis using one or more neural networks",
-     "Interposer on pcb system assembly",
-     "Identity-based speaker targeting for automatic speech translation systems and applications",
-     "Compiler-scheduled triangular update neural network",
-     "Method to compensate supply voltage fluctuation in an integrated circuit"
+     "Drowsiness detection using contextual blink features",
+     "Leak detection by capillary action",
+     "Program instruction error correlator",
+     "Object boundary detection for autonomous and semi-autonomous systems and applications",
+     "Interface with integrated radar processing logic",
+     "Neural network inferencing with token reuse"
     ]
    },
    "funding": []
@@ -1040,7 +1040,7 @@
     "confidence": "confirmed",
     "open_roles": 227,
     "share_of_open": 0.085,
-    "lift_vs_peers": 5.0,
+    "lift_vs_peers": 4.76,
     "new_13w": 198,
     "prior_13w": 28,
     "growth": 7.07,
@@ -1086,7 +1086,7 @@
     ],
     "signal": [
      "227 open roles (9% of NVIDIA's open postings)",
-     "5.0× the share at the other three companies",
+     "4.8× the share at the other three companies",
      "198 new in the last 13 weeks vs 28 in the 13 weeks before"
     ],
     "strength": 2724
@@ -1102,7 +1102,7 @@
     "confidence": "likely",
     "open_roles": 111,
     "share_of_open": 0.042,
-    "lift_vs_peers": 10.87,
+    "lift_vs_peers": 9.78,
     "new_13w": 107,
     "prior_13w": 3,
     "growth": 35.67,
@@ -1129,7 +1129,7 @@
     "corroboration": [],
     "signal": [
      "111 open roles (4% of NVIDIA's open postings)",
-     "10.9× the share at the other three companies",
+     "9.8× the share at the other three companies",
      "107 new in the last 13 weeks vs 3 in the 13 weeks before"
     ],
     "strength": 1332
@@ -1238,7 +1238,7 @@
      "0.6× the share at the other three companies",
      "319 new in the last 13 weeks vs 24 in the 13 weeks before"
     ],
-    "strength": 561.88
+    "strength": 565.09
    }
   ],
   "expansions": []
@@ -1251,12 +1251,12 @@
    "size": {
     "metric": "Google open roles",
     "week": "2026-11-23",
-    "value": 2946.0
+    "value": 2981.0
    },
    "postings_analysed": 865,
-   "change_6m_pct": -30,
-   "forecast_next_8_weeks_pct": 20,
-   "technical_share_pct": 38,
+   "change_6m_pct": -29,
+   "forecast_next_8_weeks_pct": 19,
+   "technical_share_pct": 39,
    "pay_mid_usd": null,
    "top_roles": [
     [
@@ -1265,29 +1265,29 @@
     ],
     [
      "Infrastructure & SRE",
-     11
+     13
     ],
     [
      "Software Engineering",
-     9
+     8
     ]
    ],
    "distinctive_skills": [
     [
      "Natural Language Processing",
-     6.7
+     7.1
     ],
     [
      "Java",
-     4.6
+     5.0
     ],
     [
-     "People Management",
-     4.0
+     "Ranking & Search",
+     4.7
     ],
     [
      "Google Cloud",
-     3.9
+     4.1
     ]
    ],
    "top_hubs": [
@@ -1296,17 +1296,17 @@
      7
     ],
     [
-     "Bangalore",
-     6
+     "Tokyo",
+     7
     ],
     [
-     "Tokyo",
+     "Bangalore",
      6
     ]
    ],
    "nearest_peer": [
     "OpenAI",
-    0.5873
+    0.5773
    ],
    "recent_models": [
     [
@@ -1334,19 +1334,19 @@
     "change_pct": -18,
     "source": "EPO Open Patent Services (publications naming the company as applicant)",
     "recent_patent_titles": [
-     "Live multimodal generative chat interface",
-     "Object attribute editing in images using generative neural networks",
-     "Systems and methods for real-time multi-document capture using machine learning models",
-     "Seamless connection, authentication, and encryption for nearby network devices",
-     "Methods and devices using advertisement frames for nearby network communication",
-     "Flexible carrier aggregation methods for wireless communication devices"
+     "Privacy-preserving lifecycle tracking for computing devices",
+     "User interface for simplified and integrated interaction with multiple applications",
+     "Constraint optimization using improved data management",
+     "Enhanced location matching",
+     "Systems and methods for fine-tuning generative models for detecting the relevance of content items",
+     "System and methods for providing multimodal search query suggestions"
     ]
    },
    "funding": []
   },
   "claims": [
    {
-    "key_fact": "30 open roles, 4.0× the share at peers",
+    "key_fact": "35 open roles, 4.6× the share at peers",
     "concentrated_in": [
      "Tel Aviv",
      "Haifa",
@@ -1356,126 +1356,121 @@
     "label": "Designing its own chips",
     "reading": "Chip-design and verification roles mean in-house silicon, which cuts dependence on GPU suppliers.",
     "confidence": "likely",
-    "open_roles": 30,
-    "share_of_open": 0.035,
-    "lift_vs_peers": 3.96,
+    "open_roles": 35,
+    "share_of_open": 0.04,
+    "lift_vs_peers": 4.63,
     "new_13w": null,
     "prior_13w": null,
     "growth": null,
     "cities": [
      [
       "Tel Aviv",
-      15
+      17
      ],
      [
       "Haifa",
-      15
+      17
      ],
      [
       "Bangalore",
-      7
+      8
      ]
     ],
     "examples": [
-     "RTL Design Engineer, Silicon Engineering",
-     "RTL Design Engineer, Google",
-     "CPU RTL Design Engineer, Datapath and Execution Units",
-     "Edge-AI SOC Verification Lead, Google Cloud"
+     "Senior Design Verification Engineer, Google Cloud",
+     "Senior Design Verification Engineer, TPU Compute",
+     "Senior SoC Formal Verification Engineer, Google Cloud",
+     "Senior Hardware Emulation Engineer, Google TPU"
     ],
     "corroboration": [],
     "signal": [
-     "30 open roles (3% of Google's open postings)",
-     "4.0× the share at the other three companies"
+     "35 open roles (4% of Google's open postings)",
+     "4.6× the share at the other three companies"
     ],
-    "strength": 190.29
+    "strength": 224.0
    },
    {
-    "key_fact": "27 open roles, 2.4× the share at peers",
-    "concentrated_in": [
-     "Sunnyvale",
-     "New York",
-     "Reston"
-    ],
+    "key_fact": "22 open roles, 2.0× the share at peers",
+    "concentrated_in": [],
     "id": "dc_build",
     "label": "Building its own data centers",
     "reading": "Power, cooling, construction and site roles mean the company is building or running its own compute sites instead of only renting cloud capacity.",
     "confidence": "likely",
-    "open_roles": 27,
-    "share_of_open": 0.031,
-    "lift_vs_peers": 2.44,
+    "open_roles": 22,
+    "share_of_open": 0.025,
+    "lift_vs_peers": 1.99,
     "new_13w": null,
     "prior_13w": null,
     "growth": null,
     "cities": [
      [
-      "Sunnyvale",
-      6
+      "Austin",
+      4
      ],
      [
-      "New York",
-      6
+      "Council Bluffs",
+      4
      ],
      [
-      "Reston",
-      6
+      "London",
+      4
      ]
     ],
     "examples": [
      "Technical Program Manager, Data Center Construction/Projects",
      "Senior Operations Engineer, Third Party Data Center Facilities",
-     "Data Center Electrical Engineer",
-     "Electrical Engineer, Data Center"
+     "Data Center Operations Manager, CSCS Deployments",
+     "Electrical Facilities Engineer, Data Center Operations"
     ],
     "corroboration": [],
     "signal": [
-     "27 open roles (3% of Google's open postings)",
-     "2.4× the share at the other three companies"
+     "22 open roles (3% of Google's open postings)",
+     "2.0× the share at the other three companies"
     ],
-    "strength": 105.46
+    "strength": 70.02
    },
    {
-    "key_fact": "15 open roles",
+    "key_fact": "16 open roles",
     "concentrated_in": [
      "Washington",
-     "Reston",
-     "Austin"
+     "Reston"
     ],
     "id": "government",
     "label": "Selling to government and defense",
     "reading": "Security-clearance and public-sector roles point to contracts with government and defense customers, which need cleared staff on site.",
-    "confidence": "watch",
-    "open_roles": 15,
-    "share_of_open": 0.017,
-    "lift_vs_peers": 1.29,
+    "confidence": "likely",
+    "open_roles": 16,
+    "share_of_open": 0.018,
+    "lift_vs_peers": 1.37,
     "new_13w": null,
     "prior_13w": null,
     "growth": null,
     "cities": [
      [
       "Washington",
-      7
+      6
      ],
      [
       "Reston",
-      7
+      6
      ],
      [
-      "Austin",
-      3
+      "New York",
+      2
      ]
     ],
     "examples": [
-     "Customer Engineer, Platform, Federal Financials, Google Public Sector",
-     "Customer Engineer, Platform, Public Sector, Google Cloud",
-     "Customer Engineer, Databases, Google Public Sector",
-     "Field Sales Representative, U.S. Department of Energy, Google Public Sector"
+     "Field Sales Representative, NASA, Google Public Sector",
+     "Field Sales Representative, Civilian, Google Public Sector",
+     "Field Sales Representative, U.S. Department of Energy, Google Public Sector",
+     "Customer Engineer, Platform, Public Sector, Google Cloud"
     ],
     "corroboration": [],
     "signal": [
-     "15 open roles (2% of Google's open postings)",
-     "1.3× the share at the other three companies"
+     "16 open roles (2% of Google's open postings)",
+     "1.4× the share at the other three companies"
     ],
-    "strength": 30.87
+    "strength": 35.13
    }
   ],
   "expansions": []

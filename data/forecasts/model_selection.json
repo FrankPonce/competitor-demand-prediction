@@ -29,10 +29,10 @@
   },
   "google_open": {
     "model": "snaive",
-    "mase": 3.062,
-    "naive_mase": 3.845,
+    "mase": 3.055,
+    "naive_mase": 3.838,
     "skill_vs_naive": 0.204,
-    "mean_bias_h8": 68.6,
+    "mean_bias_h8": 70.1,
     "arima_order": [
       1,
       1,
