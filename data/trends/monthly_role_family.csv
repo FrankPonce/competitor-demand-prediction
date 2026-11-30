@@ -83,7 +83,7 @@ Anthropic,2026-08,Security & Privacy,17,0.0614
 Anthropic,2026-08,Software Engineering,14,0.0505
 Anthropic,2026-09,Data & Analytics,5,0.023
 Anthropic,2026-09,Data Center & Facilities,4,0.0184
-Anthropic,2026-09,"Finance, Legal & People",36,0.1659
+Anthropic,2026-09,"Finance, Legal & People",37,0.1705
 Anthropic,2026-09,Hardware & Silicon,1,0.0046
 Anthropic,2026-09,Infrastructure & SRE,16,0.0737
 Anthropic,2026-09,ML / AI Engineering,13,0.0599
@@ -92,7 +92,7 @@ Anthropic,2026-09,Product & Design,7,0.0323
 Anthropic,2026-09,Program Management,3,0.0138
 Anthropic,2026-09,Research,7,0.0323
 Anthropic,2026-09,"Safety, Policy & Trust",16,0.0737
-Anthropic,2026-09,Sales & Go-to-Market,71,0.3272
+Anthropic,2026-09,Sales & Go-to-Market,70,0.3226
 Anthropic,2026-09,Security & Privacy,10,0.0461
 Anthropic,2026-09,Software Engineering,18,0.0829
 Anthropic,2026-10,Data & Analytics,5,0.0233
@@ -110,19 +110,19 @@ Anthropic,2026-10,"Safety, Policy & Trust",16,0.0744
 Anthropic,2026-10,Sales & Go-to-Market,69,0.3209
 Anthropic,2026-10,Security & Privacy,12,0.0558
 Anthropic,2026-10,Software Engineering,14,0.0651
-Anthropic,2026-11,Data & Analytics,2,0.0142
-Anthropic,2026-11,Data Center & Facilities,9,0.0638
-Anthropic,2026-11,"Finance, Legal & People",16,0.1135
-Anthropic,2026-11,Infrastructure & SRE,10,0.0709
-Anthropic,2026-11,ML / AI Engineering,2,0.0142
-Anthropic,2026-11,Marketing & Communications,8,0.0567
-Anthropic,2026-11,Product & Design,5,0.0355
-Anthropic,2026-11,Program Management,4,0.0284
-Anthropic,2026-11,Research,10,0.0709
-Anthropic,2026-11,"Safety, Policy & Trust",4,0.0284
-Anthropic,2026-11,Sales & Go-to-Market,58,0.4113
-Anthropic,2026-11,Security & Privacy,5,0.0355
-Anthropic,2026-11,Software Engineering,8,0.0567
+Anthropic,2026-11,Data & Analytics,2,0.0132
+Anthropic,2026-11,Data Center & Facilities,11,0.0724
+Anthropic,2026-11,"Finance, Legal & People",17,0.1118
+Anthropic,2026-11,Infrastructure & SRE,10,0.0658
+Anthropic,2026-11,ML / AI Engineering,2,0.0132
+Anthropic,2026-11,Marketing & Communications,8,0.0526
+Anthropic,2026-11,Product & Design,5,0.0329
+Anthropic,2026-11,Program Management,4,0.0263
+Anthropic,2026-11,Research,10,0.0658
+Anthropic,2026-11,"Safety, Policy & Trust",5,0.0329
+Anthropic,2026-11,Sales & Go-to-Market,63,0.4145
+Anthropic,2026-11,Security & Privacy,6,0.0395
+Anthropic,2026-11,Software Engineering,9,0.0592
 OpenAI,2026-03,Data & Analytics,2,0.0202
 OpenAI,2026-03,Data Center & Facilities,4,0.0404
 OpenAI,2026-03,"Finance, Legal & People",14,0.1414
@@ -227,10 +227,10 @@ OpenAI,2026-09,Security & Privacy,4,0.0149
 OpenAI,2026-09,Software Engineering,41,0.1524
 OpenAI,2026-10,Data & Analytics,6,0.027
 OpenAI,2026-10,Data Center & Facilities,12,0.0541
-OpenAI,2026-10,"Finance, Legal & People",32,0.1441
+OpenAI,2026-10,"Finance, Legal & People",33,0.1486
 OpenAI,2026-10,Hardware & Silicon,5,0.0225
 OpenAI,2026-10,Infrastructure & SRE,16,0.0721
-OpenAI,2026-10,ML / AI Engineering,12,0.0541
+OpenAI,2026-10,ML / AI Engineering,11,0.0495
 OpenAI,2026-10,Marketing & Communications,19,0.0856
 OpenAI,2026-10,Other,2,0.009
 OpenAI,2026-10,Product & Design,14,0.0631
@@ -240,18 +240,18 @@ OpenAI,2026-10,"Safety, Policy & Trust",7,0.0315
 OpenAI,2026-10,Sales & Go-to-Market,47,0.2117
 OpenAI,2026-10,Security & Privacy,6,0.027
 OpenAI,2026-10,Software Engineering,28,0.1261
-OpenAI,2026-11,Data & Analytics,6,0.0259
-OpenAI,2026-11,Data Center & Facilities,7,0.0302
-OpenAI,2026-11,"Finance, Legal & People",13,0.056
-OpenAI,2026-11,Hardware & Silicon,6,0.0259
-OpenAI,2026-11,Infrastructure & SRE,7,0.0302
-OpenAI,2026-11,ML / AI Engineering,8,0.0345
-OpenAI,2026-11,Marketing & Communications,21,0.0905
-OpenAI,2026-11,Other,1,0.0043
-OpenAI,2026-11,Product & Design,11,0.0474
-OpenAI,2026-11,Program Management,5,0.0216
-OpenAI,2026-11,Research,10,0.0431
-OpenAI,2026-11,"Safety, Policy & Trust",15,0.0647
-OpenAI,2026-11,Sales & Go-to-Market,98,0.4224
-OpenAI,2026-11,Security & Privacy,7,0.0302
-OpenAI,2026-11,Software Engineering,17,0.0733
+OpenAI,2026-11,Data & Analytics,6,0.0215
+OpenAI,2026-11,Data Center & Facilities,8,0.0287
+OpenAI,2026-11,"Finance, Legal & People",18,0.0645
+OpenAI,2026-11,Hardware & Silicon,9,0.0323
+OpenAI,2026-11,Infrastructure & SRE,7,0.0251
+OpenAI,2026-11,ML / AI Engineering,11,0.0394
+OpenAI,2026-11,Marketing & Communications,22,0.0789
+OpenAI,2026-11,Other,1,0.0036
+OpenAI,2026-11,Product & Design,14,0.0502
+OpenAI,2026-11,Program Management,8,0.0287
+OpenAI,2026-11,Research,10,0.0358
+OpenAI,2026-11,"Safety, Policy & Trust",15,0.0538
+OpenAI,2026-11,Sales & Go-to-Market,118,0.4229
+OpenAI,2026-11,Security & Privacy,8,0.0287
+OpenAI,2026-11,Software Engineering,24,0.086
