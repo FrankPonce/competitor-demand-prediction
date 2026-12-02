@@ -1,5 +1,5 @@
 date,company,open_roles,capture,source
-2024-05-14,Anthropic,102,20240514164718,boards.greenhouse.io/anthropic
+2024-05-14,Anthropic,81,20240514164718,boards.greenhouse.io/anthropic
 2024-05-20,Anthropic,102,20240520072258,boards.greenhouse.io/anthropic
 2024-06-05,Anthropic,117,20240605225139,boards.greenhouse.io/anthropic
 2024-06-11,Anthropic,122,20240611060327,boards.greenhouse.io/anthropic
@@ -53,7 +53,7 @@ date,company,open_roles,capture,source
 2025-07-09,Anthropic,215,20250709063027,job-boards.greenhouse.io/anthropic
 2025-07-14,Anthropic,208,20250714085021,job-boards.greenhouse.io/anthropic
 2025-07-25,Anthropic,185,20250725074131,job-boards.greenhouse.io/anthropic
-2025-07-29,Anthropic,185,20250729000150,job-boards.greenhouse.io/anthropic
+2025-07-29,Anthropic,190,20250729000150,job-boards.greenhouse.io/anthropic
 2025-08-04,Anthropic,189,20250804025338,job-boards.greenhouse.io/anthropic
 2025-08-11,Anthropic,189,20250811064144,job-boards.greenhouse.io/anthropic
 2025-08-25,Anthropic,179,20250825024535,job-boards.greenhouse.io/anthropic
@@ -102,6 +102,10 @@ date,company,open_roles,capture,source
 2026-10-12,Anthropic,646,20261012120120,job-boards.greenhouse.io/anthropic
 2026-10-19,Anthropic,667,20261019234016,job-boards.greenhouse.io/anthropic
 2026-10-28,Anthropic,678,20261028162459,job-boards.greenhouse.io/anthropic
+2026-11-02,Anthropic,680,20261102143849,job-boards.greenhouse.io/anthropic
+2026-11-09,Anthropic,677,20261109072906,job-boards.greenhouse.io/anthropic
+2026-11-17,Anthropic,659,20261117232144,job-boards.greenhouse.io/anthropic
+2026-11-23,Anthropic,636,20261123155450,job-boards.greenhouse.io/anthropic
 2023-06-28,Google,1975,20230628015134,www.google.com/about/careers/applications/jobs/results
 2023-07-09,Google,1959,20230709134103,www.google.com/about/careers/applications/jobs/results
 2023-07-10,Google,1949,20230710173542,www.google.com/about/careers/applications/jobs/results
@@ -119,7 +123,7 @@ date,company,open_roles,capture,source
 2023-11-12,Google,1473,20231112232000,www.google.com/about/careers/applications/jobs/results
 2023-11-27,Google,1369,20231127164853,www.google.com/about/careers/applications/jobs/results
 2023-12-11,Google,1360,20231211134923,www.google.com/about/careers/applications/jobs/results
-2023-12-25,Google,1423,20231225055534,www.google.com/about/careers/applications/jobs/results
+2023-12-25,Google,1388,20231225055534,www.google.com/about/careers/applications/jobs/results
 2024-01-02,Google,1390,20240102164619,www.google.com/about/careers/applications/jobs/results
 2024-01-10,Google,1622,20240110232536,www.google.com/about/careers/applications/jobs/results
 2024-01-15,Google,1595,20240115021414,www.google.com/about/careers/applications/jobs/results
@@ -139,7 +143,7 @@ date,company,open_roles,capture,source
 2024-05-29,Google,2525,20240529144555,www.google.com/about/careers/applications/jobs/results
 2024-06-06,Google,2517,20240606001752,www.google.com/about/careers/applications/jobs/results
 2024-06-12,Google,2390,20240612113429,www.google.com/about/careers/applications/jobs/results
-2024-06-17,Google,2345,20240617190814,www.google.com/about/careers/applications/jobs/results
+2024-06-17,Google,2360,20240617190814,www.google.com/about/careers/applications/jobs/results
 2024-06-24,Google,2435,20240624005839,www.google.com/about/careers/applications/jobs/results
 2024-07-06,Google,2415,20240706014545,www.google.com/about/careers/applications/jobs/results
 2024-07-11,Google,2443,20240711134347,www.google.com/about/careers/applications/jobs/results
@@ -251,4 +255,8 @@ date,company,open_roles,capture,source
 2026-10-14,Google,3559,20261014203328,www.google.com/about/careers/applications/jobs/results
 2026-10-20,Google,3837,20261020194123,www.google.com/about/careers/applications/jobs/results
 2026-10-27,Google,3446,20261027133553,www.google.com/about/careers/applications/jobs/results
-2026-11-04,Google,3182,20261104020923,www.google.com/about/careers/applications/jobs/results
+2026-11-02,Google,3337,20261102075316,www.google.com/about/careers/applications/jobs/results
+2026-11-09,Google,3186,20261109134642,www.google.com/about/careers/applications/jobs/results
+2026-11-16,Google,3142,20261116034016,www.google.com/about/careers/applications/jobs/results
+2026-11-25,Google,3021,20261125133826,www.google.com/about/careers/applications/jobs/results
+2026-11-30,Google,2753,20261130132955,www.google.com/about/careers/applications/jobs/results

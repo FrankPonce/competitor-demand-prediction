@@ -1,10 +1,10 @@
 {
   "anthropic_open": {
     "model": "ensemble",
-    "mase": 4.866,
-    "naive_mase": 5.927,
-    "skill_vs_naive": 0.179,
-    "mean_bias_h8": 38.9,
+    "mase": 4.713,
+    "naive_mase": 5.76,
+    "skill_vs_naive": 0.182,
+    "mean_bias_h8": 39.3,
     "arima_order": [
       2,
       1,
@@ -29,10 +29,10 @@
   },
   "google_open": {
     "model": "snaive",
-    "mase": 3.241,
-    "naive_mase": 4.03,
-    "skill_vs_naive": 0.196,
-    "mean_bias_h8": 62.7,
+    "mase": 3.268,
+    "naive_mase": 4.07,
+    "skill_vs_naive": 0.197,
+    "mean_bias_h8": 70.9,
     "arima_order": [
       1,
       1,
@@ -197,10 +197,10 @@
   },
   "openai_new": {
     "model": "ets",
-    "mase": 0.594,
+    "mase": 0.595,
     "naive_mase": 0.749,
-    "skill_vs_naive": 0.207,
-    "mean_bias_h8": -2.3,
+    "skill_vs_naive": 0.205,
+    "mean_bias_h8": -2.4,
     "arima_order": [
       0,
       1,

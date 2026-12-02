@@ -475,10 +475,10 @@
     "change_pct": 127,
     "source": "EPO Open Patent Services (publications naming the company as applicant)",
     "recent_patent_titles": [
-     "Isolation of automated software development with generative response engines using two different network interfaces",
      "System and method for providing structured terminal data to an ai model for automated software development",
-     "Change proposal for automated software development by generative response engines",
+     "Isolation of automated software development with generative response engines using two different network interfaces",
      "Repository code change proposal for automated software development by generative response engines",
+     "Change proposal for automated software development by generative response engines",
      "In-ear silent-speech detection system",
      "Agentic software development system using mirrored containerized environments"
     ]
@@ -524,6 +524,12 @@
     ],
     "corroboration": [
      {
+      "date": "2026-12-01",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI newsroom"
+     },
+     {
       "date": "2026-11-30",
       "title": "Netomi unlocks the agentic web for the enterprise",
       "url": "https://openai.com/business/customer-stories/netomi-2026",
@@ -533,12 +539,6 @@
       "date": "2026-11-24",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI newsroom"
-     },
-     {
-      "date": "2026-11-18",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
       "source": "OpenAI newsroom"
      }
     ],
@@ -620,7 +620,7 @@
     "id": "devices",
     "label": "Building hardware devices",
     "reading": "Hardware, manufacturing and supply-chain roles suggest a physical product in development.",
-    "confidence": "likely",
+    "confidence": "confirmed",
     "open_roles": 38,
     "share_of_open": 0.044,
     "lift_vs_peers": 6.88,
@@ -647,7 +647,20 @@
      "Software Engineer, HSM Infrastructure Security, Consumer Devices",
      "Manufacturing Quality Engineer, Data Center Equipment"
     ],
-    "corroboration": [],
+    "corroboration": [
+     {
+      "date": "2026-12-02",
+      "title": "Apple alleges OpenAI stole 481 secrets , calls out hardware chief",
+      "url": "https://www.citizensvoice.com/2026/12/01/apple-openai-stolen-secrets/",
+      "source": "citizensvoice.com"
+     },
+     {
+      "date": "2026-12-02",
+      "title": "Apple expands OpenAI trade secrets claim to 481 , targets hardware chief Tang Tan",
+      "url": "https://www.digitimes.com/news/a20261201VL214/apple-openai-hardware-legal-iphone.html",
+      "source": "digitimes.com"
+     }
+    ],
     "signal": [
      "38 open roles (4% of OpenAI's open postings)",
      "6.9× the share at the other three companies",
@@ -693,6 +706,12 @@
     ],
     "corroboration": [
      {
+      "date": "2026-12-01",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI newsroom"
+     },
+     {
       "date": "2026-11-30",
       "title": "Netomi unlocks the agentic web for the enterprise",
       "url": "https://openai.com/business/customer-stories/netomi-2026",
@@ -702,12 +721,6 @@
       "date": "2026-11-19",
       "title": "Deploying Daybreak Red",
       "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "source": "OpenAI newsroom"
-     },
-     {
-      "date": "2026-11-18",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
       "source": "OpenAI newsroom"
      }
     ],
@@ -1048,6 +1061,12 @@
     ],
     "corroboration": [
      {
+      "date": "2026-12-01",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "source": "NVIDIA newsroom"
+     },
+     {
       "date": "2026-11-16",
       "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
       "url": "https://blogs.nvidia.com/blog/lambda-photonics/",
@@ -1057,12 +1076,6 @@
       "date": "2026-11-09",
       "title": "NVIDIA, Rebellions and SK Telecom Announce Collaboration to Advance Sovereign AI Infrastructure With NVIDIA NVLink Fusion",
       "url": "https://nvidianews.nvidia.com/news/nvidia-rebellions-and-sk-telecom-announce-collaboration-to-advance-sovereign-ai-infrastructure-with-nvidia-nvlink-fusion",
-      "source": "NVIDIA newsroom"
-     },
-     {
-      "date": "2026-11-06",
-      "title": "How NVIDIA Open Source Tools Are Helping Researchers Build Next-Generation 6G Networks",
-      "url": "https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks/",
       "source": "NVIDIA newsroom"
      }
     ],
@@ -1153,15 +1166,21 @@
     ],
     "corroboration": [
      {
-      "date": "2026-11-09",
-      "title": "Korea Advances Physical AI Across Industries With NVIDIA",
-      "url": "https://blogs.nvidia.com/blog/korea-physical-ai-ecosystem/",
+      "date": "2026-12-01",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
       "source": "NVIDIA newsroom"
      },
      {
-      "date": "2026-11-09",
-      "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
-      "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
+      "date": "2026-12-01",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "source": "NVIDIA newsroom"
+     },
+     {
+      "date": "2026-12-01",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
       "source": "NVIDIA newsroom"
      }
     ],
@@ -1202,12 +1221,24 @@
      ]
     ],
     "examples": [
-     "Senior Solutions Architect - Generative AI",
      "Senior Solutions Architect, Agent Infrastructure and Security",
+     "Senior Solutions Architect - Generative AI",
      "Senior Solutions Architect, AI Performance Engineering",
-     "Senior Solutions Architect, AI Infrastructure"
+     "Senior Solutions Architect, Open Models"
     ],
     "corroboration": [
+     {
+      "date": "2026-12-01",
+      "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "source": "NVIDIA newsroom"
+     },
+     {
+      "date": "2026-12-01",
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "source": "NVIDIA newsroom"
+     },
      {
       "date": "2026-11-09",
       "title": "NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum",
@@ -1233,7 +1264,7 @@
    "size": {
     "metric": "Google open roles",
     "week": "2026-11-30",
-    "value": 2746.0
+    "value": 2749.5
    },
    "postings_analysed": 825,
    "change_6m_pct": -17,
@@ -1317,11 +1348,11 @@
     "source": "EPO Open Patent Services (publications naming the company as applicant)",
     "recent_patent_titles": [
      "Method for packaging near infrared light source in small space",
+     "Evaluation of three-dimensional environmental representations and corresponding imagery for granular location identification",
      "Media determination or modification based on physiological state",
+     "Document indexing, retrieval, and generation pipelines for retrieval augmented generation systems",
      "Mobile network search techniques in a user equipment",
-     "Privacy risk calculation device, method, and program for a bayesian neural network",
-     "Systems and methods for cross-model embedding translation",
-     "Evaluation of three-dimensional environmental representations and corresponding imagery for granular location identification"
+     "Privacy risk calculation device, method, and program for a bayesian neural network"
     ]
    },
    "funding": []
@@ -1420,7 +1451,7 @@
     "id": "government",
     "label": "Selling to government and defense",
     "reading": "Security-clearance and public-sector roles point to contracts with government and defense customers, which need cleared staff on site.",
-    "confidence": "watch",
+    "confidence": "confirmed",
     "open_roles": 12,
     "share_of_open": 0.015,
     "lift_vs_peers": 1.04,
@@ -1447,7 +1478,14 @@
      "Field Sales Representative, U.S. Department of Energy, Google Public Sector",
      "Government Affairs and Public Policy Manager"
     ],
-    "corroboration": [],
+    "corroboration": [
+     {
+      "date": "2026-12-02",
+      "title": "Google Faces Lawsuit Over Gemini AI In Schools As Parents Seek Its Removal And US Lawmakers Demand Federal Investigation",
+      "url": "https://www.freepressjournal.in/tech/google-faces-lawsuit-over-gemini-ai-in-schools-as-parents-seek-its-removal-and-us-lawmakers-demand-federal-investigation",
+      "source": "freepressjournal.in"
+     }
+    ],
     "signal": [
      "12 open roles (1% of Google's open postings)",
      "1.0× the share at the other three companies"

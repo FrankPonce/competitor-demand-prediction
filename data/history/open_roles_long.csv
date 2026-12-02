@@ -1,5 +1,5 @@
 company,date,open_roles,source
-Anthropic,2024-05-20,102.0,Wayback
+Anthropic,2024-05-20,91.5,Wayback
 Anthropic,2024-06-10,117.0,Wayback
 Anthropic,2024-06-17,122.0,Wayback
 Anthropic,2024-06-24,123.0,Wayback
@@ -43,7 +43,7 @@ Anthropic,2025-06-23,198.0,Wayback
 Anthropic,2025-07-07,214.0,Wayback
 Anthropic,2025-07-14,211.5,Wayback
 Anthropic,2025-07-28,185.0,Wayback
-Anthropic,2025-08-04,187.0,Wayback
+Anthropic,2025-08-04,189.5,Wayback
 Anthropic,2025-08-11,189.0,Wayback
 Anthropic,2025-08-25,179.0,Wayback
 Anthropic,2025-09-08,170.0,Wayback
@@ -115,10 +115,12 @@ Anthropic,2026-10-12,645.0,Epoch
 Anthropic,2026-10-19,667.0,Wayback
 Anthropic,2026-10-19,652.0,Epoch
 Anthropic,2026-10-26,678.0,Epoch
-Anthropic,2026-11-02,678.0,Wayback
+Anthropic,2026-11-02,679.0,Wayback
 Anthropic,2026-11-02,676.0,Epoch
+Anthropic,2026-11-09,677.0,Wayback
 Anthropic,2026-11-09,677.0,Epoch
 Anthropic,2026-11-16,671.0,Epoch
+Anthropic,2026-11-23,647.5,Wayback
 Anthropic,2026-11-23,642.0,Epoch
 Google,2023-07-03,1975.0,Wayback
 Google,2023-07-10,1954.0,Wayback
@@ -135,7 +137,7 @@ Google,2023-11-06,1494.0,Wayback
 Google,2023-11-13,1473.0,Wayback
 Google,2023-11-27,1369.0,Wayback
 Google,2023-12-11,1360.0,Wayback
-Google,2023-12-25,1423.0,Wayback
+Google,2023-12-25,1388.0,Wayback
 Google,2024-01-08,1390.0,Wayback
 Google,2024-01-15,1608.5,Wayback
 Google,2024-02-05,1441.0,Wayback
@@ -149,7 +151,7 @@ Google,2024-04-29,2355.5,Wayback
 Google,2024-05-20,2512.0,Wayback
 Google,2024-06-03,2525.0,Wayback
 Google,2024-06-10,2517.0,Wayback
-Google,2024-06-17,2367.5,Wayback
+Google,2024-06-17,2375.0,Wayback
 Google,2024-06-24,2435.0,Wayback
 Google,2024-07-08,2415.0,Wayback
 Google,2024-07-15,2443.0,Wayback
@@ -239,8 +241,10 @@ Google,2026-10-05,3365.0,Wayback
 Google,2026-10-12,3160.0,Wayback
 Google,2026-10-19,3559.0,Wayback
 Google,2026-10-26,3837.0,Wayback
-Google,2026-11-02,3446.0,Wayback
-Google,2026-11-09,3182.0,Wayback
+Google,2026-11-02,3391.5,Wayback
+Google,2026-11-09,3186.0,Wayback
+Google,2026-11-16,3142.0,Wayback
+Google,2026-11-30,2887.0,Wayback
 OpenAI,2026-03-23,637.0,Epoch
 OpenAI,2026-03-30,651.0,Epoch
 OpenAI,2026-04-06,659.0,Epoch
