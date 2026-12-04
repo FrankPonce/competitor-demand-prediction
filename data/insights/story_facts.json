@@ -31,7 +31,7 @@
    "distinctive_skills": [
     [
      "AI Safety",
-     4.6
+     4.3
     ],
     [
      "AWS",
@@ -43,7 +43,7 @@
     ],
     [
      "Reinforcement Learning",
-     3.3
+     3.4
     ]
    ],
    "top_hubs": [
@@ -85,6 +85,7 @@
     "change_pct": null,
     "source": "EPO Open Patent Services (publications naming the company as applicant)",
     "recent_patent_titles": [
+     "Systems and methods for an artificial intelligence agent generating structured objects",
      "Magnitude invariant multimodal agent for efficient image-text interface automation",
      "Accuracy of streaming rnn transducers",
      "Identifying optimal weights to improve prediction accuracy in machine learning techniques"
@@ -105,7 +106,7 @@
   },
   "claims": [
    {
-    "key_fact": "24 open roles, 3.6× the share at peers",
+    "key_fact": "24 open roles, 3.5× the share at peers",
     "concentrated_in": [
      "Washington"
     ],
@@ -115,7 +116,7 @@
     "confidence": "likely",
     "open_roles": 24,
     "share_of_open": 0.038,
-    "lift_vs_peers": 3.62,
+    "lift_vs_peers": 3.49,
     "new_13w": 17,
     "prior_13w": 13,
     "growth": 1.31,
@@ -142,13 +143,13 @@
     "corroboration": [],
     "signal": [
      "24 open roles (4% of Anthropic's open postings)",
-     "3.6× the share at the other three companies",
+     "3.5× the share at the other three companies",
      "17 new in the last 13 weeks vs 13 in the 13 weeks before"
     ],
-    "strength": 181.69
+    "strength": 175.35
    },
    {
-    "key_fact": "53 open roles, 3.7× the share at peers",
+    "key_fact": "53 open roles, 3.8× the share at peers",
     "concentrated_in": [
      "San Francisco",
      "New York",
@@ -160,7 +161,7 @@
     "confidence": "likely",
     "open_roles": 53,
     "share_of_open": 0.084,
-    "lift_vs_peers": 3.71,
+    "lift_vs_peers": 3.82,
     "new_13w": 51,
     "prior_13w": 61,
     "growth": 0.84,
@@ -187,13 +188,13 @@
     "corroboration": [],
     "signal": [
      "53 open roles (8% of Anthropic's open postings)",
-     "3.7× the share at the other three companies",
+     "3.8× the share at the other three companies",
      "51 new in the last 13 weeks vs 61 in the 13 weeks before"
     ],
-    "strength": 164.51
+    "strength": 169.1
    },
    {
-    "key_fact": "16 open roles, 1.7× the share at peers",
+    "key_fact": "16 open roles",
     "concentrated_in": [
      "San Francisco",
      "New York"
@@ -204,7 +205,7 @@
     "confidence": "likely",
     "open_roles": 16,
     "share_of_open": 0.025,
-    "lift_vs_peers": 1.72,
+    "lift_vs_peers": 1.46,
     "new_13w": 13,
     "prior_13w": 15,
     "growth": 0.87,
@@ -231,10 +232,10 @@
     "corroboration": [],
     "signal": [
      "16 open roles (3% of Anthropic's open postings)",
-     "1.7× the share at the other three companies",
+     "1.5× the share at the other three companies",
      "13 new in the last 13 weeks vs 15 in the 13 weeks before"
     ],
-    "strength": 38.24
+    "strength": 32.45
    }
   ],
   "expansions": [
@@ -433,7 +434,7 @@
     ],
     [
      "Go-to-Market Strategy",
-     2.7
+     2.5
     ]
    ],
    "top_hubs": [
@@ -475,12 +476,12 @@
     "change_pct": 127,
     "source": "EPO Open Patent Services (publications naming the company as applicant)",
     "recent_patent_titles": [
+     "Intermediate conformance layer for a generative response engine",
+     "Dynamic fine-grained source attribution for ai-generated content",
      "System and method for providing structured terminal data to an ai model for automated software development",
      "Isolation of automated software development with generative response engines using two different network interfaces",
      "Repository code change proposal for automated software development by generative response engines",
-     "Change proposal for automated software development by generative response engines",
-     "In-ear silent-speech detection system",
-     "Agentic software development system using mirrored containerized environments"
+     "Change proposal for automated software development by generative response engines"
     ]
    },
    "funding": []
@@ -498,7 +499,7 @@
     "confidence": "confirmed",
     "open_roles": 239,
     "share_of_open": 0.275,
-    "lift_vs_peers": 1.8,
+    "lift_vs_peers": 1.82,
     "new_13w": 269,
     "prior_13w": 192,
     "growth": 1.4,
@@ -524,21 +525,21 @@
     ],
     "corroboration": [
      {
-      "date": "2026-12-01",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI newsroom"
+      "date": "2026-12-04",
+      "title": "DoorDash says customer data exposed in AI - assisted breach",
+      "url": "https://www.kten.com/news/business/doordash-says-customer-data-exposed-in-ai-assisted-breach/article_f175b3b2-ecf4-5fc2-a10f-bfd590521437.html",
+      "source": "kten.com"
      },
      {
-      "date": "2026-11-30",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI newsroom"
+      "date": "2026-12-04",
+      "title": "OpenAI falling behind internal revenue target : report",
+      "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/openai-falling-behind-internal-revenue-target-report",
+      "source": "businesstimes.com.sg"
      },
      {
-      "date": "2026-11-24",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "date": "2026-12-02",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
       "source": "OpenAI newsroom"
      }
     ],
@@ -547,7 +548,7 @@
      "1.8× the share at the other three companies",
      "269 new in the last 13 weeks vs 192 in the 13 weeks before"
     ],
-    "strength": 602.55
+    "strength": 609.99
    },
    {
     "key_fact": "67 open roles, 12.7× the share at peers",
@@ -680,7 +681,7 @@
     "confidence": "confirmed",
     "open_roles": 105,
     "share_of_open": 0.121,
-    "lift_vs_peers": 1.58,
+    "lift_vs_peers": 1.6,
     "new_13w": 96,
     "prior_13w": 65,
     "growth": 1.48,
@@ -706,21 +707,21 @@
     ],
     "corroboration": [
      {
-      "date": "2026-12-01",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI newsroom"
+      "date": "2026-12-04",
+      "title": "DoorDash says customer data exposed in AI - assisted breach",
+      "url": "https://www.kten.com/news/business/doordash-says-customer-data-exposed-in-ai-assisted-breach/article_f175b3b2-ecf4-5fc2-a10f-bfd590521437.html",
+      "source": "kten.com"
      },
      {
-      "date": "2026-11-30",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI newsroom"
+      "date": "2026-12-04",
+      "title": "Forward - deployed engineer jobs are surging : Which courses are worth taking ?",
+      "url": "https://www.the-star.co.ke/sasa/technology/2026-12-04-forward-deployed-engineer-jobs-are-surging-which-courses-are-worth-taking",
+      "source": "the-star.co.ke"
      },
      {
-      "date": "2026-11-19",
-      "title": "Deploying Daybreak Red",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "date": "2026-12-02",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
       "source": "OpenAI newsroom"
      }
     ],
@@ -729,7 +730,7 @@
      "1.6× the share at the other three companies",
      "96 new in the last 13 weeks vs 65 in the 13 weeks before"
     ],
-    "strength": 245.2
+    "strength": 247.83
    }
   ],
   "expansions": [
@@ -957,15 +958,15 @@
      10.2
     ],
     [
-     "Computer Architecture",
-     6.3
-    ],
-    [
      "Networking Hardware (InfiniBand, Ethernet)",
-     6.2
+     6.7
     ],
     [
-     "Parallel Programming",
+     "Deep Learning",
+     5.9
+    ],
+    [
+     "Computer Architecture",
      5.7
     ]
    ],
@@ -984,8 +985,8 @@
     ]
    ],
    "nearest_peer": [
-    "Google",
-    0.5799
+    "OpenAI",
+    0.5664
    ],
    "recent_models": [
     [
@@ -1013,12 +1014,12 @@
     "change_pct": 72,
     "source": "EPO Open Patent Services (publications naming the company as applicant)",
     "recent_patent_titles": [
+     "On-die cavity for thermal regulation",
+     "Thermal control in a data center infrastructure",
+     "Instruction to read and unlock storage",
+     "Neural network training technique",
      "Reference data-driven artificial intelligence performance validation",
-     "Fusing simulated and real lidar point clouds for enhanced perception, navigation, and control in robotics systems and applications",
-     "Real-time log monitoring using artificial intelligence",
-     "Synchronization for a radio access network",
-     "Large to small vision-language model recalibration",
-     "Ai-based anomaly detection for infrastructure monitoring and proactive response"
+     "Fusing simulated and real lidar point clouds for enhanced perception, navigation, and control in robotics systems and applications"
     ]
    },
    "funding": []
@@ -1035,7 +1036,7 @@
     "confidence": "confirmed",
     "open_roles": 227,
     "share_of_open": 0.085,
-    "lift_vs_peers": 4.39,
+    "lift_vs_peers": 4.26,
     "new_13w": 198,
     "prior_13w": 28,
     "growth": 7.07,
@@ -1061,6 +1062,12 @@
     ],
     "corroboration": [
      {
+      "date": "2026-12-03",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "source": "NVIDIA newsroom"
+     },
+     {
       "date": "2026-12-01",
       "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
       "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
@@ -1071,17 +1078,11 @@
       "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
       "url": "https://blogs.nvidia.com/blog/lambda-photonics/",
       "source": "NVIDIA newsroom"
-     },
-     {
-      "date": "2026-11-09",
-      "title": "NVIDIA, Rebellions and SK Telecom Announce Collaboration to Advance Sovereign AI Infrastructure With NVIDIA NVLink Fusion",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-rebellions-and-sk-telecom-announce-collaboration-to-advance-sovereign-ai-infrastructure-with-nvidia-nvlink-fusion",
-      "source": "NVIDIA newsroom"
      }
     ],
     "signal": [
      "227 open roles (9% of NVIDIA's open postings)",
-     "4.4× the share at the other three companies",
+     "4.3× the share at the other three companies",
      "198 new in the last 13 weeks vs 28 in the 13 weeks before"
     ],
     "strength": 2724
@@ -1097,7 +1098,7 @@
     "confidence": "likely",
     "open_roles": 111,
     "share_of_open": 0.042,
-    "lift_vs_peers": 9.66,
+    "lift_vs_peers": 8.9,
     "new_13w": 107,
     "prior_13w": 3,
     "growth": 35.67,
@@ -1124,7 +1125,7 @@
     "corroboration": [],
     "signal": [
      "111 open roles (4% of NVIDIA's open postings)",
-     "9.7× the share at the other three companies",
+     "8.9× the share at the other three companies",
      "107 new in the last 13 weeks vs 3 in the 13 weeks before"
     ],
     "strength": 1332
@@ -1140,7 +1141,7 @@
     "confidence": "confirmed",
     "open_roles": 65,
     "share_of_open": 0.024,
-    "lift_vs_peers": 3.33,
+    "lift_vs_peers": 3.37,
     "new_13w": 60,
     "prior_13w": 4,
     "growth": 15.0,
@@ -1186,10 +1187,10 @@
     ],
     "signal": [
      "65 open roles (2% of NVIDIA's open postings)",
-     "3.3× the share at the other three companies",
+     "3.4× the share at the other three companies",
      "60 new in the last 13 weeks vs 4 in the 13 weeks before"
     ],
-    "strength": 1038.68
+    "strength": 1052.54
    },
    {
     "key_fact": "24 → 319 new roles per 13 weeks (13.3×)",
@@ -1202,7 +1203,7 @@
     "confidence": "confirmed",
     "open_roles": 335,
     "share_of_open": 0.126,
-    "lift_vs_peers": 0.55,
+    "lift_vs_peers": 0.56,
     "new_13w": 319,
     "prior_13w": 24,
     "growth": 13.29,
@@ -1221,10 +1222,10 @@
      ]
     ],
     "examples": [
-     "Senior Solutions Architect, Agent Infrastructure and Security",
      "Senior Solutions Architect - Generative AI",
+     "Senior Solutions Architect, Agent Infrastructure and Security",
      "Senior Solutions Architect, AI Performance Engineering",
-     "Senior Solutions Architect, Open Models"
+     "Senior Solutions Architect, AI Infrastructure"
     ],
     "corroboration": [
      {
@@ -1248,10 +1249,10 @@
     ],
     "signal": [
      "335 open roles (13% of NVIDIA's open postings)",
-     "0.5× the share at the other three companies",
+     "0.6× the share at the other three companies",
      "319 new in the last 13 weeks vs 24 in the 13 weeks before"
     ],
-    "strength": 548.95
+    "strength": 559.42
    }
   ],
   "expansions": []
@@ -1264,17 +1265,17 @@
    "size": {
     "metric": "Google open roles",
     "week": "2026-11-30",
-    "value": 2749.5
+    "value": 2775.0
    },
-   "postings_analysed": 825,
-   "change_6m_pct": -17,
+   "postings_analysed": 856,
+   "change_6m_pct": -16,
    "forecast_next_8_weeks_pct": 31,
    "technical_share_pct": 38,
    "pay_mid_usd": null,
    "top_roles": [
     [
      "Sales & Go-to-Market",
-     33
+     32
     ],
     [
      "Infrastructure & SRE",
@@ -1282,24 +1283,24 @@
     ],
     [
      "Software Engineering",
-     8
+     7
     ]
    ],
    "distinctive_skills": [
     [
      "Natural Language Processing",
-     6.6
-    ],
-    [
-     "Java",
-     5.1
+     7.2
     ],
     [
      "Ranking & Search",
-     4.3
+     4.6
     ],
     [
      "People Management",
+     4.5
+    ],
+    [
+     "Java",
      4.3
     ]
    ],
@@ -1314,12 +1315,12 @@
     ],
     [
      "Bangalore",
-     7
+     6
     ]
    ],
    "nearest_peer": [
-    "NVIDIA",
-    0.5799
+    "OpenAI",
+    0.5783
    ],
    "recent_models": [
     [
@@ -1347,11 +1348,11 @@
     "change_pct": -18,
     "source": "EPO Open Patent Services (publications naming the company as applicant)",
     "recent_patent_titles": [
+     "Privacy preserving cross device data connections",
+     "Display screen or portion thereof with transitional graphical user interface",
+     "Display screen or portion thereof with graphical user interface",
      "Method for packaging near infrared light source in small space",
      "Evaluation of three-dimensional environmental representations and corresponding imagery for granular location identification",
-     "Media determination or modification based on physiological state",
-     "Document indexing, retrieval, and generation pipelines for retrieval augmented generation systems",
-     "Mobile network search techniques in a user equipment",
      "Privacy risk calculation device, method, and program for a bayesian neural network"
     ]
    },
@@ -1359,7 +1360,7 @@
   },
   "claims": [
    {
-    "key_fact": "37 open roles, 5.2× the share at peers",
+    "key_fact": "43 open roles, 5.8× the share at peers",
     "concentrated_in": [
      "Tel Aviv",
      "Haifa",
@@ -1369,9 +1370,9 @@
     "label": "Designing its own chips",
     "reading": "Chip-design and verification roles mean in-house silicon, which cuts dependence on GPU suppliers.",
     "confidence": "likely",
-    "open_roles": 37,
-    "share_of_open": 0.045,
-    "lift_vs_peers": 5.17,
+    "open_roles": 43,
+    "share_of_open": 0.05,
+    "lift_vs_peers": 5.79,
     "new_13w": null,
     "prior_13w": null,
     "growth": null,
@@ -1390,93 +1391,104 @@
      ]
     ],
     "examples": [
-     "Senior SoC Formal Verification Engineer, Google Cloud",
-     "IP Design Verification Lead, Google Cloud",
-     "Senior Hardware Emulation Engineer, Google TPU",
-     "Design Verification Engineer, TPU, Silicon, Google Cloud"
+     "Senior CPU Design Verification Engineer, Silicon",
+     "Senior CPU Design Verification Engineer",
+     "Senior Silicon Design Verification Engineer, Google Cloud",
+     "IP Design Verification Lead, Google Cloud"
     ],
     "corroboration": [],
     "signal": [
-     "37 open roles (4% of Google's open postings)",
-     "5.2× the share at the other three companies"
+     "43 open roles (5% of Google's open postings)",
+     "5.8× the share at the other three companies"
     ],
-    "strength": 236.8
+    "strength": 275.2
    },
    {
-    "key_fact": "21 open roles, 1.9× the share at peers",
-    "concentrated_in": [],
+    "key_fact": "26 open roles, 2.3× the share at peers",
+    "concentrated_in": [
+     "Atlanta",
+     "Reston"
+    ],
     "id": "dc_build",
     "label": "Building its own data centers",
     "reading": "Power, cooling, construction and site roles mean the company is building or running its own compute sites instead of only renting cloud capacity.",
-    "confidence": "likely",
-    "open_roles": 21,
-    "share_of_open": 0.025,
-    "lift_vs_peers": 1.91,
+    "confidence": "confirmed",
+    "open_roles": 26,
+    "share_of_open": 0.03,
+    "lift_vs_peers": 2.28,
     "new_13w": null,
     "prior_13w": null,
     "growth": null,
     "cities": [
      [
-      "Austin",
-      4
+      "Atlanta",
+      7
      ],
      [
-      "Council Bluffs",
-      4
+      "Reston",
+      6
      ],
      [
-      "London",
-      4
+      "Sunnyvale",
+      5
      ]
     ],
     "examples": [
-     "Technical Program Manager, Data Center Construction/Projects",
-     "Senior Operations Engineer, Third Party Data Center Facilities",
+     "Data Center Operations Manager",
+     "Data Center Operations Manager, Custom Search Configuration Service Deployments",
      "Data Center Operations Manager, CSCS Deployments",
-     "Electrical Engineer, Data Center"
+     "Data Center Facilities Technician II, Mechanical"
     ],
-    "corroboration": [],
+    "corroboration": [
+     {
+      "date": "2026-12-04",
+      "title": "Why Era4 chose Newport for its £4bn AI data centre",
+      "url": "https://www.southwalesargus.co.uk/news/26778426.era4-chose-newport-4bn-ai-data-centre/",
+      "source": "southwalesargus.co.uk"
+     }
+    ],
     "signal": [
-     "21 open roles (3% of Google's open postings)",
-     "1.9× the share at the other three companies"
+     "26 open roles (3% of Google's open postings)",
+     "2.3× the share at the other three companies"
     ],
-    "strength": 64.06
+    "strength": 94.64
    },
    {
-    "key_fact": "12 open roles",
+    "key_fact": "14 open roles",
     "concentrated_in": [
+     "Washington",
      "Reston",
-     "Washington"
+     "Sao Paulo"
     ],
     "id": "government",
     "label": "Selling to government and defense",
     "reading": "Security-clearance and public-sector roles point to contracts with government and defense customers, which need cleared staff on site.",
     "confidence": "confirmed",
-    "open_roles": 12,
-    "share_of_open": 0.015,
-    "lift_vs_peers": 1.04,
+    "open_roles": 14,
+    "share_of_open": 0.016,
+    "lift_vs_peers": 1.17,
     "new_13w": null,
     "prior_13w": null,
     "growth": null,
     "cities": [
      [
-      "Reston",
-      5
-     ],
-     [
       "Washington",
-      4
+      3
      ],
      [
-      "New York",
-      2
+      "Reston",
+      3
+     ],
+     [
+      "Sao Paulo",
+      3
      ]
     ],
     "examples": [
-     "Field Sales Representative, NASA, Google Public Sector",
+     "Field Sales Representative, Public Sector, Google Cloud",
      "Field Sales Representative, Civilian, Google Public Sector",
-     "Field Sales Representative, U.S. Department of Energy, Google Public Sector",
-     "Government Affairs and Public Policy Manager"
+     "Customer Engineer, SLED Mountain West",
+     "Customer Engineer, Platform, Public Sector, Google Cloud"
     ],
     "corroboration": [
      {
@@ -1487,10 +1499,10 @@
      }
     ],
     "signal": [
-     "12 open roles (1% of Google's open postings)",
-     "1.0× the share at the other three companies"
+     "14 open roles (2% of Google's open postings)",
+     "1.2× the share at the other three companies"
     ],
-    "strength": 20.06
+    "strength": 26.31
    }
   ],
   "expansions": []

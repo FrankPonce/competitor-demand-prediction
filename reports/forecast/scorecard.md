@@ -2,7 +2,7 @@
 
 Forecasts are frozen in `data/forecasts/frozen/` (committed, never edited) and scored here as actuals arrive. See [Sprint 7](../../docs/sprints/sprint-07-demand-forecasting.md).
 
-**47 of 128 targets resolved** · overall 80%-interval coverage **60%** (target 80%) · realized skill vs naive **+31%**
+**47 of 128 targets resolved** · overall 80%-interval coverage **60%** (target 80%) · realized skill vs naive **+32%**
 
 | series                   |   targets |    mae |   naive_mae |   coverage80 |   skill_vs_naive |
 |:-------------------------|----------:|-------:|------------:|-------------:|-----------------:|
@@ -13,7 +13,7 @@ Forecasts are frozen in `data/forecasts/frozen/` (committed, never edited) and s
 | anthropic_open_gtm       |         3 |  6.467 |       5.467 |        1     |           -0.183 |
 | anthropic_open_product   |         3 |  0.5   |       1.133 |        1     |            0.559 |
 | anthropic_open_research  |         3 |  6.967 |       6.967 |        0     |            0     |
-| google_open              |         4 | 81.45  |     177.3   |        1     |            0.541 |
+| google_open              |         4 | 75.075 |     170.925 |        1     |            0.561 |
 | nvidia_reqs              |         1 | 55.7   |      50.2   |        0     |           -0.11  |
 | openai_new               |         3 | 30.367 |      26.667 |        0     |           -0.139 |
 | openai_open              |         3 | 18.067 |      30.1   |        1     |            0.4   |
