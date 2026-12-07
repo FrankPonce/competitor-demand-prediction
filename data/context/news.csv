@@ -1,4 +1,5 @@
 date,company,title,url,source,kind,topics
+2026-12-05,OpenAI,Joint statement from OpenAI and Anthropic on recent advances in cryptography,https://openai.com/index/joint-statement-recent-advances-cryptography,OpenAI newsroom,official,
 2026-12-04,Anthropic,Tech companies back US call to upgrade digital security systems as AI fears mount,http://www.thedailytimes.com/news/tech-companies-back-us-call-to-upgrade-digital-security-systems-as-ai-fears-mount/article_6c2c9d23-b45e-5c14-8d38-d2991c465395.html,thedailytimes.com,press,
 2026-12-04,Anthropic,"Jaishankar and Anthropic Discuss Future of AI and Cybersecurity in New Delhi , ETTelecom",https://telecom.economictimes.indiatimes.com/news/policy/jaishankar-meets-anthropic-global-affairs-chief-tino-cuellar-discusses-technology-collaborations/136437842,telecom.economictimes.indiatimes.com,press,
 2026-12-04,Anthropic,Tech companies back US call to upgrade encryption systems as cybersecurity fears mount,https://www.journalgazette.net/business/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount/article_cacfb51e-5821-5345-90ff-179cf42df0fb.html,journalgazette.net,press,
@@ -39,6 +40,8 @@ date,company,title,url,source,kind,topics
 2026-12-04,Google,"Stocks to focus today : Tech Mahindra , IEX , Dr Reddy , IREDA , Refex Ind , NBCC , TVS Motor and others",https://www.thehindubusinessline.com/markets/stocks-to-focus-today-tech-mahindra-iex-dr-reddys-ireda-refex-ind-nbcc-tvs-motor-and-others/article71775661.ece,thehindubusinessline.com,press,
 2026-12-04,Google,"Daily horoscope December 4 , 2026 : Predictions for your star sign",https://metro.co.uk/2026/12/04/daily-horoscope-december-4-2026-predictions-star-sign-29833411/,metro.co.uk,press,
 2026-12-04,Google,PYMNTS | Amazon Enters the Open Model Race With Ergo,https://www.pymnts.com/news/artificial-intelligence/2026/amazon-enters-the-open-model-race-with-ergo/,pymnts.com,press,
+2026-12-04,OpenAI,Expanding AI access for California’s public servants,https://openai.com/index/expanding-ai-access-california-government,OpenAI newsroom,official,expansion
+2026-12-04,OpenAI,Sierra completes 3 months of work in 2 days with Codex,https://openai.com/business/customer-stories/sierra-internal-ai-codex,OpenAI newsroom,official,
 2026-12-03,OpenAI,How we measure alignment,https://openai.com/index/how-we-measure-alignment,OpenAI newsroom,official,
 2026-12-03,OpenAI,Intuit and OpenAI build NightFalcon to secure complex workflows,https://openai.com/business/customer-stories/intuit,OpenAI newsroom,official,
 2026-12-03,OpenAI,Pillsbury is rethinking access to its collective legal knowledge,https://openai.com/business/customer-stories/pillsbury,OpenAI newsroom,official,

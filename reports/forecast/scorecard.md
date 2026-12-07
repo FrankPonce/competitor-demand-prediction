@@ -2,23 +2,23 @@
 
 Forecasts are frozen in `data/forecasts/frozen/` (committed, never edited) and scored here as actuals arrive. See [Sprint 7](../../docs/sprints/sprint-07-demand-forecasting.md).
 
-**47 of 128 targets resolved** · overall 80%-interval coverage **60%** (target 80%) · realized skill vs naive **+32%**
+**62 of 128 targets resolved** · overall 80%-interval coverage **60%** (target 80%) · realized skill vs naive **+36%**
 
 | series                   |   targets |    mae |   naive_mae |   coverage80 |   skill_vs_naive |
 |:-------------------------|----------:|-------:|------------:|-------------:|-----------------:|
-| anthropic_new            |         3 | 21.467 |      28.667 |        0.667 |            0.251 |
-| anthropic_open           |         3 | 21.033 |      21.467 |        1     |            0.02  |
-| anthropic_open_compute   |         3 | 17.833 |      15.367 |        0     |           -0.161 |
-| anthropic_open_corporate |         3 | 14.4   |      10.167 |        0.333 |           -0.416 |
-| anthropic_open_gtm       |         3 |  6.467 |       5.467 |        1     |           -0.183 |
-| anthropic_open_product   |         3 |  0.5   |       1.133 |        1     |            0.559 |
-| anthropic_open_research  |         3 |  6.967 |       6.967 |        0     |            0     |
-| google_open              |         4 | 75.075 |     170.925 |        1     |            0.561 |
-| nvidia_reqs              |         1 | 55.7   |      50.2   |        0     |           -0.11  |
-| openai_new               |         3 | 30.367 |      26.667 |        0     |           -0.139 |
-| openai_open              |         3 | 18.067 |      30.1   |        1     |            0.4   |
-| openai_open_compute      |         3 | 16.433 |      15.233 |        0     |           -0.079 |
-| openai_open_corporate    |         3 |  1.333 |       1.567 |        1     |            0.149 |
-| openai_open_gtm          |         3 | 32.767 |      38.133 |        0     |            0.141 |
-| openai_open_product      |         3 |  3.067 |       6.867 |        1     |            0.553 |
-| openai_open_research     |         3 |  2.267 |       2.567 |        1     |            0.117 |
+| anthropic_new            |         4 | 25.8   |      33     |         0.5  |            0.218 |
+| anthropic_open           |         4 | 25.7   |      26.325 |         1    |            0.024 |
+| anthropic_open_compute   |         4 | 19.375 |      16.275 |         0    |           -0.19  |
+| anthropic_open_corporate |         4 | 21     |      14.65  |         0.5  |           -0.433 |
+| anthropic_open_gtm       |         4 |  8.45  |       7.425 |         1    |           -0.138 |
+| anthropic_open_product   |         4 |  0.25  |       1.6   |         1    |            0.844 |
+| anthropic_open_research  |         4 |  7.975 |       7.975 |         0    |            0     |
+| google_open              |         5 | 85.26  |     220.74  |         1    |            0.614 |
+| nvidia_reqs              |         1 | 55.7   |      50.2   |         0    |           -0.11  |
+| openai_new               |         4 | 24.5   |      24.5   |         0.25 |            0     |
+| openai_open              |         4 | 28.25  |      43.3   |         0.75 |            0.348 |
+| openai_open_compute      |         4 | 18.1   |      16.6   |         0    |           -0.09  |
+| openai_open_corporate    |         4 |  1.125 |       2.325 |         1    |            0.516 |
+| openai_open_gtm          |         4 | 40.075 |      46.775 |         0    |            0.143 |
+| openai_open_product      |         4 |  6.325 |      11.225 |         1    |            0.437 |
+| openai_open_research     |         4 |  2.425 |       2.425 |         1    |            0     |

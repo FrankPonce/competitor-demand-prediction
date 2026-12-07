@@ -1,33 +1,33 @@
 company_name,median_days_open,closed_postings,role_family
-Anthropic,42.0,943,All roles
-OpenAI,42.0,1245,All roles
-Anthropic,32.5,20,Data & Analytics
-Anthropic,45.0,53,Data Center & Facilities
-Anthropic,46.0,131,"Finance, Legal & People"
-Anthropic,88.0,7,Hardware & Silicon
-Anthropic,47.0,63,Infrastructure & SRE
-Anthropic,64.0,23,ML / AI Engineering
-Anthropic,44.0,64,Marketing & Communications
+Anthropic,42.0,978,All roles
+OpenAI,42.0,1302,All roles
+Anthropic,36.0,27,Data & Analytics
+Anthropic,50.5,54,Data Center & Facilities
+Anthropic,46.0,132,"Finance, Legal & People"
+Anthropic,87.0,7,Hardware & Silicon
+Anthropic,47.0,71,Infrastructure & SRE
+Anthropic,64.5,24,ML / AI Engineering
+Anthropic,44.0,66,Marketing & Communications
 Anthropic,17.0,2,Other
-Anthropic,41.0,37,Product & Design
-Anthropic,35.5,20,Program Management
-Anthropic,54.0,23,Research
-Anthropic,45.5,90,"Safety, Policy & Trust"
-Anthropic,36.0,325,Sales & Go-to-Market
-Anthropic,45.0,41,Security & Privacy
-Anthropic,43.0,44,Software Engineering
-OpenAI,43.5,28,Data & Analytics
-OpenAI,47.0,50,Data Center & Facilities
-OpenAI,45.0,168,"Finance, Legal & People"
+Anthropic,41.5,40,Product & Design
+Anthropic,32.0,19,Program Management
+Anthropic,48.5,22,Research
+Anthropic,47.5,94,"Safety, Policy & Trust"
+Anthropic,36.0,334,Sales & Go-to-Market
+Anthropic,45.0,43,Security & Privacy
+Anthropic,42.0,43,Software Engineering
+OpenAI,40.0,31,Data & Analytics
+OpenAI,48.0,51,Data Center & Facilities
+OpenAI,46.0,171,"Finance, Legal & People"
 OpenAI,69.0,36,Hardware & Silicon
-OpenAI,55.0,67,Infrastructure & SRE
-OpenAI,71.0,39,ML / AI Engineering
-OpenAI,33.0,145,Marketing & Communications
+OpenAI,55.5,70,Infrastructure & SRE
+OpenAI,68.0,43,ML / AI Engineering
+OpenAI,32.5,152,Marketing & Communications
 OpenAI,50.0,17,Other
-OpenAI,26.0,63,Product & Design
-OpenAI,35.0,42,Program Management
-OpenAI,40.0,33,Research
-OpenAI,44.5,56,"Safety, Policy & Trust"
-OpenAI,42.0,359,Sales & Go-to-Market
-OpenAI,53.0,33,Security & Privacy
-OpenAI,42.0,109,Software Engineering
+OpenAI,24.0,67,Product & Design
+OpenAI,35.0,45,Program Management
+OpenAI,51.0,35,Research
+OpenAI,46.0,61,"Safety, Policy & Trust"
+OpenAI,41.0,376,Sales & Go-to-Market
+OpenAI,59.0,35,Security & Privacy
+OpenAI,41.5,112,Software Engineering

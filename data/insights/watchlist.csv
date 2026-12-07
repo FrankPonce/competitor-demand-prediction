@@ -1,8 +1,8 @@
 company,city,country,first_seen,postings_so_far,open_now,days_since_signal,context
-Anthropic,Austin,US,2026-08-20,3,2,82,
-Anthropic,Chicago,US,2026-08-20,1,1,82,
 Anthropic,Mumbai,IN,2026-08-20,3,2,82,
 Anthropic,Delhi,IN,2026-08-22,1,0,80,
+OpenAI,Bengaluru,IN,2026-09-07,1,0,64,
 OpenAI,Melbourne,AU,2026-10-29,1,1,12,
 OpenAI,Amsterdam,NL,2026-11-03,1,1,7,2026-11-13 First OpenAI Executive School Kickoff in Amsterdam (Benelux)
 OpenAI,Vancouver,CA,2026-11-11,1,1,-1,
+Anthropic,Minneapolis,US,2026-11-21,1,1,-11,

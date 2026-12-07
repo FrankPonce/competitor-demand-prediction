@@ -1,124 +1,124 @@
 series,company,label,unit,origin_week,target_week,h,model,point,lo80,hi80,backtest_bias,last_actual
-anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-23,2026-11-30,1,ensemble,629.3,613.9,644.8,-0.7,636.0
-anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-23,2026-12-07,2,ensemble,628.2,603.7,652.6,3.3,636.0
-anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-23,2026-12-14,3,ensemble,625.8,585.3,666.2,6.6,636.0
-anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-23,2026-12-21,4,ensemble,626.0,571.3,680.8,12.4,636.0
-anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-23,2026-12-28,5,ensemble,624.9,555.7,694.1,18.5,636.0
-anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-23,2027-01-04,6,ensemble,625.4,546.8,704.0,25.4,636.0
-anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-23,2027-01-11,7,ensemble,624.8,528.5,721.0,31.8,636.0
-anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-23,2027-01-18,8,ensemble,625.2,520.6,729.7,39.3,636.0
-openai_open,OpenAI,OpenAI open roles,open roles,2026-11-23,2026-11-30,1,drift,857.5,843.6,871.3,0.3,852.0
-openai_open,OpenAI,OpenAI open roles,open roles,2026-11-23,2026-12-07,2,drift,863.0,837.5,888.4,1.1,852.0
-openai_open,OpenAI,OpenAI open roles,open roles,2026-11-23,2026-12-14,3,drift,868.4,834.2,902.7,1.6,852.0
-openai_open,OpenAI,OpenAI open roles,open roles,2026-11-23,2026-12-21,4,drift,873.9,830.1,917.7,1.1,852.0
-openai_open,OpenAI,OpenAI open roles,open roles,2026-11-23,2026-12-28,5,drift,879.4,828.7,930.1,-0.0,852.0
-openai_open,OpenAI,OpenAI open roles,open roles,2026-11-23,2027-01-04,6,drift,884.9,837.3,932.4,-0.2,852.0
-openai_open,OpenAI,OpenAI open roles,open roles,2026-11-23,2027-01-11,7,drift,890.4,847.3,933.4,1.6,852.0
-openai_open,OpenAI,OpenAI open roles,open roles,2026-11-23,2027-01-18,8,drift,895.8,856.3,935.4,4.6,852.0
-google_open,Google,Google open roles,open roles,2026-11-30,2026-12-07,1,snaive,2759.0,2488.0,3030.0,31.7,2775.0
-google_open,Google,Google open roles,open roles,2026-11-30,2026-12-14,2,snaive,2848.0,2433.5,3262.5,10.5,2775.0
-google_open,Google,Google open roles,open roles,2026-11-30,2026-12-21,3,snaive,2660.0,2233.4,3086.6,51.3,2775.0
-google_open,Google,Google open roles,open roles,2026-11-30,2026-12-28,4,snaive,2594.0,2134.0,3054.0,23.0,2775.0
-google_open,Google,Google open roles,open roles,2026-11-30,2027-01-04,5,snaive,2493.0,1994.4,2991.6,70.9,2775.0
-google_open,Google,Google open roles,open roles,2026-11-30,2027-01-11,6,snaive,2891.0,2305.6,3476.4,40.0,2775.0
-google_open,Google,Google open roles,open roles,2026-11-30,2027-01-18,7,snaive,3460.0,2848.9,4071.1,109.4,2775.0
-google_open,Google,Google open roles,open roles,2026-11-30,2027-01-25,8,snaive,3625.0,3054.0,4196.0,72.0,2775.0
-anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-23,2026-11-30,1,arima,230.5,220.8,240.1,3.2,229.0
-anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-23,2026-12-07,2,arima,232.2,213.1,251.3,7.3,229.0
-anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-23,2026-12-14,3,arima,232.2,198.4,266.1,13.3,229.0
-anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-23,2026-12-21,4,arima,232.2,185.2,279.3,20.8,229.0
-anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-23,2026-12-28,5,arima,232.2,168.9,295.6,29.2,229.0
-anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-23,2027-01-04,6,arima,232.2,149.4,315.1,39.8,229.0
-anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-23,2027-01-11,7,arima,232.2,138.5,325.9,50.6,229.0
-anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-23,2027-01-18,8,arima,232.2,127.9,336.6,59.3,229.0
-anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-23,2026-11-30,1,naive,108.0,104.4,111.6,1.4,108.0
-anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-23,2026-12-07,2,naive,108.0,102.6,113.4,2.5,108.0
-anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-23,2026-12-14,3,naive,108.0,100.1,115.9,2.9,108.0
-anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-23,2026-12-21,4,naive,108.0,100.3,115.7,3.4,108.0
-anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-23,2026-12-28,5,naive,108.0,99.9,116.1,3.9,108.0
-anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-23,2027-01-04,6,naive,108.0,100.0,116.0,4.6,108.0
-anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-23,2027-01-11,7,naive,108.0,97.9,118.1,5.6,108.0
-anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-23,2027-01-18,8,naive,108.0,97.2,118.8,6.5,108.0
-anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-23,2026-11-30,1,drift,68.5,65.4,71.5,1.1,67.0
-anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-23,2026-12-07,2,drift,70.0,64.4,75.5,2.4,67.0
-anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-23,2026-12-14,3,drift,71.4,62.6,80.3,3.8,67.0
-anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-23,2026-12-21,4,drift,72.9,61.0,84.9,5.3,67.0
-anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-23,2026-12-28,5,drift,74.4,59.9,88.9,7.1,67.0
-anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-23,2027-01-04,6,drift,75.9,59.0,92.7,8.9,67.0
-anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-23,2027-01-11,7,drift,77.4,58.8,95.9,10.7,67.0
-anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-23,2027-01-18,8,drift,78.8,58.4,99.3,12.0,67.0
-anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-23,2026-11-30,1,ensemble,58.0,52.3,63.7,-0.3,58.0
-anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-23,2026-12-07,2,ensemble,58.0,43.6,72.4,-0.4,58.0
-anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-23,2026-12-14,3,ensemble,58.0,39.1,76.9,-0.1,58.0
-anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-23,2026-12-21,4,ensemble,58.0,34.2,81.8,0.9,58.0
-anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-23,2026-12-28,5,ensemble,58.0,32.3,83.7,2.7,58.0
-anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-23,2027-01-04,6,ensemble,58.0,31.5,84.5,5.0,58.0
-anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-23,2027-01-11,7,ensemble,58.0,29.3,86.7,7.2,58.0
-anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-23,2027-01-18,8,ensemble,58.0,28.3,87.7,9.5,58.0
-anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-23,2026-11-30,1,drift,176.5,166.9,186.2,1.3,173.0
-anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-23,2026-12-07,2,drift,180.1,163.6,196.5,3.8,173.0
-anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-23,2026-12-14,3,drift,183.6,161.0,206.1,7.8,173.0
-anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-23,2026-12-21,4,drift,187.1,152.6,221.7,12.0,173.0
-anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-23,2026-12-28,5,drift,190.6,147.6,233.7,16.8,173.0
-anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-23,2027-01-04,6,drift,194.2,143.5,244.9,22.6,173.0
-anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-23,2027-01-11,7,drift,197.7,144.3,251.1,28.0,173.0
-anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-23,2027-01-18,8,drift,201.2,145.4,257.0,32.8,173.0
-openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-23,2026-11-30,1,drift,332.7,321.7,343.7,3.1,329.0
-openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-23,2026-12-07,2,drift,336.4,315.4,357.3,6.2,329.0
-openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-23,2026-12-14,3,drift,340.1,312.0,368.1,9.0,329.0
-openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-23,2026-12-21,4,drift,343.8,310.3,377.2,11.0,329.0
-openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-23,2026-12-28,5,drift,347.4,310.5,384.4,12.8,329.0
-openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-23,2027-01-04,6,drift,351.1,311.0,391.3,14.7,329.0
-openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-23,2027-01-11,7,drift,354.8,317.1,392.5,18.0,329.0
-openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-23,2027-01-18,8,drift,358.5,322.7,394.3,21.9,329.0
-openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-23,2026-11-30,1,ma4,96.2,90.3,102.0,-1.2,100.0
-openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-23,2026-12-07,2,ma4,96.2,88.4,103.9,-1.8,100.0
-openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-23,2026-12-14,3,ma4,96.2,86.7,105.6,-2.4,100.0
-openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-23,2026-12-21,4,ma4,96.2,85.8,106.5,-3.1,100.0
-openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-23,2026-12-28,5,ma4,96.2,85.9,106.4,-3.8,100.0
-openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-23,2027-01-04,6,ma4,96.2,86.6,105.7,-3.5,100.0
-openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-23,2027-01-11,7,ma4,96.2,88.3,104.0,-3.1,100.0
-openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-23,2027-01-18,8,ma4,96.2,90.3,102.0,-2.8,100.0
-openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-23,2026-11-30,1,drift,190.7,183.2,198.2,0.2,188.0
-openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-23,2026-12-07,2,drift,193.4,179.8,207.0,0.9,188.0
-openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-23,2026-12-14,3,drift,196.1,180.5,211.6,1.9,188.0
-openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-23,2026-12-21,4,drift,198.8,180.4,217.1,2.5,188.0
-openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-23,2026-12-28,5,drift,201.4,179.5,223.4,3.7,188.0
-openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-23,2027-01-04,6,drift,204.1,180.4,227.9,5.7,188.0
-openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-23,2027-01-11,7,drift,206.8,181.5,232.1,8.3,188.0
-openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-23,2027-01-18,8,drift,209.5,177.0,242.0,11.0,188.0
-openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-23,2026-11-30,1,ensemble,91.7,85.9,97.5,-0.7,92.0
-openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-23,2026-12-07,2,ensemble,91.3,81.6,101.0,-1.3,92.0
-openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-23,2026-12-14,3,ensemble,91.0,80.4,101.6,-1.7,92.0
-openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-23,2026-12-21,4,ensemble,90.8,78.5,103.1,-1.6,92.0
-openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-23,2026-12-28,5,ensemble,90.8,78.9,102.7,-2.0,92.0
-openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-23,2027-01-04,6,ensemble,90.8,75.0,106.6,-3.1,92.0
-openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-23,2027-01-11,7,ensemble,90.8,74.1,107.5,-4.1,92.0
-openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-23,2027-01-18,8,ensemble,90.8,69.0,112.6,-4.6,92.0
-openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-23,2026-11-30,1,ma4,142.8,134.9,150.6,-1.3,143.0
-openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-23,2026-12-07,2,ma4,142.8,135.3,150.2,-1.5,143.0
-openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-23,2026-12-14,3,ma4,142.8,133.2,152.3,-1.8,143.0
-openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-23,2026-12-21,4,ma4,142.8,132.1,153.4,-2.2,143.0
-openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-23,2026-12-28,5,ma4,142.8,132.0,153.5,-2.9,143.0
-openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-23,2027-01-04,6,ma4,142.8,132.0,153.5,-3.8,143.0
-openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-23,2027-01-11,7,ma4,142.8,132.9,152.6,-4.7,143.0
-openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-23,2027-01-18,8,ma4,142.8,132.0,153.5,-6.0,143.0
-anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-23,2026-11-30,1,ma4,35.5,1.9,69.2,-1.0,5.0
-anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-23,2026-12-07,2,ma4,35.5,1.0,70.0,-0.1,5.0
-anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-23,2026-12-14,3,ma4,35.5,4.6,66.4,0.6,5.0
-anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-23,2026-12-21,4,ma4,35.5,3.4,67.6,3.5,5.0
-anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-23,2026-12-28,5,ma4,35.5,4.0,67.0,5.1,5.0
-anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-23,2027-01-04,6,ma4,35.5,0.0,71.3,5.6,5.0
-anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-23,2027-01-11,7,ma4,35.5,3.9,67.1,1.2,5.0
-anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-23,2027-01-18,8,ma4,35.5,6.6,64.4,-1.3,5.0
-openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-23,2026-11-30,1,ets,56.4,36.6,76.2,-0.8,10.0
-openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-23,2026-12-07,2,ets,56.4,37.7,75.1,0.4,10.0
-openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-23,2026-12-14,3,ets,56.5,36.0,76.9,-0.3,10.0
-openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-23,2026-12-21,4,ets,56.5,35.6,77.4,0.1,10.0
-openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-23,2026-12-28,5,ets,56.5,31.9,81.2,-0.7,10.0
-openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-23,2027-01-04,6,ets,56.5,33.9,79.2,-0.0,10.0
-openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-23,2027-01-11,7,ets,56.6,39.7,73.4,-1.6,10.0
-openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-23,2027-01-18,8,ets,56.6,40.3,72.8,-2.3,10.0
+anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-30,2026-12-07,1,ensemble,636.4,625.3,647.4,5.0,634.0
+anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-30,2026-12-14,2,ensemble,636.7,607.9,665.5,7.5,634.0
+anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-30,2026-12-21,3,ensemble,637.6,596.2,678.9,13.9,634.0
+anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-30,2026-12-28,4,ensemble,637.4,577.6,697.2,17.3,634.0
+anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-30,2027-01-04,5,ensemble,637.8,559.8,715.8,26.2,634.0
+anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-30,2027-01-11,6,ensemble,637.6,540.2,735.0,29.9,634.0
+anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-30,2027-01-18,7,ensemble,637.8,524.8,750.9,42.4,634.0
+anthropic_open,Anthropic,Anthropic open roles,open roles,2026-11-30,2027-01-25,8,ensemble,637.7,497.5,777.9,46.1,634.0
+openai_open,OpenAI,OpenAI open roles,open roles,2026-11-30,2026-12-07,1,drift,880.8,866.9,894.7,1.1,875.0
+openai_open,OpenAI,OpenAI open roles,open roles,2026-11-30,2026-12-14,2,drift,886.6,858.2,915.0,2.9,875.0
+openai_open,OpenAI,OpenAI open roles,open roles,2026-11-30,2026-12-21,3,drift,892.4,857.3,927.5,3.9,875.0
+openai_open,OpenAI,OpenAI open roles,open roles,2026-11-30,2026-12-28,4,drift,898.2,854.7,941.7,3.9,875.0
+openai_open,OpenAI,OpenAI open roles,open roles,2026-11-30,2027-01-04,5,drift,904.0,853.5,954.5,3.3,875.0
+openai_open,OpenAI,OpenAI open roles,open roles,2026-11-30,2027-01-11,6,drift,909.8,862.7,956.9,3.1,875.0
+openai_open,OpenAI,OpenAI open roles,open roles,2026-11-30,2027-01-18,7,drift,915.6,872.9,958.3,4.0,875.0
+openai_open,OpenAI,OpenAI open roles,open roles,2026-11-30,2027-01-25,8,drift,921.4,888.9,953.9,5.5,875.0
+google_open,Google,Google open roles,open roles,2026-12-07,2026-12-14,1,snaive,2851.0,2603.3,3098.7,-21.2,2762.0
+google_open,Google,Google open roles,open roles,2026-12-07,2026-12-21,2,snaive,2663.0,2333.7,2992.3,9.9,2762.0
+google_open,Google,Google open roles,open roles,2026-12-07,2026-12-28,3,snaive,2597.0,2298.6,2895.4,-13.4,2762.0
+google_open,Google,Google open roles,open roles,2026-12-07,2027-01-04,4,snaive,2496.0,2070.4,2921.6,20.5,2762.0
+google_open,Google,Google open roles,open roles,2026-12-07,2027-01-11,5,snaive,2894.0,2555.3,3232.7,-0.7,2762.0
+google_open,Google,Google open roles,open roles,2026-12-07,2027-01-18,6,snaive,3463.0,3013.2,3912.8,37.5,2762.0
+google_open,Google,Google open roles,open roles,2026-12-07,2027-01-25,7,snaive,3628.0,3000.6,4255.4,10.8,2762.0
+google_open,Google,Google open roles,open roles,2026-12-07,2027-02-01,8,snaive,3892.0,3304.4,4479.6,34.0,2762.0
+anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-30,2026-12-07,1,arima,234.6,224.9,244.3,3.1,233.0
+anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-30,2026-12-14,2,arima,234.1,216.3,251.9,7.7,233.0
+anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-30,2026-12-21,3,arima,234.1,201.0,267.1,12.9,233.0
+anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-30,2026-12-28,4,arima,234.1,187.6,280.6,19.9,233.0
+anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-30,2027-01-04,5,arima,234.1,173.3,294.9,28.3,233.0
+anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-30,2027-01-11,6,arima,234.1,156.5,311.7,38.0,233.0
+anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-30,2027-01-18,7,arima,234.1,142.8,325.4,48.9,233.0
+anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-30,2027-01-25,8,arima,234.1,132.6,335.6,56.7,233.0
+anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-30,2026-12-07,1,naive,107.0,103.5,110.5,1.3,107.0
+anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-30,2026-12-14,2,naive,107.0,101.1,112.9,2.2,107.0
+anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-30,2026-12-21,3,naive,107.0,99.1,114.9,2.4,107.0
+anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-30,2026-12-28,4,naive,107.0,98.5,115.5,2.7,107.0
+anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-30,2027-01-04,5,naive,107.0,97.6,116.4,3.1,107.0
+anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-30,2027-01-11,6,naive,107.0,97.8,116.2,3.7,107.0
+anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-30,2027-01-18,7,naive,107.0,97.0,117.0,4.6,107.0
+anthropic_open_research,Anthropic,Anthropic open roles: Research,open roles,2026-11-30,2027-01-25,8,naive,107.0,95.7,118.3,5.3,107.0
+anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-30,2026-12-07,1,ets,68.2,65.5,70.9,0.8,68.0
+anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-30,2026-12-14,2,ets,68.3,63.3,73.4,1.6,68.0
+anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-30,2026-12-21,3,ets,68.4,61.3,75.5,2.7,68.0
+anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-30,2026-12-28,4,ets,68.4,58.9,78.0,3.8,68.0
+anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-30,2027-01-04,5,ets,68.5,56.6,80.4,5.0,68.0
+anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-30,2027-01-11,6,ets,68.5,52.9,84.2,6.5,68.0
+anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-30,2027-01-18,7,ets,68.6,50.9,86.2,8.2,68.0
+anthropic_open_product,Anthropic,Anthropic open roles: Product,open roles,2026-11-30,2027-01-25,8,ets,68.6,49.5,87.7,9.6,68.0
+anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-30,2026-12-07,1,arima,58.0,53.4,62.6,0.4,58.0
+anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-30,2026-12-14,2,arima,58.0,46.7,69.3,0.8,58.0
+anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-30,2026-12-21,3,arima,58.0,39.7,76.3,1.5,58.0
+anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-30,2026-12-28,4,arima,58.0,35.0,81.0,2.6,58.0
+anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-30,2027-01-04,5,arima,58.0,33.4,82.6,4.2,58.0
+anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-30,2027-01-11,6,arima,58.0,31.4,84.6,6.4,58.0
+anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-30,2027-01-18,7,arima,58.0,30.1,85.9,8.8,58.0
+anthropic_open_compute,Anthropic,Anthropic open roles: Compute,open roles,2026-11-30,2027-01-25,8,arima,58.0,28.8,87.2,10.9,58.0
+anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-30,2026-12-07,1,drift,169.9,160.6,179.3,0.8,167.0
+anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-30,2026-12-14,2,drift,172.9,155.5,190.2,2.3,167.0
+anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-30,2026-12-21,3,drift,175.8,142.7,208.9,5.1,167.0
+anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-30,2026-12-28,4,drift,178.7,141.3,216.1,9.1,167.0
+anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-30,2027-01-04,5,drift,181.6,138.6,224.6,13.4,167.0
+anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-30,2027-01-11,6,drift,184.6,135.7,233.5,18.5,167.0
+anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-30,2027-01-18,7,drift,187.5,134.5,240.5,23.9,167.0
+anthropic_open_corporate,Anthropic,Anthropic open roles: Corporate,open roles,2026-11-30,2027-01-25,8,drift,190.4,135.7,245.1,28.1,167.0
+openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-30,2026-12-07,1,drift,347.2,335.8,358.7,3.4,343.0
+openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-30,2026-12-14,2,drift,351.5,329.0,373.9,7.1,343.0
+openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-30,2026-12-21,3,drift,355.7,327.4,384.0,10.3,343.0
+openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-30,2026-12-28,4,drift,359.9,321.6,398.2,13.2,343.0
+openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-30,2027-01-04,5,drift,364.2,324.7,403.6,15.4,343.0
+openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-30,2027-01-11,6,drift,368.4,327.8,409.0,17.9,343.0
+openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-30,2027-01-18,7,drift,372.6,331.1,414.2,21.2,343.0
+openai_open_gtm,OpenAI,OpenAI open roles: Go-to-market,open roles,2026-11-30,2027-01-25,8,drift,376.9,336.8,416.9,25.1,343.0
+openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-30,2026-12-07,1,ma4,97.6,91.8,103.3,-1.0,100.0
+openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-30,2026-12-14,2,ma4,97.6,90.0,105.1,-1.5,100.0
+openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-30,2026-12-21,3,ma4,97.6,88.7,106.4,-2.1,100.0
+openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-30,2026-12-28,4,ma4,97.6,87.5,107.6,-2.8,100.0
+openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-30,2027-01-04,5,ma4,97.6,87.6,107.6,-3.4,100.0
+openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-30,2027-01-11,6,ma4,97.6,88.0,107.1,-3.3,100.0
+openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-30,2027-01-18,7,ma4,97.6,90.2,104.9,-3.0,100.0
+openai_open_research,OpenAI,OpenAI open roles: Research,open roles,2026-11-30,2027-01-25,8,ma4,97.6,92.3,102.9,-2.8,100.0
+openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-30,2026-12-07,1,drift,198.9,191.7,206.1,0.4,196.0
+openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-30,2026-12-14,2,drift,201.7,188.3,215.2,1.4,196.0
+openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-30,2026-12-21,3,drift,204.6,189.2,220.1,2.6,196.0
+openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-30,2026-12-28,4,drift,207.5,189.3,225.7,3.5,196.0
+openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-30,2027-01-04,5,drift,210.4,188.6,232.2,4.2,196.0
+openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-30,2027-01-11,6,drift,213.2,189.5,236.9,5.5,196.0
+openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-30,2027-01-18,7,drift,216.1,192.1,240.2,7.4,196.0
+openai_open_product,OpenAI,OpenAI open roles: Product,open roles,2026-11-30,2027-01-25,8,drift,219.0,187.2,250.8,9.6,196.0
+openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-30,2026-12-07,1,ensemble,91.1,85.4,96.7,-0.7,91.0
+openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-30,2026-12-14,2,ensemble,91.2,81.4,100.9,-1.4,91.0
+openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-30,2026-12-21,3,ensemble,91.2,80.5,101.9,-2.2,91.0
+openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-30,2026-12-28,4,ensemble,91.3,76.3,106.2,-2.8,91.0
+openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-30,2027-01-04,5,ensemble,91.3,77.9,104.8,-2.7,91.0
+openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-30,2027-01-11,6,ensemble,91.4,75.6,107.1,-3.5,91.0
+openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-30,2027-01-18,7,ensemble,91.4,75.0,107.8,-4.6,91.0
+openai_open_compute,OpenAI,OpenAI open roles: Compute,open roles,2026-11-30,2027-01-25,8,ensemble,91.4,71.1,111.8,-5.6,91.0
+openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-30,2026-12-07,1,arima,146.8,141.7,151.8,-0.1,145.0
+openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-30,2026-12-14,2,arima,148.1,140.6,155.6,-0.1,145.0
+openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-30,2026-12-21,3,arima,148.8,139.4,158.3,-0.1,145.0
+openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-30,2026-12-28,4,arima,148.9,138.5,159.3,-0.2,145.0
+openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-30,2027-01-04,5,arima,148.7,139.9,157.5,-0.7,145.0
+openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-30,2027-01-11,6,arima,148.4,140.3,156.4,-1.4,145.0
+openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-30,2027-01-18,7,arima,148.1,140.9,155.2,-2.1,145.0
+openai_open_corporate,OpenAI,OpenAI open roles: Corporate,open roles,2026-11-30,2027-01-25,8,arima,147.9,140.5,155.4,-3.1,145.0
+anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-30,2026-12-07,1,ma4,23.0,0.0,56.5,-2.3,1.0
+anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-30,2026-12-14,2,ma4,23.0,0.0,58.5,-1.7,1.0
+anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-30,2026-12-21,3,ma4,23.0,0.0,56.0,-1.4,1.0
+anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-30,2026-12-28,4,ma4,23.0,0.0,57.4,1.1,1.0
+anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-30,2027-01-04,5,ma4,23.0,0.0,60.5,2.5,1.0
+anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-30,2027-01-11,6,ma4,23.0,0.0,58.8,2.5,1.0
+anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-30,2027-01-18,7,ma4,23.0,0.0,58.5,-1.5,1.0
+anthropic_new,Anthropic,Anthropic new postings / week,new postings,2026-11-30,2027-01-25,8,ma4,23.0,0.0,53.5,-4.0,1.0
+openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-30,2026-12-07,1,arima,52.9,32.9,72.8,3.0,6.0
+openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-30,2026-12-14,2,arima,52.9,32.4,73.4,4.2,6.0
+openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-30,2026-12-21,3,arima,52.9,32.6,73.2,3.9,6.0
+openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-30,2026-12-28,4,arima,52.9,32.3,73.5,4.6,6.0
+openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-30,2027-01-04,5,arima,52.9,32.1,73.7,4.2,6.0
+openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-30,2027-01-11,6,arima,52.9,30.9,74.8,5.2,6.0
+openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-30,2027-01-18,7,arima,52.9,33.6,72.1,4.0,6.0
+openai_new,OpenAI,OpenAI new postings / week,new postings,2026-11-30,2027-01-25,8,arima,52.9,31.4,74.4,3.7,6.0
 nvidia_reqs,NVIDIA,NVIDIA requisitions / day,requisitions per day,2026-11-16,2026-11-23,1,ma4,64.8,43.4,86.2,-2.3,16.4
 nvidia_reqs,NVIDIA,NVIDIA requisitions / day,requisitions per day,2026-11-16,2026-11-30,2,ma4,64.8,38.9,90.7,-0.8,16.4
 nvidia_reqs,NVIDIA,NVIDIA requisitions / day,requisitions per day,2026-11-16,2026-12-07,3,ma4,64.8,41.9,87.7,-0.3,16.4
