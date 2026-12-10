@@ -15,14 +15,14 @@ openai_open,OpenAI,OpenAI open roles,open roles,2026-11-30,2027-01-04,5,drift,90
 openai_open,OpenAI,OpenAI open roles,open roles,2026-11-30,2027-01-11,6,drift,909.8,862.7,956.9,3.1,875.0
 openai_open,OpenAI,OpenAI open roles,open roles,2026-11-30,2027-01-18,7,drift,915.6,872.9,958.3,4.0,875.0
 openai_open,OpenAI,OpenAI open roles,open roles,2026-11-30,2027-01-25,8,drift,921.4,888.9,953.9,5.5,875.0
-google_open,Google,Google open roles,open roles,2026-12-07,2026-12-14,1,snaive,2851.0,2603.3,3098.7,-21.2,2762.0
-google_open,Google,Google open roles,open roles,2026-12-07,2026-12-21,2,snaive,2663.0,2333.7,2992.3,9.9,2762.0
-google_open,Google,Google open roles,open roles,2026-12-07,2026-12-28,3,snaive,2597.0,2298.6,2895.4,-13.4,2762.0
-google_open,Google,Google open roles,open roles,2026-12-07,2027-01-04,4,snaive,2496.0,2070.4,2921.6,20.5,2762.0
-google_open,Google,Google open roles,open roles,2026-12-07,2027-01-11,5,snaive,2894.0,2555.3,3232.7,-0.7,2762.0
-google_open,Google,Google open roles,open roles,2026-12-07,2027-01-18,6,snaive,3463.0,3013.2,3912.8,37.5,2762.0
-google_open,Google,Google open roles,open roles,2026-12-07,2027-01-25,7,snaive,3628.0,3000.6,4255.4,10.8,2762.0
-google_open,Google,Google open roles,open roles,2026-12-07,2027-02-01,8,snaive,3892.0,3304.4,4479.6,34.0,2762.0
+google_open,Google,Google open roles,open roles,2026-12-07,2026-12-14,1,snaive,2895.0,2647.3,3142.7,-21.2,2806.0
+google_open,Google,Google open roles,open roles,2026-12-07,2026-12-21,2,snaive,2707.0,2377.7,3036.3,11.6,2806.0
+google_open,Google,Google open roles,open roles,2026-12-07,2026-12-28,3,snaive,2641.0,2342.6,2939.4,-13.4,2806.0
+google_open,Google,Google open roles,open roles,2026-12-07,2027-01-04,4,snaive,2540.0,2114.4,2965.6,22.2,2806.0
+google_open,Google,Google open roles,open roles,2026-12-07,2027-01-11,5,snaive,2938.0,2599.3,3276.7,-0.7,2806.0
+google_open,Google,Google open roles,open roles,2026-12-07,2027-01-18,6,snaive,3507.0,3057.2,3956.8,39.4,2806.0
+google_open,Google,Google open roles,open roles,2026-12-07,2027-01-25,7,snaive,3672.0,3044.6,4299.4,10.8,2806.0
+google_open,Google,Google open roles,open roles,2026-12-07,2027-02-01,8,snaive,3936.0,3348.4,4523.6,35.9,2806.0
 anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-30,2026-12-07,1,arima,234.6,224.9,244.3,3.1,233.0
 anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-30,2026-12-14,2,arima,234.1,216.3,251.9,7.7,233.0
 anthropic_open_gtm,Anthropic,Anthropic open roles: Go-to-market,open roles,2026-11-30,2026-12-21,3,arima,234.1,201.0,267.1,12.9,233.0

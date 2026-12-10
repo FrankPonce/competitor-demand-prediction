@@ -1,4 +1,26 @@
 date,company,title,url,source,kind,topics
+2026-12-10,OpenAI,Investing in San Francisco,https://openai.com/index/investing-in-san-francisco-housing,OpenAI newsroom,official,
+2026-12-10,OpenAI,Honoring human rights defenders,https://openai.com/index/honoring-human-rights-defenders,OpenAI newsroom,official,
+2026-12-10,OpenAI,Additional privacy information for Australian users,https://openai.com/policies/au-privacy-information,OpenAI newsroom,official,
+2026-12-10,OpenAI,Reconstructing molecular structures with AI,https://openai.com/index/reconstructing-molecular-structures-with-ai,OpenAI newsroom,official,
+2026-12-10,Google,New updates to SynthID Detector,https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/,Google newsroom,official,
+2026-12-10,Google,Playground is expanding to more countries and languages around the world.,https://blog.google/innovation-and-ai/technology/ai/playground-expansion/,Google newsroom,official,expansion
+2026-12-10,Google,Search Live adds new visual responses for your voice conversations.,https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/,Google newsroom,official,
+2026-12-10,Google,Our work with the Farm Bureau to support U.S. farmers,https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/,Google newsroom,official,
+2026-12-09,OpenAI,OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm,https://openai.com/index/violence-interventions-in-chatgpt,OpenAI newsroom,official,launch;partnership
+2026-12-09,OpenAI,How Mazda and OpenAI are rethinking automotive design with Astra,https://openai.com/index/mazda-openai-automotive-design-astra,OpenAI newsroom,official,
+2026-12-09,OpenAI,How much water and electricity does AI use?,https://openai.com/index/how-much-water-and-electricity-does-ai-use,OpenAI newsroom,official,
+2026-12-09,Google,Try your Google AI Ultra plan in eligible coding agents,https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/,Google newsroom,official,
+2026-12-09,Google,We’re co-designing an AI research assistant for policymakers.,https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/,Google newsroom,official,
+2026-12-08,OpenAI,Scaling a coordinated response to critical vulnerabilities,https://openai.com/index/vulnerability-response-with-ai,OpenAI newsroom,official,
+2026-12-08,OpenAI,Perplexity builds and secures AI search with Codex and Daybreak,https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex,OpenAI newsroom,official,
+2026-12-08,OpenAI,Millennium expands access to OpenAI models and expertise,https://openai.com/index/millennium-expands-openai-access,OpenAI newsroom,official,expansion
+2026-12-08,Google,"Create and edit images in Search with Nano Banana 3, our best image model yet.",https://blog.google/products-and-platforms/products/search/nano-banana-3-search/,Google newsroom,official,
+2026-12-08,Google,"See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/,Google newsroom,official,
+2026-12-08,NVIDIA,"Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/,NVIDIA newsroom,official,infrastructure
+2026-12-07,Google,Join Google and Kaggle’s new AI Evaluation Intensive,https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/,Google newsroom,official,funding
+2026-12-07,NVIDIA,"American Manufacturing Needs You, NVIDIA’s Suppliers Say",https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/,NVIDIA newsroom,official,
+2026-12-07,NVIDIA,NVIDIA Open Models Invite Researchers to Break Ground Across Fields,https://blogs.nvidia.com/blog/neurips-open-models-research/,NVIDIA newsroom,official,
 2026-12-05,OpenAI,Joint statement from OpenAI and Anthropic on recent advances in cryptography,https://openai.com/index/joint-statement-recent-advances-cryptography,OpenAI newsroom,official,
 2026-12-04,Anthropic,Tech companies back US call to upgrade digital security systems as AI fears mount,http://www.thedailytimes.com/news/tech-companies-back-us-call-to-upgrade-digital-security-systems-as-ai-fears-mount/article_6c2c9d23-b45e-5c14-8d38-d2991c465395.html,thedailytimes.com,press,
 2026-12-04,Anthropic,"Jaishankar and Anthropic Discuss Future of AI and Cybersecurity in New Delhi , ETTelecom",https://telecom.economictimes.indiatimes.com/news/policy/jaishankar-meets-anthropic-global-affairs-chief-tino-cuellar-discusses-technology-collaborations/136437842,telecom.economictimes.indiatimes.com,press,

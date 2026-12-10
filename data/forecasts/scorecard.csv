@@ -11,7 +11,7 @@ frozen_file,series,company,h,target_week,actual,point,abs_err,naive_abs_err,in_8
 2026-11-10.csv,google_open,Google,2,2026-11-16,3111.8,3037.0,74.80000000000018,70.19999999999982,True
 2026-11-10.csv,google_open,Google,3,2026-11-23,3001.0,3011.0,10.0,181.0,True
 2026-11-10.csv,google_open,Google,4,2026-11-30,2775.0,2904.0,129.0,407.0,True
-2026-11-10.csv,google_open,Google,5,2026-12-07,2762.0,2888.0,126.0,420.0,True
+2026-11-10.csv,google_open,Google,5,2026-12-07,2806.0,2888.0,82.0,376.0,True
 2026-11-10.csv,anthropic_open_gtm,Anthropic,1,2026-11-09,231.1,222.2,8.900000000000006,8.099999999999994,True
 2026-11-10.csv,anthropic_open_gtm,Anthropic,2,2026-11-16,225.3,221.9,3.4000000000000057,2.3000000000000114,True
 2026-11-10.csv,anthropic_open_gtm,Anthropic,3,2026-11-23,232.3,221.9,10.400000000000006,9.300000000000011,True

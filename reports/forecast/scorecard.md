@@ -13,7 +13,7 @@ Forecasts are frozen in `data/forecasts/frozen/` (committed, never edited) and s
 | anthropic_open_gtm       |         4 |  8.45  |       7.425 |         1    |           -0.138 |
 | anthropic_open_product   |         4 |  0.25  |       1.6   |         1    |            0.844 |
 | anthropic_open_research  |         4 |  7.975 |       7.975 |         0    |            0     |
-| google_open              |         5 | 85.26  |     220.74  |         1    |            0.614 |
+| google_open              |         5 | 76.46  |     211.94  |         1    |            0.639 |
 | nvidia_reqs              |         1 | 55.7   |      50.2   |         0    |           -0.11  |
 | openai_new               |         4 | 24.5   |      24.5   |         0.25 |            0     |
 | openai_open              |         4 | 28.25  |      43.3   |         0.75 |            0.348 |

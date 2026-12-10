@@ -89,3 +89,4 @@ run_started_utc,company,source,requests,postings_in_snapshot,postings_total_merg
 2026-12-07T18:29:31+00:00,Sierra,ashby_posting_api,1,200,238,200,0,False,
 2026-12-07T18:29:31+00:00,Decagon,ashby_posting_api,1,91,144,91,0,False,
 2026-12-07T18:29:32+00:00,Figure AI,greenhouse_job_board_api,1,101,117,101,0,False,
+2026-12-10T22:21:38+00:00,Google,google_careers_results_unpaginated,132,880,3336,880,0,False,"v2: 130 slices; full-flow coverage weekly 127/130, twice-weekly 128/130; board total=2850"
