@@ -7190,3 +7190,241 @@ date,lab,category,subcategory,open_postings
 2026-11-30,OpenAI,Research,Data,5
 2026-11-30,OpenAI,Research,Research,31
 2026-11-30,OpenAI,Research,Safety & safeguards,64
+2026-12-01,Anthropic,Compute,Datacenters,25
+2026-12-01,Anthropic,Compute,ML infrastructure,33
+2026-12-01,Anthropic,Compute,Silicon,1
+2026-12-01,Anthropic,Corporate,"Finance, people & workplace",92
+2026-12-01,Anthropic,Corporate,Information security,32
+2026-12-01,Anthropic,Corporate,"Policy, legal & comms",44
+2026-12-01,Anthropic,Go-to-market,Customer support,4
+2026-12-01,Anthropic,Go-to-market,Forward deployed,29
+2026-12-01,Anthropic,Go-to-market,Go-to-market,193
+2026-12-01,Anthropic,Other,Other,1
+2026-12-01,Anthropic,Product,Ads,0
+2026-12-01,Anthropic,Product,Consumer devices,0
+2026-12-01,Anthropic,Product,Product & platform,68
+2026-12-01,Anthropic,Product,Robotics,0
+2026-12-01,Anthropic,Research,Data,1
+2026-12-01,Anthropic,Research,Research,62
+2026-12-01,Anthropic,Research,Safety & safeguards,45
+2026-12-01,OpenAI,Compute,Datacenters,33
+2026-12-01,OpenAI,Compute,ML infrastructure,39
+2026-12-01,OpenAI,Compute,Silicon,19
+2026-12-01,OpenAI,Corporate,"Finance, people & workplace",87
+2026-12-01,OpenAI,Corporate,Information security,32
+2026-12-01,OpenAI,Corporate,"Policy, legal & comms",26
+2026-12-01,OpenAI,Go-to-market,Customer support,39
+2026-12-01,OpenAI,Go-to-market,Forward deployed,138
+2026-12-01,OpenAI,Go-to-market,Go-to-market,157
+2026-12-01,OpenAI,Other,Other,0
+2026-12-01,OpenAI,Product,Ads,47
+2026-12-01,OpenAI,Product,Consumer devices,22
+2026-12-01,OpenAI,Product,Product & platform,107
+2026-12-01,OpenAI,Product,Robotics,17
+2026-12-01,OpenAI,Research,Data,5
+2026-12-01,OpenAI,Research,Research,31
+2026-12-01,OpenAI,Research,Safety & safeguards,65
+2026-12-02,Anthropic,Compute,Datacenters,25
+2026-12-02,Anthropic,Compute,ML infrastructure,33
+2026-12-02,Anthropic,Compute,Silicon,1
+2026-12-02,Anthropic,Corporate,"Finance, people & workplace",93
+2026-12-02,Anthropic,Corporate,Information security,32
+2026-12-02,Anthropic,Corporate,"Policy, legal & comms",46
+2026-12-02,Anthropic,Go-to-market,Customer support,4
+2026-12-02,Anthropic,Go-to-market,Forward deployed,30
+2026-12-02,Anthropic,Go-to-market,Go-to-market,201
+2026-12-02,Anthropic,Other,Other,1
+2026-12-02,Anthropic,Product,Ads,0
+2026-12-02,Anthropic,Product,Consumer devices,0
+2026-12-02,Anthropic,Product,Product & platform,64
+2026-12-02,Anthropic,Product,Robotics,0
+2026-12-02,Anthropic,Research,Data,1
+2026-12-02,Anthropic,Research,Research,62
+2026-12-02,Anthropic,Research,Safety & safeguards,44
+2026-12-02,OpenAI,Compute,Datacenters,33
+2026-12-02,OpenAI,Compute,ML infrastructure,38
+2026-12-02,OpenAI,Compute,Silicon,19
+2026-12-02,OpenAI,Corporate,"Finance, people & workplace",84
+2026-12-02,OpenAI,Corporate,Information security,33
+2026-12-02,OpenAI,Corporate,"Policy, legal & comms",25
+2026-12-02,OpenAI,Go-to-market,Customer support,39
+2026-12-02,OpenAI,Go-to-market,Forward deployed,139
+2026-12-02,OpenAI,Go-to-market,Go-to-market,157
+2026-12-02,OpenAI,Other,Other,0
+2026-12-02,OpenAI,Product,Ads,49
+2026-12-02,OpenAI,Product,Consumer devices,22
+2026-12-02,OpenAI,Product,Product & platform,107
+2026-12-02,OpenAI,Product,Robotics,17
+2026-12-02,OpenAI,Research,Data,5
+2026-12-02,OpenAI,Research,Research,31
+2026-12-02,OpenAI,Research,Safety & safeguards,64
+2026-12-03,Anthropic,Compute,Datacenters,26
+2026-12-03,Anthropic,Compute,ML infrastructure,32
+2026-12-03,Anthropic,Compute,Silicon,1
+2026-12-03,Anthropic,Corporate,"Finance, people & workplace",97
+2026-12-03,Anthropic,Corporate,Information security,33
+2026-12-03,Anthropic,Corporate,"Policy, legal & comms",47
+2026-12-03,Anthropic,Go-to-market,Customer support,4
+2026-12-03,Anthropic,Go-to-market,Forward deployed,30
+2026-12-03,Anthropic,Go-to-market,Go-to-market,204
+2026-12-03,Anthropic,Other,Other,1
+2026-12-03,Anthropic,Product,Ads,0
+2026-12-03,Anthropic,Product,Consumer devices,0
+2026-12-03,Anthropic,Product,Product & platform,63
+2026-12-03,Anthropic,Product,Robotics,0
+2026-12-03,Anthropic,Research,Data,1
+2026-12-03,Anthropic,Research,Research,62
+2026-12-03,Anthropic,Research,Safety & safeguards,43
+2026-12-03,OpenAI,Compute,Datacenters,33
+2026-12-03,OpenAI,Compute,ML infrastructure,39
+2026-12-03,OpenAI,Compute,Silicon,19
+2026-12-03,OpenAI,Corporate,"Finance, people & workplace",89
+2026-12-03,OpenAI,Corporate,Information security,32
+2026-12-03,OpenAI,Corporate,"Policy, legal & comms",25
+2026-12-03,OpenAI,Go-to-market,Customer support,39
+2026-12-03,OpenAI,Go-to-market,Forward deployed,142
+2026-12-03,OpenAI,Go-to-market,Go-to-market,158
+2026-12-03,OpenAI,Other,Other,0
+2026-12-03,OpenAI,Product,Ads,50
+2026-12-03,OpenAI,Product,Consumer devices,22
+2026-12-03,OpenAI,Product,Product & platform,108
+2026-12-03,OpenAI,Product,Robotics,17
+2026-12-03,OpenAI,Research,Data,5
+2026-12-03,OpenAI,Research,Research,33
+2026-12-03,OpenAI,Research,Safety & safeguards,62
+2026-12-04,Anthropic,Compute,Datacenters,27
+2026-12-04,Anthropic,Compute,ML infrastructure,32
+2026-12-04,Anthropic,Compute,Silicon,1
+2026-12-04,Anthropic,Corporate,"Finance, people & workplace",97
+2026-12-04,Anthropic,Corporate,Information security,34
+2026-12-04,Anthropic,Corporate,"Policy, legal & comms",45
+2026-12-04,Anthropic,Go-to-market,Customer support,4
+2026-12-04,Anthropic,Go-to-market,Forward deployed,30
+2026-12-04,Anthropic,Go-to-market,Go-to-market,207
+2026-12-04,Anthropic,Other,Other,1
+2026-12-04,Anthropic,Product,Ads,0
+2026-12-04,Anthropic,Product,Consumer devices,0
+2026-12-04,Anthropic,Product,Product & platform,62
+2026-12-04,Anthropic,Product,Robotics,0
+2026-12-04,Anthropic,Research,Data,1
+2026-12-04,Anthropic,Research,Research,62
+2026-12-04,Anthropic,Research,Safety & safeguards,44
+2026-12-04,OpenAI,Compute,Datacenters,32
+2026-12-04,OpenAI,Compute,ML infrastructure,39
+2026-12-04,OpenAI,Compute,Silicon,20
+2026-12-04,OpenAI,Corporate,"Finance, people & workplace",92
+2026-12-04,OpenAI,Corporate,Information security,32
+2026-12-04,OpenAI,Corporate,"Policy, legal & comms",24
+2026-12-04,OpenAI,Go-to-market,Customer support,39
+2026-12-04,OpenAI,Go-to-market,Forward deployed,142
+2026-12-04,OpenAI,Go-to-market,Go-to-market,162
+2026-12-04,OpenAI,Other,Other,0
+2026-12-04,OpenAI,Product,Ads,50
+2026-12-04,OpenAI,Product,Consumer devices,21
+2026-12-04,OpenAI,Product,Product & platform,109
+2026-12-04,OpenAI,Product,Robotics,17
+2026-12-04,OpenAI,Research,Data,5
+2026-12-04,OpenAI,Research,Research,33
+2026-12-04,OpenAI,Research,Safety & safeguards,68
+2026-12-05,Anthropic,Compute,Datacenters,26
+2026-12-05,Anthropic,Compute,ML infrastructure,32
+2026-12-05,Anthropic,Compute,Silicon,2
+2026-12-05,Anthropic,Corporate,"Finance, people & workplace",97
+2026-12-05,Anthropic,Corporate,Information security,34
+2026-12-05,Anthropic,Corporate,"Policy, legal & comms",50
+2026-12-05,Anthropic,Go-to-market,Customer support,4
+2026-12-05,Anthropic,Go-to-market,Forward deployed,31
+2026-12-05,Anthropic,Go-to-market,Go-to-market,216
+2026-12-05,Anthropic,Other,Other,1
+2026-12-05,Anthropic,Product,Ads,0
+2026-12-05,Anthropic,Product,Consumer devices,0
+2026-12-05,Anthropic,Product,Product & platform,62
+2026-12-05,Anthropic,Product,Robotics,0
+2026-12-05,Anthropic,Research,Data,1
+2026-12-05,Anthropic,Research,Research,63
+2026-12-05,Anthropic,Research,Safety & safeguards,49
+2026-12-05,OpenAI,Compute,Datacenters,31
+2026-12-05,OpenAI,Compute,ML infrastructure,39
+2026-12-05,OpenAI,Compute,Silicon,20
+2026-12-05,OpenAI,Corporate,"Finance, people & workplace",94
+2026-12-05,OpenAI,Corporate,Information security,31
+2026-12-05,OpenAI,Corporate,"Policy, legal & comms",24
+2026-12-05,OpenAI,Go-to-market,Customer support,39
+2026-12-05,OpenAI,Go-to-market,Forward deployed,141
+2026-12-05,OpenAI,Go-to-market,Go-to-market,157
+2026-12-05,OpenAI,Other,Other,0
+2026-12-05,OpenAI,Product,Ads,50
+2026-12-05,OpenAI,Product,Consumer devices,20
+2026-12-05,OpenAI,Product,Product & platform,112
+2026-12-05,OpenAI,Product,Robotics,17
+2026-12-05,OpenAI,Research,Data,5
+2026-12-05,OpenAI,Research,Research,34
+2026-12-05,OpenAI,Research,Safety & safeguards,70
+2026-12-06,Anthropic,Compute,Datacenters,26
+2026-12-06,Anthropic,Compute,ML infrastructure,32
+2026-12-06,Anthropic,Compute,Silicon,2
+2026-12-06,Anthropic,Corporate,"Finance, people & workplace",96
+2026-12-06,Anthropic,Corporate,Information security,34
+2026-12-06,Anthropic,Corporate,"Policy, legal & comms",50
+2026-12-06,Anthropic,Go-to-market,Customer support,4
+2026-12-06,Anthropic,Go-to-market,Forward deployed,31
+2026-12-06,Anthropic,Go-to-market,Go-to-market,216
+2026-12-06,Anthropic,Other,Other,1
+2026-12-06,Anthropic,Product,Ads,0
+2026-12-06,Anthropic,Product,Consumer devices,0
+2026-12-06,Anthropic,Product,Product & platform,62
+2026-12-06,Anthropic,Product,Robotics,0
+2026-12-06,Anthropic,Research,Data,1
+2026-12-06,Anthropic,Research,Research,63
+2026-12-06,Anthropic,Research,Safety & safeguards,49
+2026-12-06,OpenAI,Compute,Datacenters,31
+2026-12-06,OpenAI,Compute,ML infrastructure,39
+2026-12-06,OpenAI,Compute,Silicon,20
+2026-12-06,OpenAI,Corporate,"Finance, people & workplace",94
+2026-12-06,OpenAI,Corporate,Information security,31
+2026-12-06,OpenAI,Corporate,"Policy, legal & comms",24
+2026-12-06,OpenAI,Go-to-market,Customer support,39
+2026-12-06,OpenAI,Go-to-market,Forward deployed,141
+2026-12-06,OpenAI,Go-to-market,Go-to-market,157
+2026-12-06,OpenAI,Other,Other,0
+2026-12-06,OpenAI,Product,Ads,50
+2026-12-06,OpenAI,Product,Consumer devices,20
+2026-12-06,OpenAI,Product,Product & platform,112
+2026-12-06,OpenAI,Product,Robotics,17
+2026-12-06,OpenAI,Research,Data,5
+2026-12-06,OpenAI,Research,Research,34
+2026-12-06,OpenAI,Research,Safety & safeguards,70
+2026-12-07,Anthropic,Compute,Datacenters,26
+2026-12-07,Anthropic,Compute,ML infrastructure,33
+2026-12-07,Anthropic,Compute,Silicon,2
+2026-12-07,Anthropic,Corporate,"Finance, people & workplace",96
+2026-12-07,Anthropic,Corporate,Information security,34
+2026-12-07,Anthropic,Corporate,"Policy, legal & comms",50
+2026-12-07,Anthropic,Go-to-market,Customer support,4
+2026-12-07,Anthropic,Go-to-market,Forward deployed,31
+2026-12-07,Anthropic,Go-to-market,Go-to-market,215
+2026-12-07,Anthropic,Other,Other,1
+2026-12-07,Anthropic,Product,Ads,0
+2026-12-07,Anthropic,Product,Consumer devices,0
+2026-12-07,Anthropic,Product,Product & platform,62
+2026-12-07,Anthropic,Product,Robotics,0
+2026-12-07,Anthropic,Research,Data,1
+2026-12-07,Anthropic,Research,Research,63
+2026-12-07,Anthropic,Research,Safety & safeguards,48
+2026-12-07,OpenAI,Compute,Datacenters,31
+2026-12-07,OpenAI,Compute,ML infrastructure,39
+2026-12-07,OpenAI,Compute,Silicon,20
+2026-12-07,OpenAI,Corporate,"Finance, people & workplace",94
+2026-12-07,OpenAI,Corporate,Information security,31
+2026-12-07,OpenAI,Corporate,"Policy, legal & comms",24
+2026-12-07,OpenAI,Go-to-market,Customer support,39
+2026-12-07,OpenAI,Go-to-market,Forward deployed,140
+2026-12-07,OpenAI,Go-to-market,Go-to-market,157
+2026-12-07,OpenAI,Other,Other,0
+2026-12-07,OpenAI,Product,Ads,50
+2026-12-07,OpenAI,Product,Consumer devices,20
+2026-12-07,OpenAI,Product,Product & platform,112
+2026-12-07,OpenAI,Product,Robotics,17
+2026-12-07,OpenAI,Research,Data,5
+2026-12-07,OpenAI,Research,Research,34
+2026-12-07,OpenAI,Research,Safety & safeguards,70

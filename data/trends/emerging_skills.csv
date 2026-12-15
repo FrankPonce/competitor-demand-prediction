@@ -1,283 +1,290 @@
 skill,early_share,recent_share,recent_postings,change_pp,ratio,scope,emerging_skill_flag,category
-AI Agents,0.1130820399113082,0.18976897689768976,115.0,7.7,1.68,Anthropic,True,LLM & Generative AI
-Solutions Architecture / Pre-sales,0.09312638580931264,0.15346534653465346,93.0,6.0,1.65,Anthropic,True,Go-to-Market & Sales
-Large Language Models,0.2261640798226164,0.2854785478547855,173.0,5.9,1.26,Anthropic,False,LLM & Generative AI
-Model Evaluation,0.09312638580931264,0.13696369636963696,83.0,4.4,1.47,Anthropic,False,AI Safety & Evaluation
-Government & Public Sector,0.082039911308204,0.11386138613861387,69.0,3.2,1.39,Anthropic,False,"Finance, Legal & Operations"
-LLM APIs,0.03325942350332594,0.06105610561056106,37.0,2.8,1.84,Anthropic,True,LLM & Generative AI
-Account Management,0.1973392461197339,0.22442244224422442,136.0,2.7,1.14,Anthropic,False,Go-to-Market & Sales
-APIs,0.2261640798226164,0.2508250825082508,152.0,2.5,1.11,Anthropic,False,"Web, Mobile & APIs"
-Stakeholder Management,0.22394678492239467,0.24752475247524752,150.0,2.4,1.11,Anthropic,False,Leadership & Collaboration
-Model Context Protocol,0.031042128603104215,0.05115511551155116,31.0,2.0,1.65,Anthropic,True,LLM & Generative AI
-Security Engineering,0.022172949002217297,0.039603960396039604,24.0,1.7,1.79,Anthropic,False,Security & Compliance
-Cryptography,0.015521064301552107,0.03135313531353135,19.0,1.6,2.02,Anthropic,False,Security & Compliance
-Red Teaming,0.013303769401330377,0.0297029702970297,18.0,1.6,2.23,Anthropic,False,AI Safety & Evaluation
-Git,0.013303769401330377,0.028052805280528052,17.0,1.5,2.11,Anthropic,False,Infrastructure & DevOps
-GPU,0.03547671840354767,0.04785478547854786,29.0,1.2,1.35,Anthropic,False,Hardware & Accelerators
-Data Center Design & Construction,0.0598669623059867,0.07095709570957096,43.0,1.1,1.19,Anthropic,False,Data Center & Facilities
-Generative AI,0.03325942350332594,0.0429042904290429,26.0,1.0,1.29,Anthropic,False,LLM & Generative AI
-Trust & Safety,0.05543237250554324,0.06435643564356436,39.0,0.9,1.16,Anthropic,False,AI Safety & Evaluation
-CPA / CFA,0.03325942350332594,0.041254125412541254,25.0,0.8,1.24,Anthropic,False,"Finance, Legal & Operations"
-Identity & Access,0.03325942350332594,0.041254125412541254,25.0,0.8,1.24,Anthropic,False,Security & Compliance
-Reinforcement Learning,0.03991130820399113,0.04785478547854786,29.0,0.8,1.2,Anthropic,False,AI/ML Methods
-Threat Detection & Response,0.07317073170731707,0.08085808580858085,49.0,0.8,1.11,Anthropic,False,Security & Compliance
-Mentorship,0.13303769401330376,0.14026402640264027,85.0,0.7,1.05,Anthropic,False,Leadership & Collaboration
-Observability,0.050997782705099776,0.057755775577557754,35.0,0.7,1.13,Anthropic,False,Infrastructure & DevOps
-TypeScript,0.024390243902439025,0.03135313531353135,19.0,0.7,1.29,Anthropic,False,Programming Languages
-Marketing,0.05543237250554324,0.06105610561056106,37.0,0.6,1.1,Anthropic,False,Go-to-Market & Sales
-Kubernetes,0.03991130820399113,0.04455445544554455,27.0,0.5,1.12,Anthropic,False,Infrastructure & DevOps
-AI Safety,0.13747228381374724,0.1419141914191419,86.0,0.4,1.03,Anthropic,False,AI Safety & Evaluation
-Customer Success,0.13303769401330376,0.13696369636963696,83.0,0.4,1.03,Anthropic,False,Go-to-Market & Sales
-Infrastructure & Cloud Security,0.022172949002217297,0.024752475247524754,15.0,0.3,1.12,Anthropic,False,Security & Compliance
-Backend Development,0.03547671840354767,0.036303630363036306,22.0,0.1,1.02,Anthropic,False,"Web, Mobile & APIs"
-Tax,0.05543237250554324,0.056105610561056105,34.0,0.1,1.01,Anthropic,False,"Finance, Legal & Operations"
-UX / Product Design,0.05321507760532151,0.054455445544554455,33.0,0.1,1.02,Anthropic,False,Product & Design
-Commissioning,0.031042128603104215,0.0297029702970297,18.0,-0.1,0.96,Anthropic,False,Data Center & Facilities
-Full-stack Development,0.028824833702882482,0.028052805280528052,17.0,-0.1,0.97,Anthropic,False,"Web, Mobile & APIs"
-AI Policy & Governance,0.057649667405764965,0.056105610561056105,34.0,-0.2,0.97,Anthropic,False,AI Safety & Evaluation
-Recruiting & People Ops,0.06430155210643015,0.0627062706270627,38.0,-0.2,0.98,Anthropic,False,"Finance, Legal & Operations"
-Technical Leadership,0.07317073170731707,0.07095709570957096,43.0,-0.2,0.97,Anthropic,False,Leadership & Collaboration
-Financial Planning & Analysis,0.07095343680709534,0.06765676567656766,41.0,-0.3,0.95,Anthropic,False,"Finance, Legal & Operations"
-"Security Compliance (SOC 2, ISO, FedRAMP)",0.04878048780487805,0.04455445544554455,27.0,-0.4,0.91,Anthropic,False,Security & Compliance
-Data Warehousing,0.03991130820399113,0.034653465346534656,21.0,-0.5,0.87,Anthropic,False,Data Engineering & Analytics
-English,0.07095343680709534,0.066006600660066,40.0,-0.5,0.93,Anthropic,False,Spoken Languages
-Pipeline & Forecasting,0.10421286031042129,0.09900990099009901,60.0,-0.5,0.95,Anthropic,False,Go-to-Market & Sales
-Metrics & KPIs,0.05543237250554324,0.04950495049504951,30.0,-0.6,0.89,Anthropic,False,Product & Design
-Prompt Engineering,0.04212860310421286,0.036303630363036306,22.0,-0.6,0.86,Anthropic,False,LLM & Generative AI
-"ERP Systems (NetSuite, Oracle, Workday)",0.07095343680709534,0.06435643564356436,39.0,-0.7,0.91,Anthropic,False,"Finance, Legal & Operations"
-"Legal (contracts, commercial law)",0.0598669623059867,0.052805280528052806,32.0,-0.7,0.88,Anthropic,False,"Finance, Legal & Operations"
-Rust,0.050997782705099776,0.0429042904290429,26.0,-0.8,0.84,Anthropic,False,Programming Languages
-Data Pipelines / ETL,0.06651884700665188,0.057755775577557754,35.0,-0.9,0.87,Anthropic,False,Data Engineering & Analytics
-Python,0.1973392461197339,0.18811881188118812,114.0,-0.9,0.95,Anthropic,False,Programming Languages
-SaaS / B2B,0.1973392461197339,0.18646864686468648,113.0,-1.1,0.94,Anthropic,False,Go-to-Market & Sales
-Terraform / IaC,0.03547671840354767,0.024752475247524754,15.0,-1.1,0.7,Anthropic,False,Infrastructure & DevOps
-Threat Modeling,0.05543237250554324,0.04455445544554455,27.0,-1.1,0.8,Anthropic,False,Security & Compliance
-"CRM (Salesforce, HubSpot)",0.11086474501108648,0.09900990099009901,60.0,-1.2,0.89,Anthropic,False,Go-to-Market & Sales
-Causal Inference & Experimentation,0.04878048780487805,0.036303630363036306,22.0,-1.2,0.74,Anthropic,False,AI/ML Methods
-Inference & Serving,0.07760532150776053,0.066006600660066,40.0,-1.2,0.85,Anthropic,False,LLM & Generative AI
-Thermal & Power,0.03991130820399113,0.024752475247524754,15.0,-1.5,0.62,Anthropic,False,Hardware & Accelerators
-Regulatory & Compliance,0.19955654101995565,0.18316831683168316,111.0,-1.6,0.92,Anthropic,False,"Finance, Legal & Operations"
-Azure,0.07095343680709534,0.052805280528052806,32.0,-1.8,0.74,Anthropic,False,Cloud Platforms
-Procurement & Vendor Management,0.10421286031042129,0.0858085808580858,52.0,-1.8,0.82,Anthropic,False,"Finance, Legal & Operations"
-Business Development & Partnerships,0.22838137472283815,0.20957095709570958,127.0,-1.9,0.92,Anthropic,False,Go-to-Market & Sales
-Privacy & Data Protection,0.07538802660753881,0.056105610561056105,34.0,-1.9,0.74,Anthropic,False,Security & Compliance
-SQL,0.12638580931263857,0.10726072607260725,65.0,-1.9,0.85,Anthropic,False,Programming Languages
-Go,0.05321507760532151,0.033003300330033,20.0,-2.0,0.62,Anthropic,False,Programming Languages
-Negotiation,0.1352549889135255,0.11551155115511551,70.0,-2.0,0.85,Anthropic,False,Leadership & Collaboration
-Excel / Spreadsheets,0.0598669623059867,0.037953795379537955,23.0,-2.2,0.63,Anthropic,False,Data Engineering & Analytics
-Audit & SOX,0.13968957871396895,0.11716171617161716,71.0,-2.3,0.84,Anthropic,False,"Finance, Legal & Operations"
-Google Cloud,0.12195121951219512,0.09900990099009901,60.0,-2.3,0.81,Anthropic,False,Cloud Platforms
-"Accounting (GAAP, close)",0.10421286031042129,0.07590759075907591,46.0,-2.8,0.73,Anthropic,False,"Finance, Legal & Operations"
-Distributed Systems,0.07538802660753881,0.0462046204620462,28.0,-2.9,0.61,Anthropic,False,HPC & Distributed Systems
-Site Reliability Engineering,0.10643015521064302,0.07755775577557755,47.0,-2.9,0.73,Anthropic,False,Infrastructure & DevOps
-Machine Learning,0.37915742793791574,0.3481848184818482,211.0,-3.1,0.92,Anthropic,False,AI/ML Methods
-Product Management,0.18403547671840353,0.15346534653465346,93.0,-3.1,0.83,Anthropic,False,Product & Design
-AWS,0.13303769401330376,0.09735973597359736,59.0,-3.6,0.73,Anthropic,False,Cloud Platforms
-Enterprise Sales,0.17073170731707318,0.13366336633663367,81.0,-3.7,0.78,Anthropic,False,Go-to-Market & Sales
-Data Analysis,0.12416851441241686,0.08415841584158416,51.0,-4.0,0.68,Anthropic,False,Data Engineering & Analytics
-People Management,0.13303769401330376,0.0924092409240924,56.0,-4.1,0.69,Anthropic,False,Leadership & Collaboration
-Networking,0.09312638580931264,0.0462046204620462,28.0,-4.7,0.5,Anthropic,False,Infrastructure & DevOps
-Go-to-Market Strategy,0.3392461197339246,0.2887788778877888,175.0,-5.0,0.85,Anthropic,False,Go-to-Market & Sales
-Strategy & Operations,0.18625277161862527,0.132013201320132,80.0,-5.4,0.71,Anthropic,False,"Finance, Legal & Operations"
-Program & Project Management,0.18181818181818182,0.12211221122112212,74.0,-6.0,0.67,Anthropic,False,"Finance, Legal & Operations"
-BI & Dashboards,0.15077605321507762,0.0858085808580858,52.0,-6.5,0.57,Anthropic,False,Data Engineering & Analytics
-Startup / Ambiguity,0.5831485587583148,0.5099009900990099,309.0,-7.3,0.87,Anthropic,False,Leadership & Collaboration
-Communication Skills,0.3946784922394678,0.31683168316831684,192.0,-7.8,0.8,Anthropic,False,Leadership & Collaboration
-Cross-functional Collaboration,0.4279379157427938,0.3250825082508251,197.0,-10.3,0.76,Anthropic,False,Leadership & Collaboration
-AI Agents,0.14102564102564102,0.18181818181818182,252.0,4.1,1.29,Anthropic + OpenAI,False,LLM & Generative AI
-Solutions Architecture / Pre-sales,0.08974358974358974,0.12193362193362194,169.0,3.2,1.36,Anthropic + OpenAI,False,Go-to-Market & Sales
-Account Management,0.12087912087912088,0.15079365079365079,209.0,3.0,1.25,Anthropic + OpenAI,False,Go-to-Market & Sales
-APIs,0.21794871794871795,0.23953823953823955,332.0,2.2,1.1,Anthropic + OpenAI,False,"Web, Mobile & APIs"
-LLM APIs,0.03205128205128205,0.05266955266955267,73.0,2.1,1.64,Anthropic + OpenAI,True,LLM & Generative AI
-Large Language Models,0.17765567765567766,0.19696969696969696,273.0,1.9,1.11,Anthropic + OpenAI,False,LLM & Generative AI
-Intellectual Property,0.008241758241758242,0.024531024531024532,34.0,1.6,2.98,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-Data Center Design & Construction,0.045787545787545784,0.06060606060606061,84.0,1.5,1.32,Anthropic + OpenAI,False,Data Center & Facilities
-Identity & Access,0.023809523809523808,0.03896103896103896,54.0,1.5,1.64,Anthropic + OpenAI,False,Security & Compliance
-Red Teaming,0.014652014652014652,0.02958152958152958,41.0,1.5,2.02,Anthropic + OpenAI,False,AI Safety & Evaluation
-Government & Public Sector,0.055860805860805864,0.06998556998556998,97.0,1.4,1.25,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-Negotiation,0.09981684981684982,0.11255411255411256,156.0,1.3,1.13,Anthropic + OpenAI,False,Leadership & Collaboration
-Commissioning,0.026556776556776556,0.03823953823953824,53.0,1.2,1.44,Anthropic + OpenAI,False,Data Center & Facilities
-Mentorship,0.11721611721611722,0.12914862914862915,179.0,1.2,1.1,Anthropic + OpenAI,False,Leadership & Collaboration
-Model Context Protocol,0.0173992673992674,0.02813852813852814,39.0,1.1,1.62,Anthropic + OpenAI,False,LLM & Generative AI
-Git,0.009157509157509158,0.01875901875901876,26.0,1.0,2.05,Anthropic + OpenAI,False,Infrastructure & DevOps
-Marketing,0.06868131868131869,0.07864357864357864,109.0,1.0,1.15,Anthropic + OpenAI,False,Go-to-Market & Sales
-JavaScript,0.026556776556776556,0.03535353535353535,49.0,0.9,1.33,Anthropic + OpenAI,False,Programming Languages
-User Research,0.010073260073260074,0.018037518037518036,25.0,0.8,1.79,Anthropic + OpenAI,False,Product & Design
-ASIC / SoC Design,0.01098901098901099,0.018037518037518036,25.0,0.7,1.64,Anthropic + OpenAI,False,Hardware & Accelerators
-Business Development & Partnerships,0.17307692307692307,0.17893217893217894,248.0,0.6,1.03,Anthropic + OpenAI,False,Go-to-Market & Sales
-English,0.05036630036630037,0.05627705627705628,78.0,0.6,1.12,Anthropic + OpenAI,False,Spoken Languages
-Offensive Security,0.007326007326007326,0.012987012987012988,18.0,0.6,1.77,Anthropic + OpenAI,False,Security & Compliance
-AI Safety,0.08699633699633699,0.09163059163059163,127.0,0.5,1.05,Anthropic + OpenAI,False,AI Safety & Evaluation
-Electrical Engineering,0.011904761904761904,0.016594516594516596,23.0,0.5,1.39,Anthropic + OpenAI,False,Data Center & Facilities
-Robotics,0.019230769230769232,0.024531024531024532,34.0,0.5,1.28,Anthropic + OpenAI,False,AI/ML Methods
-Security Engineering,0.020146520146520148,0.025252525252525252,35.0,0.5,1.25,Anthropic + OpenAI,False,Security & Compliance
-Backend Development,0.05402930402930403,0.05844155844155844,81.0,0.4,1.08,Anthropic + OpenAI,False,"Web, Mobile & APIs"
-Japanese,0.016483516483516484,0.020202020202020204,28.0,0.4,1.23,Anthropic + OpenAI,False,Spoken Languages
-Data Modeling,0.010073260073260074,0.012987012987012988,18.0,0.3,1.29,Anthropic + OpenAI,False,Data Engineering & Analytics
-Korean,0.007326007326007326,0.010822510822510822,15.0,0.3,1.48,Anthropic + OpenAI,False,Spoken Languages
-Regulatory & Compliance,0.13095238095238096,0.1341991341991342,186.0,0.3,1.02,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-"Security Compliance (SOC 2, ISO, FedRAMP)",0.03205128205128205,0.03535353535353535,49.0,0.3,1.1,Anthropic + OpenAI,False,Security & Compliance
-Treasury,0.015567765567765568,0.01875901875901876,26.0,0.3,1.2,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-TypeScript,0.026556776556776556,0.02958152958152958,41.0,0.3,1.11,Anthropic + OpenAI,False,Programming Languages
-Causal Inference & Experimentation,0.09432234432234432,0.09668109668109669,134.0,0.2,1.03,Anthropic + OpenAI,False,AI/ML Methods
-Technical Writing & Documentation,0.01282051282051282,0.015151515151515152,21.0,0.2,1.18,Anthropic + OpenAI,False,Product & Design
-Threat Detection & Response,0.04945054945054945,0.05194805194805195,72.0,0.2,1.05,Anthropic + OpenAI,False,Security & Compliance
-AI Policy & Governance,0.031135531135531136,0.032467532467532464,45.0,0.1,1.04,Anthropic + OpenAI,False,AI Safety & Evaluation
-German,0.013736263736263736,0.01443001443001443,20.0,0.1,1.05,Anthropic + OpenAI,False,Spoken Languages
-Model Evaluation,0.08241758241758242,0.0836940836940837,116.0,0.1,1.02,Anthropic + OpenAI,False,AI Safety & Evaluation
-Pretraining,0.010073260073260074,0.010822510822510822,15.0,0.1,1.07,Anthropic + OpenAI,False,LLM & Generative AI
-Recommender Systems,0.010073260073260074,0.011544011544011544,16.0,0.1,1.15,Anthropic + OpenAI,False,AI/ML Methods
-Cryptography,0.014652014652014652,0.015151515151515152,21.0,0.0,1.03,Anthropic + OpenAI,False,Security & Compliance
-Generative AI,0.0347985347985348,0.03463203463203463,48.0,-0.0,1.0,Anthropic + OpenAI,False,LLM & Generative AI
-Thermal & Power,0.03205128205128205,0.032467532467532464,45.0,0.0,1.01,Anthropic + OpenAI,False,Hardware & Accelerators
-CPA / CFA,0.024725274725274724,0.023809523809523808,33.0,-0.1,0.96,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-Frontend Development,0.03388278388278388,0.032467532467532464,45.0,-0.1,0.96,Anthropic + OpenAI,False,"Web, Mobile & APIs"
-"Legal (contracts, commercial law)",0.031135531135531136,0.030303030303030304,42.0,-0.1,0.97,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-Multi-cloud,0.013736263736263736,0.012265512265512266,17.0,-0.1,0.89,Anthropic + OpenAI,False,Cloud Platforms
-Site Reliability Engineering,0.07051282051282051,0.06854256854256854,95.0,-0.2,0.97,Anthropic + OpenAI,False,Infrastructure & DevOps
-Spanish,0.014652014652014652,0.012265512265512266,17.0,-0.2,0.84,Anthropic + OpenAI,False,Spoken Languages
-Tax,0.054945054945054944,0.05266955266955267,73.0,-0.2,0.96,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-Trust & Safety,0.0695970695970696,0.0670995670995671,93.0,-0.2,0.96,Anthropic + OpenAI,False,AI Safety & Evaluation
-Full-stack Development,0.038461538461538464,0.03535353535353535,49.0,-0.3,0.92,Anthropic + OpenAI,False,"Web, Mobile & APIs"
-Reinforcement Learning,0.03388278388278388,0.031024531024531024,43.0,-0.3,0.92,Anthropic + OpenAI,False,AI/ML Methods
-TPU,0.014652014652014652,0.011544011544011544,16.0,-0.3,0.79,Anthropic + OpenAI,False,Hardware & Accelerators
-Linux,0.014652014652014652,0.010822510822510822,15.0,-0.4,0.74,Anthropic + OpenAI,False,Infrastructure & DevOps
-Observability,0.07875457875457875,0.07503607503607504,104.0,-0.4,0.95,Anthropic + OpenAI,False,Infrastructure & DevOps
-Privacy & Data Protection,0.03388278388278388,0.030303030303030304,42.0,-0.4,0.89,Anthropic + OpenAI,False,Security & Compliance
-Prompt Engineering,0.02197802197802198,0.018037518037518036,25.0,-0.4,0.82,Anthropic + OpenAI,False,LLM & Generative AI
-Communications & PR,0.015567765567765568,0.010822510822510822,15.0,-0.5,0.7,Anthropic + OpenAI,False,Go-to-Market & Sales
-Financial Planning & Analysis,0.05311355311355311,0.047619047619047616,66.0,-0.5,0.9,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-Kubernetes,0.03205128205128205,0.027417027417027416,38.0,-0.5,0.86,Anthropic + OpenAI,False,Infrastructure & DevOps
-Mechanical / HVAC,0.015567765567765568,0.010822510822510822,15.0,-0.5,0.7,Anthropic + OpenAI,False,Data Center & Facilities
-Threat Modeling,0.037545787545787544,0.032467532467532464,45.0,-0.5,0.86,Anthropic + OpenAI,False,Security & Compliance
-Data Warehousing,0.029304029304029304,0.023088023088023088,32.0,-0.6,0.79,Anthropic + OpenAI,False,Data Engineering & Analytics
-Infrastructure & Cloud Security,0.020146520146520148,0.013708513708513708,19.0,-0.6,0.68,Anthropic + OpenAI,False,Security & Compliance
-Python,0.16666666666666666,0.1608946608946609,223.0,-0.6,0.97,Anthropic + OpenAI,False,Programming Languages
-Technical Leadership,0.07509157509157509,0.06926406926406926,96.0,-0.6,0.92,Anthropic + OpenAI,False,Leadership & Collaboration
-C++,0.024725274725274724,0.017316017316017316,24.0,-0.7,0.7,Anthropic + OpenAI,False,Programming Languages
-HPC,0.020146520146520148,0.012987012987012988,18.0,-0.7,0.64,Anthropic + OpenAI,False,HPC & Distributed Systems
-Statistics,0.02197802197802198,0.015151515151515152,21.0,-0.7,0.69,Anthropic + OpenAI,False,AI/ML Methods
-Firmware & Embedded,0.028388278388278388,0.020202020202020204,28.0,-0.8,0.71,Anthropic + OpenAI,False,Hardware & Accelerators
-Pipeline & Forecasting,0.08424908424908426,0.07575757575757576,105.0,-0.8,0.9,Anthropic + OpenAI,False,Go-to-Market & Sales
-Product Management,0.1446886446886447,0.1370851370851371,190.0,-0.8,0.95,Anthropic + OpenAI,False,Product & Design
-Recruiting & People Ops,0.08882783882783883,0.08080808080808081,112.0,-0.8,0.91,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-"Accounting (GAAP, close)",0.07142857142857142,0.06204906204906205,86.0,-0.9,0.87,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-Google Cloud,0.057692307692307696,0.048340548340548344,67.0,-0.9,0.84,Anthropic + OpenAI,False,Cloud Platforms
-Terraform / IaC,0.024725274725274724,0.015873015873015872,22.0,-0.9,0.64,Anthropic + OpenAI,False,Infrastructure & DevOps
-CI/CD,0.031135531135531136,0.020923520923520924,29.0,-1.0,0.67,Anthropic + OpenAI,False,Infrastructure & DevOps
-French,0.021062271062271064,0.011544011544011544,16.0,-1.0,0.55,Anthropic + OpenAI,False,Spoken Languages
-SaaS / B2B,0.1575091575091575,0.1471861471861472,204.0,-1.0,0.93,Anthropic + OpenAI,False,Go-to-Market & Sales
-UX / Product Design,0.07509157509157509,0.06493506493506493,90.0,-1.0,0.86,Anthropic + OpenAI,False,Product & Design
-Docker / Containers,0.022893772893772892,0.012265512265512266,17.0,-1.1,0.54,Anthropic + OpenAI,False,Infrastructure & DevOps
-"ERP Systems (NetSuite, Oracle, Workday)",0.055860805860805864,0.044733044733044736,62.0,-1.1,0.8,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-"CRM (Salesforce, HubSpot)",0.07326007326007326,0.06132756132756133,85.0,-1.2,0.84,Anthropic + OpenAI,False,Go-to-Market & Sales
-Data Pipelines / ETL,0.057692307692307696,0.045454545454545456,63.0,-1.2,0.79,Anthropic + OpenAI,False,Data Engineering & Analytics
-Procurement & Vendor Management,0.10805860805860806,0.09595959595959595,133.0,-1.2,0.89,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-SQL,0.0989010989010989,0.08658008658008658,120.0,-1.2,0.88,Anthropic + OpenAI,False,Programming Languages
-GPU,0.047619047619047616,0.03463203463203463,48.0,-1.3,0.73,Anthropic + OpenAI,False,Hardware & Accelerators
-RLHF / Post-training,0.026556776556776556,0.013708513708513708,19.0,-1.3,0.52,Anthropic + OpenAI,False,LLM & Generative AI
-Performance Optimization,0.03388278388278388,0.01948051948051948,27.0,-1.4,0.57,Anthropic + OpenAI,False,HPC & Distributed Systems
-Inference & Serving,0.06593406593406594,0.050505050505050504,70.0,-1.5,0.77,Anthropic + OpenAI,False,LLM & Generative AI
-Azure,0.04487179487179487,0.02813852813852814,39.0,-1.7,0.63,Anthropic + OpenAI,False,Cloud Platforms
-Rust,0.04395604395604396,0.027417027417027416,38.0,-1.7,0.62,Anthropic + OpenAI,False,Programming Languages
-Customer Success,0.1346153846153846,0.11616161616161616,161.0,-1.8,0.86,Anthropic + OpenAI,False,Go-to-Market & Sales
-Excel / Spreadsheets,0.04487179487179487,0.026695526695526696,37.0,-1.8,0.59,Anthropic + OpenAI,False,Data Engineering & Analytics
-Enterprise Sales,0.10256410256410256,0.0836940836940837,116.0,-1.9,0.82,Anthropic + OpenAI,False,Go-to-Market & Sales
-Audit & SOX,0.0989010989010989,0.07936507936507936,110.0,-2.0,0.8,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-Go,0.05036630036630037,0.030303030303030304,42.0,-2.0,0.6,Anthropic + OpenAI,False,Programming Languages
-Operating Systems,0.04304029304029304,0.023088023088023088,32.0,-2.0,0.54,Anthropic + OpenAI,False,HPC & Distributed Systems
-Developer Relations,0.03388278388278388,0.012987012987012988,18.0,-2.1,0.38,Anthropic + OpenAI,False,Go-to-Market & Sales
-People Management,0.09432234432234432,0.07287157287157287,101.0,-2.1,0.77,Anthropic + OpenAI,False,Leadership & Collaboration
-Distributed Systems,0.0815018315018315,0.05627705627705628,78.0,-2.5,0.69,Anthropic + OpenAI,False,HPC & Distributed Systems
-Metrics & KPIs,0.0641025641025641,0.03823953823953824,53.0,-2.6,0.6,Anthropic + OpenAI,False,Product & Design
-Machine Learning,0.23992673992673993,0.2085137085137085,289.0,-3.1,0.87,Anthropic + OpenAI,False,AI/ML Methods
-Stakeholder Management,0.27014652014652013,0.23809523809523808,330.0,-3.2,0.88,Anthropic + OpenAI,False,Leadership & Collaboration
-Data Analysis,0.1282051282051282,0.09379509379509379,130.0,-3.4,0.73,Anthropic + OpenAI,False,Data Engineering & Analytics
-AWS,0.08791208791208792,0.050505050505050504,70.0,-3.7,0.57,Anthropic + OpenAI,False,Cloud Platforms
-BI & Dashboards,0.11172161172161173,0.06926406926406926,96.0,-4.2,0.62,Anthropic + OpenAI,False,Data Engineering & Analytics
-Go-to-Market Strategy,0.33516483516483514,0.29365079365079366,407.0,-4.2,0.88,Anthropic + OpenAI,False,Go-to-Market & Sales
-Program & Project Management,0.16575091575091574,0.11616161616161616,161.0,-5.0,0.7,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-Networking,0.09798534798534798,0.045454545454545456,63.0,-5.3,0.46,Anthropic + OpenAI,False,Infrastructure & DevOps
-Strategy & Operations,0.19047619047619047,0.1378066378066378,191.0,-5.3,0.72,Anthropic + OpenAI,False,"Finance, Legal & Operations"
-Communication Skills,0.3076923076923077,0.24603174603174602,341.0,-6.2,0.8,Anthropic + OpenAI,False,Leadership & Collaboration
-Startup / Ambiguity,0.6538461538461539,0.575036075036075,797.0,-7.9,0.88,Anthropic + OpenAI,False,Leadership & Collaboration
-Cross-functional Collaboration,0.4899267399267399,0.3463203463203463,480.0,-14.4,0.71,Anthropic + OpenAI,False,Leadership & Collaboration
-Negotiation,0.0748829953198128,0.11025641025641025,86.0,3.5,1.47,OpenAI,False,Leadership & Collaboration
-Account Management,0.06708268330733229,0.09358974358974359,73.0,2.7,1.4,OpenAI,False,Go-to-Market & Sales
-Intellectual Property,0.0031201248049922,0.02564102564102564,20.0,2.3,8.22,OpenAI,True,"Finance, Legal & Operations"
-Business Development & Partnerships,0.13416536661466458,0.15512820512820513,121.0,2.1,1.16,OpenAI,False,Go-to-Market & Sales
-Commissioning,0.0234009360374415,0.04487179487179487,35.0,2.1,1.92,OpenAI,True,Data Center & Facilities
-Identity & Access,0.0171606864274571,0.03717948717948718,29.0,2.0,2.17,OpenAI,True,Security & Compliance
-APIs,0.2121684867394696,0.23076923076923078,180.0,1.9,1.09,OpenAI,False,"Web, Mobile & APIs"
-JavaScript,0.0374414976599064,0.05641025641025641,44.0,1.9,1.51,OpenAI,False,Programming Languages
-Causal Inference & Experimentation,0.12636505460218408,0.14358974358974358,112.0,1.7,1.14,OpenAI,False,AI/ML Methods
-Data Center Design & Construction,0.0358814352574103,0.052564102564102565,41.0,1.7,1.46,OpenAI,False,Data Center & Facilities
-Site Reliability Engineering,0.0452418096723869,0.06153846153846154,48.0,1.6,1.36,OpenAI,False,Infrastructure & DevOps
-AI Agents,0.1606864274570983,0.17564102564102563,137.0,1.5,1.09,OpenAI,False,LLM & Generative AI
-LLM APIs,0.031201248049921998,0.046153846153846156,36.0,1.5,1.48,OpenAI,False,LLM & Generative AI
-User Research,0.0093603744149766,0.02435897435897436,19.0,1.5,2.6,OpenAI,False,Product & Design
-Electrical Engineering,0.0093603744149766,0.023076923076923078,18.0,1.4,2.47,OpenAI,False,Data Center & Facilities
-Marketing,0.078003120124805,0.09230769230769231,72.0,1.4,1.18,OpenAI,False,Go-to-Market & Sales
-Mentorship,0.1060842433697348,0.12051282051282051,94.0,1.4,1.14,OpenAI,False,Leadership & Collaboration
-Red Teaming,0.015600624024960999,0.029487179487179487,23.0,1.4,1.89,OpenAI,False,AI Safety & Evaluation
-English,0.0358814352574103,0.04871794871794872,38.0,1.3,1.36,OpenAI,False,Spoken Languages
-Regulatory & Compliance,0.08268330733229329,0.09615384615384616,75.0,1.3,1.16,OpenAI,False,"Finance, Legal & Operations"
-Thermal & Power,0.0265210608424337,0.038461538461538464,30.0,1.2,1.45,OpenAI,False,Hardware & Accelerators
-ASIC / SoC Design,0.0187207488299532,0.029487179487179487,23.0,1.1,1.58,OpenAI,False,Hardware & Accelerators
-Solutions Architecture / Pre-sales,0.0873634945397816,0.09743589743589744,76.0,1.0,1.12,OpenAI,False,Go-to-Market & Sales
-Backend Development,0.06708268330733229,0.07564102564102564,59.0,0.9,1.13,OpenAI,False,"Web, Mobile & APIs"
-"Security Compliance (SOC 2, ISO, FedRAMP)",0.0202808112324493,0.028205128205128206,22.0,0.8,1.39,OpenAI,False,Security & Compliance
-Product Management,0.11700468018720749,0.12435897435897436,97.0,0.7,1.06,OpenAI,False,Product & Design
-Robotics,0.031201248049921998,0.038461538461538464,30.0,0.7,1.23,OpenAI,False,AI/ML Methods
-Frontend Development,0.0374414976599064,0.041025641025641026,32.0,0.4,1.1,OpenAI,False,"Web, Mobile & APIs"
-"Accounting (GAAP, close)",0.0483619344773791,0.05128205128205128,40.0,0.3,1.06,OpenAI,False,"Finance, Legal & Operations"
-AI Safety,0.0514820592823713,0.052564102564102565,41.0,0.1,1.02,OpenAI,False,AI Safety & Evaluation
-CI/CD,0.0187207488299532,0.019230769230769232,15.0,0.1,1.03,OpenAI,False,Infrastructure & DevOps
-TypeScript,0.028081123244929798,0.028205128205128206,22.0,0.0,1.0,OpenAI,False,Programming Languages
-Government & Public Sector,0.0374414976599064,0.035897435897435895,28.0,-0.2,0.96,OpenAI,False,"Finance, Legal & Operations"
-Threat Modeling,0.0249609984399376,0.023076923076923078,18.0,-0.2,0.92,OpenAI,False,Security & Compliance
-Threat Detection & Response,0.0327613104524181,0.029487179487179487,23.0,-0.3,0.9,OpenAI,False,Security & Compliance
-Full-stack Development,0.0452418096723869,0.041025641025641026,32.0,-0.4,0.91,OpenAI,False,"Web, Mobile & APIs"
-Statistics,0.0249609984399376,0.020512820512820513,16.0,-0.4,0.82,OpenAI,False,AI/ML Methods
-Python,0.14508580343213728,0.13974358974358975,109.0,-0.5,0.96,OpenAI,False,Programming Languages
-RLHF / Post-training,0.0265210608424337,0.021794871794871794,17.0,-0.5,0.82,OpenAI,False,LLM & Generative AI
-Tax,0.054602184087363496,0.05,39.0,-0.5,0.92,OpenAI,False,"Finance, Legal & Operations"
-Procurement & Vendor Management,0.11076443057722309,0.10384615384615385,81.0,-0.7,0.94,OpenAI,False,"Finance, Legal & Operations"
-Generative AI,0.0358814352574103,0.028205128205128206,22.0,-0.8,0.79,OpenAI,False,LLM & Generative AI
-Technical Leadership,0.07644305772230889,0.06794871794871794,53.0,-0.8,0.89,OpenAI,False,Leadership & Collaboration
-Financial Planning & Analysis,0.0405616224648986,0.03205128205128205,25.0,-0.9,0.79,OpenAI,False,"Finance, Legal & Operations"
-Firmware & Embedded,0.0358814352574103,0.026923076923076925,21.0,-0.9,0.75,OpenAI,False,Hardware & Accelerators
-People Management,0.06708268330733229,0.057692307692307696,45.0,-0.9,0.86,OpenAI,False,Leadership & Collaboration
-SQL,0.07956318252730109,0.07051282051282051,55.0,-0.9,0.89,OpenAI,False,Programming Languages
-Enterprise Sales,0.054602184087363496,0.04487179487179487,35.0,-1.0,0.82,OpenAI,False,Go-to-Market & Sales
-Observability,0.09828393135725429,0.08846153846153847,69.0,-1.0,0.9,OpenAI,False,Infrastructure & DevOps
-Trust & Safety,0.07956318252730109,0.06923076923076923,54.0,-1.0,0.87,OpenAI,False,AI Safety & Evaluation
-Recruiting & People Ops,0.1060842433697348,0.09487179487179487,74.0,-1.1,0.89,OpenAI,False,"Finance, Legal & Operations"
-Pipeline & Forecasting,0.07020280811232449,0.057692307692307696,45.0,-1.3,0.82,OpenAI,False,Go-to-Market & Sales
-SaaS / B2B,0.1294851794071763,0.11666666666666667,91.0,-1.3,0.9,OpenAI,False,Go-to-Market & Sales
-"CRM (Salesforce, HubSpot)",0.046801872074883,0.03205128205128205,25.0,-1.5,0.68,OpenAI,False,Go-to-Market & Sales
-Large Language Models,0.1435257410296412,0.1282051282051282,100.0,-1.5,0.89,OpenAI,False,LLM & Generative AI
-Data Pipelines / ETL,0.0514820592823713,0.035897435897435895,28.0,-1.6,0.7,OpenAI,False,Data Engineering & Analytics
-"ERP Systems (NetSuite, Oracle, Workday)",0.0452418096723869,0.029487179487179487,23.0,-1.6,0.65,OpenAI,False,"Finance, Legal & Operations"
-Performance Optimization,0.0390015600624025,0.023076923076923078,18.0,-1.6,0.59,OpenAI,False,HPC & Distributed Systems
-UX / Product Design,0.0904836193447738,0.07307692307692308,57.0,-1.7,0.81,OpenAI,False,Product & Design
-Inference & Serving,0.057722308892355696,0.038461538461538464,30.0,-1.9,0.67,OpenAI,False,LLM & Generative AI
-Audit & SOX,0.07020280811232449,0.05,39.0,-2.0,0.71,OpenAI,False,"Finance, Legal & Operations"
-Go,0.0483619344773791,0.028205128205128206,22.0,-2.0,0.58,OpenAI,False,Programming Languages
-Operating Systems,0.0499219968798752,0.029487179487179487,23.0,-2.0,0.59,OpenAI,False,HPC & Distributed Systems
-Distributed Systems,0.08580343213728549,0.0641025641025641,50.0,-2.2,0.75,OpenAI,False,HPC & Distributed Systems
-BI & Dashboards,0.0842433697347894,0.05641025641025641,44.0,-2.8,0.67,OpenAI,False,Data Engineering & Analytics
-Data Analysis,0.1310452418096724,0.10128205128205128,79.0,-3.0,0.77,OpenAI,False,Data Engineering & Analytics
-GPU,0.056162246489859596,0.02435897435897436,19.0,-3.2,0.43,OpenAI,False,Hardware & Accelerators
-Model Evaluation,0.0748829953198128,0.04230769230769231,33.0,-3.3,0.56,OpenAI,False,AI Safety & Evaluation
-Go-to-Market Strategy,0.33229329173166927,0.29743589743589743,232.0,-3.5,0.9,OpenAI,False,Go-to-Market & Sales
-Customer Success,0.1357254290171607,0.1,78.0,-3.6,0.74,OpenAI,False,Go-to-Market & Sales
-Metrics & KPIs,0.07020280811232449,0.029487179487179487,23.0,-4.1,0.42,OpenAI,False,Product & Design
-Machine Learning,0.1419656786271451,0.1,78.0,-4.2,0.7,OpenAI,False,AI/ML Methods
-Program & Project Management,0.1544461778471139,0.11153846153846154,87.0,-4.3,0.72,OpenAI,False,"Finance, Legal & Operations"
-Strategy & Operations,0.1934477379095164,0.1423076923076923,111.0,-5.1,0.74,OpenAI,False,"Finance, Legal & Operations"
-Communication Skills,0.24648985959438377,0.191025641025641,149.0,-5.5,0.77,OpenAI,False,Leadership & Collaboration
-Networking,0.10140405616224649,0.04487179487179487,35.0,-5.7,0.44,OpenAI,False,Infrastructure & DevOps
-Stakeholder Management,0.30265210608424337,0.23076923076923078,180.0,-7.2,0.76,OpenAI,False,Leadership & Collaboration
-Startup / Ambiguity,0.7035881435257411,0.6256410256410256,488.0,-7.8,0.89,OpenAI,False,Leadership & Collaboration
-Cross-functional Collaboration,0.5335413416536662,0.3628205128205128,283.0,-17.1,0.68,OpenAI,False,Leadership & Collaboration
+AI Agents,0.1130820399113082,0.19364599092284418,128.0,8.1,1.71,Anthropic,True,LLM & Generative AI
+Large Language Models,0.2261640798226164,0.28290468986384265,187.0,5.7,1.25,Anthropic,False,LLM & Generative AI
+Solutions Architecture / Pre-sales,0.09312638580931264,0.14826021180030258,98.0,5.5,1.59,Anthropic,True,Go-to-Market & Sales
+Model Evaluation,0.09312638580931264,0.14069591527987896,93.0,4.8,1.51,Anthropic,True,AI Safety & Evaluation
+Government & Public Sector,0.082039911308204,0.11951588502269289,79.0,3.7,1.46,Anthropic,False,"Finance, Legal & Operations"
+LLM APIs,0.03325942350332594,0.06202723146747353,41.0,2.9,1.86,Anthropic,True,LLM & Generative AI
+Security Engineering,0.022172949002217297,0.05143721633888049,34.0,2.9,2.32,Anthropic,True,Security & Compliance
+Account Management,0.1973392461197339,0.22087745839636913,146.0,2.4,1.12,Anthropic,False,Go-to-Market & Sales
+Model Context Protocol,0.031042128603104215,0.05143721633888049,34.0,2.0,1.66,Anthropic,True,LLM & Generative AI
+Stakeholder Management,0.22394678492239467,0.24205748865355523,160.0,1.8,1.08,Anthropic,False,Leadership & Collaboration
+Threat Detection & Response,0.07317073170731707,0.08774583963691376,58.0,1.5,1.2,Anthropic,False,Security & Compliance
+Data Center Design & Construction,0.0598669623059867,0.07413010590015129,49.0,1.4,1.24,Anthropic,False,Data Center & Facilities
+GPU,0.03547671840354767,0.049924357034795766,33.0,1.4,1.41,Anthropic,False,Hardware & Accelerators
+Red Teaming,0.013303769401330377,0.02723146747352496,18.0,1.4,2.05,Anthropic,False,AI Safety & Evaluation
+Cryptography,0.015521064301552107,0.02723146747352496,18.0,1.2,1.75,Anthropic,False,Security & Compliance
+TypeScript,0.024390243902439025,0.036308623298033284,24.0,1.2,1.49,Anthropic,False,Programming Languages
+Git,0.013303769401330377,0.024205748865355523,16.0,1.1,1.82,Anthropic,False,Infrastructure & DevOps
+Japanese,0.015521064301552107,0.025718608169440244,17.0,1.0,1.66,Anthropic,False,Spoken Languages
+CPA / CFA,0.03325942350332594,0.04084720121028744,27.0,0.8,1.23,Anthropic,False,"Finance, Legal & Operations"
+Generative AI,0.03325942350332594,0.04084720121028744,27.0,0.8,1.23,Anthropic,False,LLM & Generative AI
+Commissioning,0.031042128603104215,0.037821482602118005,25.0,0.7,1.22,Anthropic,False,Data Center & Facilities
+Intellectual Property,0.015521064301552107,0.0226928895612708,15.0,0.7,1.46,Anthropic,False,"Finance, Legal & Operations"
+Kubernetes,0.03991130820399113,0.046898638426626324,31.0,0.7,1.18,Anthropic,False,Infrastructure & DevOps
+AI Policy & Governance,0.057649667405764965,0.06354009077155824,42.0,0.6,1.1,Anthropic,False,AI Safety & Evaluation
+Observability,0.050997782705099776,0.057488653555219364,38.0,0.6,1.13,Anthropic,False,Infrastructure & DevOps
+APIs,0.2261640798226164,0.2314674735249622,153.0,0.5,1.02,Anthropic,False,"Web, Mobile & APIs"
+Marketing,0.05543237250554324,0.060514372163388806,40.0,0.5,1.09,Anthropic,False,Go-to-Market & Sales
+Reinforcement Learning,0.03991130820399113,0.0453857791225416,30.0,0.5,1.14,Anthropic,False,AI/ML Methods
+Trust & Safety,0.05543237250554324,0.060514372163388806,40.0,0.5,1.09,Anthropic,False,AI Safety & Evaluation
+Mentorship,0.13303769401330376,0.1361573373676248,90.0,0.3,1.02,Anthropic,False,Leadership & Collaboration
+English,0.07095343680709534,0.07261724659606657,48.0,0.2,1.02,Anthropic,False,Spoken Languages
+Financial Planning & Analysis,0.07095343680709534,0.07261724659606657,48.0,0.2,1.02,Anthropic,False,"Finance, Legal & Operations"
+Identity & Access,0.03325942350332594,0.03479576399394856,23.0,0.2,1.05,Anthropic,False,Security & Compliance
+Tax,0.05543237250554324,0.057488653555219364,38.0,0.2,1.04,Anthropic,False,"Finance, Legal & Operations"
+Backend Development,0.03547671840354767,0.036308623298033284,24.0,0.1,1.02,Anthropic,False,"Web, Mobile & APIs"
+Infrastructure & Cloud Security,0.022172949002217297,0.0226928895612708,15.0,0.1,1.02,Anthropic,False,Security & Compliance
+UX / Product Design,0.05321507760532151,0.0529500756429652,35.0,-0.0,1.0,Anthropic,False,Product & Design
+German,0.024390243902439025,0.0226928895612708,15.0,-0.2,0.93,Anthropic,False,Spoken Languages
+AI Safety,0.13747228381374724,0.1346444780635401,89.0,-0.3,0.98,Anthropic,False,AI Safety & Evaluation
+Audit & SOX,0.13968957871396895,0.1361573373676248,90.0,-0.4,0.97,Anthropic,False,"Finance, Legal & Operations"
+Customer Success,0.13303769401330376,0.12859304084720122,85.0,-0.4,0.97,Anthropic,False,Go-to-Market & Sales
+Data Pipelines / ETL,0.06651884700665188,0.06202723146747353,41.0,-0.4,0.93,Anthropic,False,Data Engineering & Analytics
+Treasury,0.026607538802660754,0.0226928895612708,15.0,-0.4,0.85,Anthropic,False,"Finance, Legal & Operations"
+Python,0.1973392461197339,0.19213313161875945,127.0,-0.5,0.97,Anthropic,False,Programming Languages
+Frontend Development,0.028824833702882482,0.0226928895612708,15.0,-0.6,0.79,Anthropic,False,"Web, Mobile & APIs"
+Full-stack Development,0.028824833702882482,0.0226928895612708,15.0,-0.6,0.79,Anthropic,False,"Web, Mobile & APIs"
+Metrics & KPIs,0.05543237250554324,0.049924357034795766,33.0,-0.6,0.9,Anthropic,False,Product & Design
+Pipeline & Forecasting,0.10421286031042129,0.09833585476550681,65.0,-0.6,0.94,Anthropic,False,Go-to-Market & Sales
+"Legal (contracts, commercial law)",0.0598669623059867,0.0529500756429652,35.0,-0.7,0.88,Anthropic,False,"Finance, Legal & Operations"
+TPU,0.031042128603104215,0.024205748865355523,16.0,-0.7,0.78,Anthropic,False,Hardware & Accelerators
+Technical Leadership,0.07317073170731707,0.06656580937972768,44.0,-0.7,0.91,Anthropic,False,Leadership & Collaboration
+Data Warehousing,0.03991130820399113,0.03177004538577912,21.0,-0.8,0.8,Anthropic,False,Data Engineering & Analytics
+Recruiting & People Ops,0.06430155210643015,0.05597579425113464,37.0,-0.8,0.87,Anthropic,False,"Finance, Legal & Operations"
+Prompt Engineering,0.04212860310421286,0.03328290468986384,22.0,-0.9,0.79,Anthropic,False,LLM & Generative AI
+Threat Modeling,0.05543237250554324,0.046898638426626324,31.0,-0.9,0.85,Anthropic,False,Security & Compliance
+Rust,0.050997782705099776,0.04084720121028744,27.0,-1.0,0.8,Anthropic,False,Programming Languages
+Thermal & Power,0.03991130820399113,0.030257186081694403,20.0,-1.0,0.76,Anthropic,False,Hardware & Accelerators
+"ERP Systems (NetSuite, Oracle, Workday)",0.07095343680709534,0.059001512859304085,39.0,-1.2,0.83,Anthropic,False,"Finance, Legal & Operations"
+"Security Compliance (SOC 2, ISO, FedRAMP)",0.04878048780487805,0.036308623298033284,24.0,-1.2,0.74,Anthropic,False,Security & Compliance
+Inference & Serving,0.07760532150776053,0.06505295007564296,43.0,-1.3,0.84,Anthropic,False,LLM & Generative AI
+Causal Inference & Experimentation,0.04878048780487805,0.03479576399394856,23.0,-1.4,0.71,Anthropic,False,AI/ML Methods
+Procurement & Vendor Management,0.10421286031042129,0.08925869894099848,59.0,-1.5,0.86,Anthropic,False,"Finance, Legal & Operations"
+SaaS / B2B,0.1973392461197339,0.1815431164901664,120.0,-1.6,0.92,Anthropic,False,Go-to-Market & Sales
+Negotiation,0.1352549889135255,0.11800302571860817,78.0,-1.7,0.87,Anthropic,False,Leadership & Collaboration
+"CRM (Salesforce, HubSpot)",0.11086474501108648,0.09228441754916793,61.0,-1.9,0.83,Anthropic,False,Go-to-Market & Sales
+Business Development & Partnerships,0.22838137472283815,0.2087745839636914,138.0,-2.0,0.91,Anthropic,False,Go-to-Market & Sales
+Go,0.05321507760532151,0.03177004538577912,21.0,-2.1,0.6,Anthropic,False,Programming Languages
+CI/CD,0.04878048780487805,0.02723146747352496,18.0,-2.2,0.56,Anthropic,False,Infrastructure & DevOps
+Privacy & Data Protection,0.07538802660753881,0.0529500756429652,35.0,-2.2,0.7,Anthropic,False,Security & Compliance
+SQL,0.12638580931263857,0.1043872919818457,69.0,-2.2,0.83,Anthropic,False,Programming Languages
+Site Reliability Engineering,0.10643015521064302,0.0832072617246596,55.0,-2.3,0.78,Anthropic,False,Infrastructure & DevOps
+"Accounting (GAAP, close)",0.10421286031042129,0.08018154311649017,53.0,-2.4,0.77,Anthropic,False,"Finance, Legal & Operations"
+Regulatory & Compliance,0.19955654101995565,0.17549167927382753,116.0,-2.4,0.88,Anthropic,False,"Finance, Legal & Operations"
+Excel / Spreadsheets,0.0598669623059867,0.03479576399394856,23.0,-2.5,0.58,Anthropic,False,Data Engineering & Analytics
+Azure,0.07095343680709534,0.04236006051437216,28.0,-2.9,0.6,Anthropic,False,Cloud Platforms
+Product Management,0.18403547671840353,0.15279878971255673,101.0,-3.1,0.83,Anthropic,False,Product & Design
+People Management,0.13303769401330376,0.10136157337367625,67.0,-3.2,0.76,Anthropic,False,Leadership & Collaboration
+Distributed Systems,0.07538802660753881,0.04236006051437216,28.0,-3.3,0.56,Anthropic,False,HPC & Distributed Systems
+Google Cloud,0.12195121951219512,0.08472012102874432,56.0,-3.7,0.69,Anthropic,False,Cloud Platforms
+Enterprise Sales,0.17073170731707318,0.12859304084720122,85.0,-4.2,0.75,Anthropic,False,Go-to-Market & Sales
+Data Analysis,0.12416851441241686,0.07715582450832073,51.0,-4.7,0.62,Anthropic,False,Data Engineering & Analytics
+AWS,0.13303769401330376,0.0832072617246596,55.0,-5.0,0.63,Anthropic,False,Cloud Platforms
+Machine Learning,0.37915742793791574,0.3267776096822995,216.0,-5.2,0.86,Anthropic,False,AI/ML Methods
+Networking,0.09312638580931264,0.04084720121028744,27.0,-5.2,0.44,Anthropic,False,Infrastructure & DevOps
+Strategy & Operations,0.18625277161862527,0.13010590015128592,86.0,-5.6,0.7,Anthropic,False,"Finance, Legal & Operations"
+Go-to-Market Strategy,0.3392461197339246,0.2783661119515885,184.0,-6.1,0.82,Anthropic,False,Go-to-Market & Sales
+Program & Project Management,0.18181818181818182,0.11800302571860817,78.0,-6.4,0.65,Anthropic,False,"Finance, Legal & Operations"
+BI & Dashboards,0.15077605321507762,0.0832072617246596,55.0,-6.8,0.55,Anthropic,False,Data Engineering & Analytics
+Communication Skills,0.3946784922394678,0.3086232980332829,204.0,-8.6,0.78,Anthropic,False,Leadership & Collaboration
+Startup / Ambiguity,0.5831485587583148,0.491679273827534,325.0,-9.1,0.84,Anthropic,False,Leadership & Collaboration
+Cross-functional Collaboration,0.4279379157427938,0.3071104387291982,203.0,-12.1,0.72,Anthropic,False,Leadership & Collaboration
+AI Agents,0.14102564102564102,0.19044368600682593,279.0,4.9,1.35,Anthropic + OpenAI,False,LLM & Generative AI
+Account Management,0.12087912087912088,0.15426621160409557,226.0,3.3,1.28,Anthropic + OpenAI,False,Go-to-Market & Sales
+Solutions Architecture / Pre-sales,0.08974358974358974,0.11945392491467577,175.0,3.0,1.33,Anthropic + OpenAI,False,Go-to-Market & Sales
+Large Language Models,0.17857142857142858,0.20409556313993174,299.0,2.6,1.14,Anthropic + OpenAI,False,LLM & Generative AI
+LLM APIs,0.03205128205128205,0.05665529010238908,83.0,2.5,1.77,Anthropic + OpenAI,True,LLM & Generative AI
+APIs,0.21794871794871795,0.23617747440273038,346.0,1.8,1.08,Anthropic + OpenAI,False,"Web, Mobile & APIs"
+Government & Public Sector,0.055860805860805864,0.07303754266211604,107.0,1.7,1.31,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+Negotiation,0.09981684981684982,0.1167235494880546,171.0,1.7,1.17,Anthropic + OpenAI,False,Leadership & Collaboration
+Intellectual Property,0.008241758241758242,0.023890784982935155,35.0,1.6,2.9,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+Red Teaming,0.014652014652014652,0.030034129692832763,44.0,1.5,2.05,Anthropic + OpenAI,False,AI Safety & Evaluation
+Data Center Design & Construction,0.045787545787545784,0.060068259385665526,88.0,1.4,1.31,Anthropic + OpenAI,False,Data Center & Facilities
+Commissioning,0.026556776556776556,0.03890784982935153,57.0,1.2,1.47,Anthropic + OpenAI,False,Data Center & Facilities
+Identity & Access,0.023809523809523808,0.03617747440273038,53.0,1.2,1.52,Anthropic + OpenAI,False,Security & Compliance
+Model Context Protocol,0.0173992673992674,0.029351535836177476,43.0,1.2,1.69,Anthropic + OpenAI,False,LLM & Generative AI
+Security Engineering,0.020146520146520148,0.032081911262798635,47.0,1.2,1.59,Anthropic + OpenAI,False,Security & Compliance
+Mentorship,0.1163003663003663,0.12627986348122866,185.0,1.0,1.09,Anthropic + OpenAI,False,Leadership & Collaboration
+Git,0.009157509157509158,0.017747440273037544,26.0,0.9,1.94,Anthropic + OpenAI,False,Infrastructure & DevOps
+Threat Detection & Response,0.04945054945054945,0.05802047781569966,85.0,0.9,1.17,Anthropic + OpenAI,False,Security & Compliance
+JavaScript,0.026556776556776556,0.0348122866894198,51.0,0.8,1.31,Anthropic + OpenAI,False,Programming Languages
+Offensive Security,0.007326007326007326,0.015699658703071672,23.0,0.8,2.14,Anthropic + OpenAI,False,Security & Compliance
+English,0.05036630036630037,0.05733788395904437,84.0,0.7,1.14,Anthropic + OpenAI,False,Spoken Languages
+Model Evaluation,0.08241758241758242,0.089419795221843,131.0,0.7,1.08,Anthropic + OpenAI,False,AI Safety & Evaluation
+User Research,0.010073260073260074,0.015699658703071672,23.0,0.6,1.56,Anthropic + OpenAI,False,Product & Design
+AI Safety,0.08699633699633699,0.09215017064846416,135.0,0.5,1.06,Anthropic + OpenAI,False,AI Safety & Evaluation
+ASIC / SoC Design,0.01098901098901099,0.016382252559726963,24.0,0.5,1.49,Anthropic + OpenAI,False,Hardware & Accelerators
+Business Development & Partnerships,0.17307692307692307,0.1781569965870307,261.0,0.5,1.03,Anthropic + OpenAI,False,Go-to-Market & Sales
+Japanese,0.016483516483516484,0.021160409556313993,31.0,0.5,1.28,Anthropic + OpenAI,False,Spoken Languages
+Site Reliability Engineering,0.07051282051282051,0.07508532423208192,110.0,0.5,1.06,Anthropic + OpenAI,False,Infrastructure & DevOps
+AI Policy & Governance,0.031135531135531136,0.03549488054607509,52.0,0.4,1.14,Anthropic + OpenAI,False,AI Safety & Evaluation
+Electrical Engineering,0.011904761904761904,0.016382252559726963,24.0,0.4,1.38,Anthropic + OpenAI,False,Data Center & Facilities
+Korean,0.007326007326007326,0.010921501706484642,16.0,0.4,1.49,Anthropic + OpenAI,False,Spoken Languages
+Marketing,0.06868131868131869,0.07235494880546076,106.0,0.4,1.05,Anthropic + OpenAI,False,Go-to-Market & Sales
+Treasury,0.015567765567765568,0.019795221843003412,29.0,0.4,1.27,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+Robotics,0.019230769230769232,0.021843003412969283,32.0,0.3,1.14,Anthropic + OpenAI,False,AI/ML Methods
+Thermal & Power,0.03205128205128205,0.0348122866894198,51.0,0.3,1.09,Anthropic + OpenAI,False,Hardware & Accelerators
+TypeScript,0.026556776556776556,0.030034129692832763,44.0,0.3,1.13,Anthropic + OpenAI,False,Programming Languages
+Data Modeling,0.010073260073260074,0.011604095563139932,17.0,0.2,1.15,Anthropic + OpenAI,False,Data Engineering & Analytics
+German,0.013736263736263736,0.015699658703071672,23.0,0.2,1.14,Anthropic + OpenAI,False,Spoken Languages
+"Legal (contracts, commercial law)",0.031135531135531136,0.033447098976109216,49.0,0.2,1.07,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+Pretraining,0.010073260073260074,0.011604095563139932,17.0,0.2,1.15,Anthropic + OpenAI,False,LLM & Generative AI
+Technical Writing & Documentation,0.01282051282051282,0.014334470989761093,21.0,0.2,1.12,Anthropic + OpenAI,False,Product & Design
+Backend Development,0.05402930402930403,0.05460750853242321,80.0,0.1,1.01,Anthropic + OpenAI,False,"Web, Mobile & APIs"
+CPA / CFA,0.024725274725274724,0.025255972696245733,37.0,0.1,1.02,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+Python,0.16666666666666666,0.16791808873720138,246.0,0.1,1.01,Anthropic + OpenAI,False,Programming Languages
+Airflow / Orchestration,0.010073260073260074,0.010238907849829351,15.0,0.0,1.02,Anthropic + OpenAI,False,Data Engineering & Analytics
+Cryptography,0.014652014652014652,0.014334470989761093,21.0,-0.0,0.98,Anthropic + OpenAI,False,Security & Compliance
+Recommender Systems,0.010073260073260074,0.010238907849829351,15.0,0.0,1.02,Anthropic + OpenAI,False,AI/ML Methods
+Regulatory & Compliance,0.13095238095238096,0.1310580204778157,192.0,0.0,1.0,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+Multi-cloud,0.013736263736263736,0.012286689419795221,18.0,-0.1,0.89,Anthropic + OpenAI,False,Cloud Platforms
+Product Management,0.1446886446886447,0.1440273037542662,211.0,-0.1,1.0,Anthropic + OpenAI,False,Product & Design
+Energy & Power Procurement,0.011904761904761904,0.010238907849829351,15.0,-0.2,0.86,Anthropic + OpenAI,False,Data Center & Facilities
+Financial Planning & Analysis,0.05311355311355311,0.051194539249146756,75.0,-0.2,0.96,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+Mechanical / HVAC,0.015567765567765568,0.013651877133105802,20.0,-0.2,0.88,Anthropic + OpenAI,False,Data Center & Facilities
+TPU,0.014652014652014652,0.012969283276450512,19.0,-0.2,0.89,Anthropic + OpenAI,False,Hardware & Accelerators
+Tax,0.054945054945054944,0.05324232081911263,78.0,-0.2,0.97,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+Frontend Development,0.03388278388278388,0.030716723549488054,45.0,-0.3,0.91,Anthropic + OpenAI,False,"Web, Mobile & APIs"
+Generative AI,0.0347985347985348,0.032081911262798635,47.0,-0.3,0.92,Anthropic + OpenAI,False,LLM & Generative AI
+"Security Compliance (SOC 2, ISO, FedRAMP)",0.03205128205128205,0.028668941979522185,42.0,-0.3,0.89,Anthropic + OpenAI,False,Security & Compliance
+Spanish,0.014652014652014652,0.011604095563139932,17.0,-0.3,0.79,Anthropic + OpenAI,False,Spoken Languages
+Causal Inference & Experimentation,0.09432234432234432,0.0901023890784983,132.0,-0.4,0.96,Anthropic + OpenAI,False,AI/ML Methods
+Infrastructure & Cloud Security,0.020146520146520148,0.015699658703071672,23.0,-0.4,0.78,Anthropic + OpenAI,False,Security & Compliance
+Kubernetes,0.03205128205128205,0.027986348122866895,41.0,-0.4,0.87,Anthropic + OpenAI,False,Infrastructure & DevOps
+Linux,0.014652014652014652,0.010921501706484642,16.0,-0.4,0.75,Anthropic + OpenAI,False,Infrastructure & DevOps
+"Accounting (GAAP, close)",0.07142857142857142,0.06621160409556313,97.0,-0.5,0.93,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+Privacy & Data Protection,0.03388278388278388,0.029351535836177476,43.0,-0.5,0.87,Anthropic + OpenAI,False,Security & Compliance
+Prompt Engineering,0.02197802197802198,0.017064846416382253,25.0,-0.5,0.78,Anthropic + OpenAI,False,LLM & Generative AI
+Threat Modeling,0.037545787545787544,0.032764505119453925,48.0,-0.5,0.87,Anthropic + OpenAI,False,Security & Compliance
+Trust & Safety,0.0695970695970696,0.06484641638225255,95.0,-0.5,0.93,Anthropic + OpenAI,False,AI Safety & Evaluation
+Pipeline & Forecasting,0.08424908424908426,0.07849829351535836,115.0,-0.6,0.93,Anthropic + OpenAI,False,Go-to-Market & Sales
+Recruiting & People Ops,0.08882783882783883,0.08327645051194539,122.0,-0.6,0.94,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+Reinforcement Learning,0.03388278388278388,0.027986348122866895,41.0,-0.6,0.83,Anthropic + OpenAI,False,AI/ML Methods
+Data Warehousing,0.029304029304029304,0.022525597269624574,33.0,-0.7,0.77,Anthropic + OpenAI,False,Data Engineering & Analytics
+Firmware & Embedded,0.028388278388278388,0.020477815699658702,30.0,-0.8,0.72,Anthropic + OpenAI,False,Hardware & Accelerators
+Full-stack Development,0.038461538461538464,0.030716723549488054,45.0,-0.8,0.8,Anthropic + OpenAI,False,"Web, Mobile & APIs"
+HPC,0.020146520146520148,0.012286689419795221,18.0,-0.8,0.61,Anthropic + OpenAI,False,HPC & Distributed Systems
+Observability,0.07875457875457875,0.07098976109215017,104.0,-0.8,0.9,Anthropic + OpenAI,False,Infrastructure & DevOps
+RLHF / Post-training,0.026556776556776556,0.018430034129692834,27.0,-0.8,0.69,Anthropic + OpenAI,False,LLM & Generative AI
+Statistics,0.02197802197802198,0.013651877133105802,20.0,-0.8,0.62,Anthropic + OpenAI,False,AI/ML Methods
+CI/CD,0.031135531135531136,0.022525597269624574,33.0,-0.9,0.72,Anthropic + OpenAI,False,Infrastructure & DevOps
+Data Pipelines / ETL,0.057692307692307696,0.048464163822525594,71.0,-0.9,0.84,Anthropic + OpenAI,False,Data Engineering & Analytics
+French,0.021062271062271064,0.012286689419795221,18.0,-0.9,0.58,Anthropic + OpenAI,False,Spoken Languages
+Technical Leadership,0.07509157509157509,0.06621160409556313,97.0,-0.9,0.88,Anthropic + OpenAI,False,Leadership & Collaboration
+C++,0.024725274725274724,0.014334470989761093,21.0,-1.0,0.58,Anthropic + OpenAI,False,Programming Languages
+Terraform / IaC,0.024725274725274724,0.013651877133105802,20.0,-1.1,0.55,Anthropic + OpenAI,False,Infrastructure & DevOps
+Audit & SOX,0.0989010989010989,0.08737201365187713,128.0,-1.2,0.88,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+Docker / Containers,0.022893772893772892,0.010921501706484642,16.0,-1.2,0.48,Anthropic + OpenAI,False,Infrastructure & DevOps
+GPU,0.047619047619047616,0.0348122866894198,51.0,-1.3,0.73,Anthropic + OpenAI,False,Hardware & Accelerators
+SaaS / B2B,0.1575091575091575,0.1447098976109215,212.0,-1.3,0.92,Anthropic + OpenAI,False,Go-to-Market & Sales
+"ERP Systems (NetSuite, Oracle, Workday)",0.055860805860805864,0.042320819112627986,62.0,-1.4,0.76,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+Performance Optimization,0.03388278388278388,0.019795221843003412,29.0,-1.4,0.58,Anthropic + OpenAI,False,HPC & Distributed Systems
+UX / Product Design,0.07509157509157509,0.06075085324232082,89.0,-1.4,0.81,Anthropic + OpenAI,False,Product & Design
+"CRM (Salesforce, HubSpot)",0.07326007326007326,0.05802047781569966,85.0,-1.5,0.79,Anthropic + OpenAI,False,Go-to-Market & Sales
+Google Cloud,0.057692307692307696,0.043003412969283276,63.0,-1.5,0.75,Anthropic + OpenAI,False,Cloud Platforms
+People Management,0.09523809523809523,0.08054607508532423,118.0,-1.5,0.85,Anthropic + OpenAI,False,Leadership & Collaboration
+Procurement & Vendor Management,0.10805860805860806,0.09351535836177474,137.0,-1.5,0.87,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+SQL,0.0989010989010989,0.08395904436860069,123.0,-1.5,0.85,Anthropic + OpenAI,False,Programming Languages
+Enterprise Sales,0.10256410256410256,0.08600682593856655,126.0,-1.7,0.84,Anthropic + OpenAI,False,Go-to-Market & Sales
+Inference & Serving,0.06593406593406594,0.049146757679180884,72.0,-1.7,0.75,Anthropic + OpenAI,False,LLM & Generative AI
+Rust,0.04395604395604396,0.025938566552901023,38.0,-1.8,0.59,Anthropic + OpenAI,False,Programming Languages
+Excel / Spreadsheets,0.04487179487179487,0.025255972696245733,37.0,-2.0,0.56,Anthropic + OpenAI,False,Data Engineering & Analytics
+Go,0.05036630036630037,0.030034129692832763,44.0,-2.0,0.6,Anthropic + OpenAI,False,Programming Languages
+Customer Success,0.1346153846153846,0.11331058020477816,166.0,-2.1,0.84,Anthropic + OpenAI,False,Go-to-Market & Sales
+Operating Systems,0.04304029304029304,0.022525597269624574,33.0,-2.1,0.52,Anthropic + OpenAI,False,HPC & Distributed Systems
+Azure,0.04487179487179487,0.023208191126279865,34.0,-2.2,0.52,Anthropic + OpenAI,False,Cloud Platforms
+Developer Relations,0.03388278388278388,0.012286689419795221,18.0,-2.2,0.36,Anthropic + OpenAI,False,Go-to-Market & Sales
+Metrics & KPIs,0.0641025641025641,0.040273037542662114,59.0,-2.4,0.63,Anthropic + OpenAI,False,Product & Design
+Distributed Systems,0.0815018315018315,0.0552901023890785,81.0,-2.6,0.68,Anthropic + OpenAI,False,HPC & Distributed Systems
+Stakeholder Management,0.27014652014652013,0.2402730375426621,352.0,-3.0,0.89,Anthropic + OpenAI,False,Leadership & Collaboration
+Machine Learning,0.23992673992673993,0.20341296928327646,298.0,-3.7,0.85,Anthropic + OpenAI,False,AI/ML Methods
+Data Analysis,0.1282051282051282,0.08805460750853242,129.0,-4.0,0.69,Anthropic + OpenAI,False,Data Engineering & Analytics
+AWS,0.08791208791208792,0.04505119453924915,66.0,-4.3,0.51,Anthropic + OpenAI,False,Cloud Platforms
+BI & Dashboards,0.11172161172161173,0.06621160409556313,97.0,-4.6,0.59,Anthropic + OpenAI,False,Data Engineering & Analytics
+Go-to-Market Strategy,0.32875457875457875,0.2812286689419795,412.0,-4.8,0.86,Anthropic + OpenAI,False,Go-to-Market & Sales
+Strategy & Operations,0.19047619047619047,0.13993174061433447,205.0,-5.1,0.73,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+Program & Project Management,0.16575091575091574,0.11126279863481228,163.0,-5.4,0.67,Anthropic + OpenAI,False,"Finance, Legal & Operations"
+Networking,0.09798534798534798,0.043003412969283276,63.0,-5.5,0.44,Anthropic + OpenAI,False,Infrastructure & DevOps
+Communication Skills,0.3076923076923077,0.2416382252559727,354.0,-6.6,0.79,Anthropic + OpenAI,False,Leadership & Collaboration
+Startup / Ambiguity,0.6538461538461539,0.557679180887372,817.0,-9.6,0.85,Anthropic + OpenAI,False,Leadership & Collaboration
+Cross-functional Collaboration,0.4899267399267399,0.3235494880546075,474.0,-16.6,0.66,Anthropic + OpenAI,False,Leadership & Collaboration
+Negotiation,0.0748829953198128,0.11567164179104478,93.0,4.1,1.54,OpenAI,True,Leadership & Collaboration
+Account Management,0.06708268330733229,0.09950248756218906,80.0,3.2,1.48,OpenAI,False,Go-to-Market & Sales
+APIs,0.2121684867394696,0.24004975124378108,193.0,2.8,1.13,OpenAI,False,"Web, Mobile & APIs"
+AI Agents,0.1606864274570983,0.18781094527363185,151.0,2.7,1.17,OpenAI,False,LLM & Generative AI
+Site Reliability Engineering,0.0452418096723869,0.06840796019900497,55.0,2.3,1.51,OpenAI,True,Infrastructure & DevOps
+Intellectual Property,0.0031201248049922,0.024875621890547265,20.0,2.2,7.97,OpenAI,True,"Finance, Legal & Operations"
+LLM APIs,0.031201248049921998,0.05223880597014925,42.0,2.1,1.67,OpenAI,True,LLM & Generative AI
+Identity & Access,0.0171606864274571,0.03731343283582089,30.0,2.0,2.17,OpenAI,True,Security & Compliance
+Product Management,0.11700468018720749,0.13681592039800994,110.0,2.0,1.17,OpenAI,False,Product & Design
+Business Development & Partnerships,0.13416536661466458,0.15298507462686567,123.0,1.9,1.14,OpenAI,False,Go-to-Market & Sales
+JavaScript,0.0374414976599064,0.05472636815920398,44.0,1.7,1.46,OpenAI,False,Programming Languages
+Red Teaming,0.015600624024960999,0.03233830845771144,26.0,1.7,2.07,OpenAI,False,AI Safety & Evaluation
+Commissioning,0.0234009360374415,0.03980099502487562,32.0,1.6,1.7,OpenAI,False,Data Center & Facilities
+Mentorship,0.10452418096723869,0.1181592039800995,95.0,1.4,1.13,OpenAI,False,Leadership & Collaboration
+Data Center Design & Construction,0.0358814352574103,0.048507462686567165,39.0,1.3,1.35,OpenAI,False,Data Center & Facilities
+Electrical Engineering,0.0093603744149766,0.021144278606965175,17.0,1.2,2.26,OpenAI,False,Data Center & Facilities
+Regulatory & Compliance,0.08268330733229329,0.0945273631840796,76.0,1.2,1.14,OpenAI,False,"Finance, Legal & Operations"
+Thermal & Power,0.0265210608424337,0.03855721393034826,31.0,1.2,1.45,OpenAI,False,Hardware & Accelerators
+User Research,0.0093603744149766,0.021144278606965175,17.0,1.2,2.26,OpenAI,False,Product & Design
+Causal Inference & Experimentation,0.12636505460218408,0.13557213930348258,109.0,0.9,1.07,OpenAI,False,AI/ML Methods
+English,0.0358814352574103,0.04477611940298507,36.0,0.9,1.25,OpenAI,False,Spoken Languages
+Solutions Architecture / Pre-sales,0.0873634945397816,0.09577114427860696,77.0,0.8,1.1,OpenAI,False,Go-to-Market & Sales
+AI Safety,0.0514820592823713,0.05721393034825871,46.0,0.6,1.11,OpenAI,False,AI Safety & Evaluation
+ASIC / SoC Design,0.0187207488299532,0.024875621890547265,20.0,0.6,1.33,OpenAI,False,Hardware & Accelerators
+"Accounting (GAAP, close)",0.0483619344773791,0.05472636815920398,44.0,0.6,1.13,OpenAI,False,"Finance, Legal & Operations"
+Marketing,0.078003120124805,0.08208955223880597,66.0,0.4,1.05,OpenAI,False,Go-to-Market & Sales
+Backend Development,0.06708268330733229,0.06965174129353234,56.0,0.3,1.04,OpenAI,False,"Web, Mobile & APIs"
+Python,0.14508580343213728,0.1480099502487562,119.0,0.3,1.02,OpenAI,False,Programming Languages
+RLHF / Post-training,0.0265210608424337,0.028606965174129355,23.0,0.2,1.08,OpenAI,False,LLM & Generative AI
+Robotics,0.031201248049921998,0.033582089552238806,27.0,0.2,1.08,OpenAI,False,AI/ML Methods
+"Security Compliance (SOC 2, ISO, FedRAMP)",0.0202808112324493,0.022388059701492536,18.0,0.2,1.1,OpenAI,False,Security & Compliance
+Threat Detection & Response,0.0327613104524181,0.033582089552238806,27.0,0.1,1.03,OpenAI,False,Security & Compliance
+CI/CD,0.0187207488299532,0.018656716417910446,15.0,-0.0,1.0,OpenAI,False,Infrastructure & DevOps
+Frontend Development,0.0374414976599064,0.03731343283582089,30.0,-0.0,1.0,OpenAI,False,"Web, Mobile & APIs"
+Recruiting & People Ops,0.1060842433697348,0.10572139303482588,85.0,-0.0,1.0,OpenAI,False,"Finance, Legal & Operations"
+Government & Public Sector,0.0374414976599064,0.03482587064676617,28.0,-0.3,0.93,OpenAI,False,"Finance, Legal & Operations"
+TypeScript,0.028081123244929798,0.024875621890547265,20.0,-0.3,0.89,OpenAI,False,Programming Languages
+Enterprise Sales,0.054602184087363496,0.05099502487562189,41.0,-0.4,0.93,OpenAI,False,Go-to-Market & Sales
+Threat Modeling,0.0249609984399376,0.021144278606965175,17.0,-0.4,0.85,OpenAI,False,Security & Compliance
+People Management,0.0686427457098284,0.06343283582089553,51.0,-0.5,0.92,OpenAI,False,Leadership & Collaboration
+Tax,0.054602184087363496,0.04975124378109453,40.0,-0.5,0.91,OpenAI,False,"Finance, Legal & Operations"
+Large Language Models,0.14508580343213728,0.13930348258706468,112.0,-0.6,0.96,OpenAI,False,LLM & Generative AI
+Statistics,0.0249609984399376,0.018656716417910446,15.0,-0.6,0.75,OpenAI,False,AI/ML Methods
+Financial Planning & Analysis,0.0405616224648986,0.033582089552238806,27.0,-0.7,0.83,OpenAI,False,"Finance, Legal & Operations"
+Full-stack Development,0.0452418096723869,0.03731343283582089,30.0,-0.8,0.82,OpenAI,False,"Web, Mobile & APIs"
+Pipeline & Forecasting,0.07020280811232449,0.06218905472636816,50.0,-0.8,0.89,OpenAI,False,Go-to-Market & Sales
+Firmware & Embedded,0.0358814352574103,0.02736318407960199,22.0,-0.9,0.76,OpenAI,False,Hardware & Accelerators
+Generative AI,0.0358814352574103,0.024875621890547265,20.0,-1.1,0.69,OpenAI,False,LLM & Generative AI
+Technical Leadership,0.07644305772230889,0.06592039800995025,53.0,-1.1,0.86,OpenAI,False,Leadership & Collaboration
+Trust & Safety,0.07956318252730109,0.06840796019900497,55.0,-1.1,0.86,OpenAI,False,AI Safety & Evaluation
+SQL,0.07956318252730109,0.06716417910447761,54.0,-1.2,0.84,OpenAI,False,Programming Languages
+Data Pipelines / ETL,0.0514820592823713,0.03731343283582089,30.0,-1.4,0.72,OpenAI,False,Data Engineering & Analytics
+Procurement & Vendor Management,0.11076443057722309,0.09701492537313433,78.0,-1.4,0.88,OpenAI,False,"Finance, Legal & Operations"
+SaaS / B2B,0.1294851794071763,0.11442786069651742,92.0,-1.5,0.88,OpenAI,False,Go-to-Market & Sales
+Observability,0.09828393135725429,0.08208955223880597,66.0,-1.6,0.84,OpenAI,False,Infrastructure & DevOps
+"CRM (Salesforce, HubSpot)",0.046801872074883,0.029850746268656716,24.0,-1.7,0.64,OpenAI,False,Go-to-Market & Sales
+"ERP Systems (NetSuite, Oracle, Workday)",0.0452418096723869,0.028606965174129355,23.0,-1.7,0.63,OpenAI,False,"Finance, Legal & Operations"
+Performance Optimization,0.0390015600624025,0.022388059701492536,18.0,-1.7,0.57,OpenAI,False,HPC & Distributed Systems
+Distributed Systems,0.08580343213728549,0.06592039800995025,53.0,-2.0,0.77,OpenAI,False,HPC & Distributed Systems
+Go,0.0483619344773791,0.028606965174129355,23.0,-2.0,0.59,OpenAI,False,Programming Languages
+Operating Systems,0.0499219968798752,0.028606965174129355,23.0,-2.1,0.57,OpenAI,False,HPC & Distributed Systems
+Inference & Serving,0.057722308892355696,0.036069651741293535,29.0,-2.2,0.62,OpenAI,False,LLM & Generative AI
+Audit & SOX,0.07020280811232449,0.0472636815920398,38.0,-2.3,0.67,OpenAI,False,"Finance, Legal & Operations"
+UX / Product Design,0.0904836193447738,0.06716417910447761,54.0,-2.3,0.74,OpenAI,False,Product & Design
+Model Evaluation,0.0748829953198128,0.0472636815920398,38.0,-2.8,0.63,OpenAI,False,AI Safety & Evaluation
+BI & Dashboards,0.0842433697347894,0.05223880597014925,42.0,-3.2,0.62,OpenAI,False,Data Engineering & Analytics
+Data Analysis,0.1310452418096724,0.09701492537313433,78.0,-3.4,0.74,OpenAI,False,Data Engineering & Analytics
+GPU,0.056162246489859596,0.022388059701492536,18.0,-3.4,0.4,OpenAI,False,Hardware & Accelerators
+Customer Success,0.1357254290171607,0.10074626865671642,81.0,-3.5,0.74,OpenAI,False,Go-to-Market & Sales
+Go-to-Market Strategy,0.3213728549141966,0.2835820895522388,228.0,-3.8,0.88,OpenAI,False,Go-to-Market & Sales
+Metrics & KPIs,0.07020280811232449,0.03233830845771144,26.0,-3.8,0.46,OpenAI,False,Product & Design
+Machine Learning,0.1419656786271451,0.10199004975124377,82.0,-4.0,0.72,OpenAI,False,AI/ML Methods
+Strategy & Operations,0.1934477379095164,0.1480099502487562,119.0,-4.5,0.77,OpenAI,False,"Finance, Legal & Operations"
+Program & Project Management,0.1544461778471139,0.10572139303482588,85.0,-4.9,0.68,OpenAI,False,"Finance, Legal & Operations"
+Networking,0.10140405616224649,0.04477611940298507,36.0,-5.7,0.44,OpenAI,False,Infrastructure & DevOps
+Communication Skills,0.24648985959438377,0.1865671641791045,150.0,-6.0,0.76,OpenAI,False,Leadership & Collaboration
+Stakeholder Management,0.30265210608424337,0.23880597014925373,192.0,-6.4,0.79,OpenAI,False,Leadership & Collaboration
+Startup / Ambiguity,0.7035881435257411,0.6119402985074627,492.0,-9.2,0.87,OpenAI,False,Leadership & Collaboration
+Cross-functional Collaboration,0.5335413416536662,0.3370646766169154,271.0,-19.6,0.63,OpenAI,False,Leadership & Collaboration

@@ -1,212 +1,212 @@
 {
   "anthropic_open": {
     "model": "ensemble",
-    "mase": 5.685,
-    "naive_mase": 6.047,
-    "skill_vs_naive": 0.06,
-    "mean_bias_h8": 46.1,
+    "mase": 4.75,
+    "naive_mase": 5.738,
+    "skill_vs_naive": 0.172,
+    "mean_bias_h8": 37.8,
     "arima_order": [
       2,
       1,
       2
     ],
-    "n_weeks": 134,
+    "n_weeks": 135,
     "seasonal": false
   },
   "openai_open": {
     "model": "drift",
-    "mase": 2.093,
-    "naive_mase": 3.037,
-    "skill_vs_naive": 0.311,
-    "mean_bias_h8": 5.5,
+    "mase": 2.101,
+    "naive_mase": 3.121,
+    "skill_vs_naive": 0.327,
+    "mean_bias_h8": 6.7,
     "arima_order": [
       0,
       1,
       0
     ],
-    "n_weeks": 38,
+    "n_weeks": 39,
     "seasonal": false
   },
   "google_open": {
     "model": "snaive",
-    "mase": 3.073,
-    "naive_mase": 3.925,
-    "skill_vs_naive": 0.217,
-    "mean_bias_h8": 35.9,
+    "mase": 3.288,
+    "naive_mase": 4.116,
+    "skill_vs_naive": 0.201,
+    "mean_bias_h8": 26.0,
     "arima_order": [
       1,
       1,
       0
     ],
-    "n_weeks": 181,
+    "n_weeks": 182,
     "seasonal": true
   },
   "anthropic_open_gtm": {
     "model": "arima",
-    "mase": 3.964,
-    "naive_mase": 4.154,
-    "skill_vs_naive": 0.046,
-    "mean_bias_h8": 56.7,
+    "mase": 3.915,
+    "naive_mase": 4.109,
+    "skill_vs_naive": 0.047,
+    "mean_bias_h8": 55.8,
     "arima_order": [
       0,
       1,
       2
     ],
-    "n_weeks": 38,
+    "n_weeks": 39,
     "seasonal": false
   },
   "anthropic_open_research": {
     "model": "naive",
-    "mase": 2.195,
-    "naive_mase": 2.195,
+    "mase": 2.127,
+    "naive_mase": 2.127,
     "skill_vs_naive": 0.0,
-    "mean_bias_h8": 5.3,
+    "mean_bias_h8": 4.8,
     "arima_order": [
       1,
       1,
       0
     ],
-    "n_weeks": 38,
+    "n_weeks": 39,
     "seasonal": false
   },
   "anthropic_open_product": {
     "model": "ets",
-    "mase": 3.233,
-    "naive_mase": 3.919,
-    "skill_vs_naive": 0.175,
-    "mean_bias_h8": 9.6,
+    "mase": 3.319,
+    "naive_mase": 3.792,
+    "skill_vs_naive": 0.125,
+    "mean_bias_h8": 8.3,
     "arima_order": [
       0,
       1,
       0
     ],
-    "n_weeks": 38,
+    "n_weeks": 39,
     "seasonal": false
   },
   "anthropic_open_compute": {
     "model": "arima",
-    "mase": 4.949,
-    "naive_mase": 4.949,
+    "mase": 4.883,
+    "naive_mase": 4.883,
     "skill_vs_naive": 0.0,
-    "mean_bias_h8": 10.9,
+    "mean_bias_h8": 9.1,
     "arima_order": [
       0,
       1,
       0
     ],
-    "n_weeks": 38,
+    "n_weeks": 39,
     "seasonal": false
   },
   "anthropic_open_corporate": {
     "model": "drift",
-    "mase": 3.4,
-    "naive_mase": 3.658,
-    "skill_vs_naive": 0.071,
-    "mean_bias_h8": 28.1,
+    "mase": 3.342,
+    "naive_mase": 3.496,
+    "skill_vs_naive": 0.044,
+    "mean_bias_h8": 25.4,
     "arima_order": [
       2,
       1,
       2
     ],
-    "n_weeks": 38,
+    "n_weeks": 39,
     "seasonal": false
   },
   "openai_open_gtm": {
     "model": "drift",
-    "mase": 3.903,
-    "naive_mase": 4.619,
-    "skill_vs_naive": 0.155,
-    "mean_bias_h8": 25.1,
+    "mase": 3.895,
+    "naive_mase": 4.659,
+    "skill_vs_naive": 0.164,
+    "mean_bias_h8": 26.2,
     "arima_order": [
       0,
       1,
       2
     ],
-    "n_weeks": 38,
+    "n_weeks": 39,
     "seasonal": false
   },
   "openai_open_research": {
     "model": "ma4",
-    "mase": 2.407,
-    "naive_mase": 2.501,
-    "skill_vs_naive": 0.038,
-    "mean_bias_h8": -2.8,
+    "mase": 2.592,
+    "naive_mase": 2.704,
+    "skill_vs_naive": 0.042,
+    "mean_bias_h8": -1.9,
     "arima_order": [
       0,
       1,
       0
     ],
-    "n_weeks": 38,
+    "n_weeks": 39,
     "seasonal": false
   },
   "openai_open_product": {
     "model": "drift",
-    "mase": 3.113,
-    "naive_mase": 3.581,
-    "skill_vs_naive": 0.131,
-    "mean_bias_h8": 9.6,
+    "mase": 3.036,
+    "naive_mase": 3.559,
+    "skill_vs_naive": 0.147,
+    "mean_bias_h8": 8.2,
     "arima_order": [
       0,
       1,
       0
     ],
-    "n_weeks": 38,
+    "n_weeks": 39,
     "seasonal": false
   },
   "openai_open_compute": {
     "model": "ensemble",
-    "mase": 3.013,
-    "naive_mase": 3.197,
-    "skill_vs_naive": 0.058,
-    "mean_bias_h8": -5.6,
+    "mase": 3.037,
+    "naive_mase": 3.21,
+    "skill_vs_naive": 0.054,
+    "mean_bias_h8": -6.1,
     "arima_order": [
       0,
       1,
       1
     ],
-    "n_weeks": 38,
+    "n_weeks": 39,
     "seasonal": false
   },
   "openai_open_corporate": {
     "model": "arima",
-    "mase": 1.01,
-    "naive_mase": 1.115,
-    "skill_vs_naive": 0.094,
-    "mean_bias_h8": -3.1,
+    "mase": 0.954,
+    "naive_mase": 1.118,
+    "skill_vs_naive": 0.147,
+    "mean_bias_h8": -2.8,
     "arima_order": [
       2,
       1,
       1
     ],
-    "n_weeks": 38,
+    "n_weeks": 39,
     "seasonal": false
   },
   "anthropic_new": {
     "model": "ma4",
-    "mase": 1.401,
-    "naive_mase": 1.551,
-    "skill_vs_naive": 0.096,
-    "mean_bias_h8": -4.0,
+    "mase": 1.382,
+    "naive_mase": 1.546,
+    "skill_vs_naive": 0.106,
+    "mean_bias_h8": -1.4,
     "arima_order": [
       0,
       1,
       1
     ],
-    "n_weeks": 37,
+    "n_weeks": 38,
     "seasonal": false
   },
   "openai_new": {
-    "model": "arima",
-    "mase": 0.592,
-    "naive_mase": 0.753,
-    "skill_vs_naive": 0.213,
-    "mean_bias_h8": 3.7,
+    "model": "ets",
+    "mase": 0.608,
+    "naive_mase": 0.769,
+    "skill_vs_naive": 0.21,
+    "mean_bias_h8": -1.5,
     "arima_order": [
       0,
       1,
       1
     ],
-    "n_weeks": 37,
+    "n_weeks": 38,
     "seasonal": false
   },
   "nvidia_reqs": {
