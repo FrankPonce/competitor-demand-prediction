@@ -29,10 +29,10 @@
   },
   "google_open": {
     "model": "snaive",
-    "mase": 3.288,
-    "naive_mase": 4.116,
-    "skill_vs_naive": 0.201,
-    "mean_bias_h8": 26.0,
+    "mase": 3.277,
+    "naive_mase": 4.106,
+    "skill_vs_naive": 0.202,
+    "mean_bias_h8": 28.2,
     "arima_order": [
       1,
       1,
@@ -197,10 +197,10 @@
   },
   "openai_new": {
     "model": "ets",
-    "mase": 0.608,
+    "mase": 0.609,
     "naive_mase": 0.769,
-    "skill_vs_naive": 0.21,
-    "mean_bias_h8": -1.5,
+    "skill_vs_naive": 0.208,
+    "mean_bias_h8": -1.6,
     "arima_order": [
       0,
       1,

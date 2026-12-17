@@ -31,19 +31,19 @@
    "distinctive_skills": [
     [
      "AI Safety",
-     4.6
-    ],
-    [
-     "Audit & SOX",
      4.3
     ],
     [
+     "Audit & SOX",
+     3.6
+    ],
+    [
      "Model Context Protocol",
-     3.4
+     3.2
     ],
     [
      "Reinforcement Learning",
-     3.2
+     3.1
     ]
    ],
    "top_hubs": [
@@ -62,7 +62,7 @@
    ],
    "nearest_peer": [
     "OpenAI",
-    0.9855
+    0.9944
    ],
    "recent_models": [
     [
@@ -117,7 +117,7 @@
     "confidence": "likely",
     "open_roles": 71,
     "share_of_open": 0.099,
-    "lift_vs_peers": 4.55,
+    "lift_vs_peers": 4.46,
     "new_13w": 65,
     "prior_13w": 64,
     "growth": 1.02,
@@ -192,7 +192,7 @@
      "3.8× the share at the other three companies",
      "21 new in the last 13 weeks vs 12 in the 13 weeks before"
     ],
-    "strength": 285.4
+    "strength": 285.66
    },
    {
     "key_fact": "13 open roles",
@@ -207,7 +207,7 @@
     "confidence": "watch",
     "open_roles": 13,
     "share_of_open": 0.018,
-    "lift_vs_peers": 1.26,
+    "lift_vs_peers": 1.17,
     "new_13w": 16,
     "prior_13w": 13,
     "growth": 1.23,
@@ -234,10 +234,10 @@
     "corroboration": [],
     "signal": [
      "13 open roles (2% of Anthropic's open postings)",
-     "1.3× the share at the other three companies",
+     "1.2× the share at the other three companies",
      "16 new in the last 13 weeks vs 13 in the 13 weeks before"
     ],
-    "strength": 32.36
+    "strength": 30.03
    }
   ],
   "expansions": [
@@ -477,7 +477,7 @@
    "distinctive_skills": [
     [
      "Causal Inference & Experimentation",
-     4.8
+     4.4
     ],
     [
      "LLM APIs",
@@ -489,7 +489,7 @@
     ],
     [
      "RLHF / Post-training",
-     2.8
+     2.5
     ]
    ],
    "top_hubs": [
@@ -508,7 +508,7 @@
    ],
    "nearest_peer": [
     "Anthropic",
-    0.9855
+    0.9944
    ],
    "recent_models": [
     [
@@ -531,12 +531,12 @@
     "change_pct": 127,
     "source": "EPO Open Patent Services (publications naming the company as applicant)",
     "recent_patent_titles": [
+     "Contextual chat",
+     "Multi-modal interactions and site-specific instructions for local browser agent",
+     "Self-constructing ai agent harness for orchestrating and executing tasks in a native computing environment",
      "Content-based foveated image capture system",
      "Application programming interface for tool call chaining with generative response engine",
-     "System and method for distilling a teacher machine learning (ml) model to generate a distillation model",
-     "Intermediate conformance layer for a generative response engine",
-     "Dynamic fine-grained source attribution for ai-generated content",
-     "System and method for providing structured terminal data to an ai model for automated software development"
+     "System and method for distilling a teacher machine learning (ml) model to generate a distillation model"
     ]
    },
    "funding": []
@@ -574,9 +574,9 @@
     ],
     "examples": [
      "Account Director, Large Enterprise",
-     "Account Director, Digital Native Enterprise",
-     "Account Director, Large Enterprise (Philippines)",
-     "Account Director, Digital Natives"
+     "Account Director, Cyber",
+     "Account Director, Large Enterprise | France",
+     "Account Director, Strategics - Korea"
     ],
     "corroboration": [
      {
@@ -603,7 +603,7 @@
      "1.8× the share at the other three companies",
      "295 new in the last 13 weeks vs 194 in the 13 weeks before"
     ],
-    "strength": 716.98
+    "strength": 717.66
    },
    {
     "key_fact": "65 open roles, 12.9× the share at peers",
@@ -725,7 +725,7 @@
     "strength": 239.26
    },
    {
-    "key_fact": "53 open roles, 2.2× the share at peers",
+    "key_fact": "53 open roles, 2.1× the share at peers",
     "concentrated_in": [
      "San Francisco"
     ],
@@ -735,7 +735,7 @@
     "confidence": "confirmed",
     "open_roles": 53,
     "share_of_open": 0.059,
-    "lift_vs_peers": 2.18,
+    "lift_vs_peers": 2.15,
     "new_13w": 48,
     "prior_13w": 43,
     "growth": 1.12,
@@ -781,10 +781,10 @@
     ],
     "signal": [
      "53 open roles (6% of OpenAI's open postings)",
-     "2.2× the share at the other three companies",
+     "2.1× the share at the other three companies",
      "48 new in the last 13 weeks vs 43 in the 13 weeks before"
     ],
-    "strength": 129.04
+    "strength": 126.94
    }
   ],
   "expansions": [
@@ -1035,15 +1035,15 @@
     ],
     [
      "Networking Hardware (InfiniBand, Ethernet)",
-     6.9
+     6.4
     ],
     [
      "Computer Architecture",
-     5.8
+     6.1
     ],
     [
      "Deep Learning",
-     5.7
+     5.9
     ]
    ],
    "top_hubs": [
@@ -1062,7 +1062,7 @@
    ],
    "nearest_peer": [
     "Google",
-    0.5523
+    0.5651
    ],
    "recent_models": [
     [
@@ -1093,9 +1093,9 @@
      "Product space partitioning for quantum circuit simulation",
      "End-to-end multi-modal planning for machine control",
      "Processor performance limiting using frequency ceiling",
-     "Unified engine for development artifact processing",
      "Efficient multi-camera tokenization with triplanes for end-to-end driving",
-     "Reel-to-reel process for manufacturing optical fiber bundles"
+     "Reel-to-reel process for manufacturing optical fiber bundles",
+     "Unified engine for development artifact processing"
     ]
    },
    "funding": []
@@ -1112,7 +1112,7 @@
     "confidence": "confirmed",
     "open_roles": 227,
     "share_of_open": 0.085,
-    "lift_vs_peers": 5.23,
+    "lift_vs_peers": 5.82,
     "new_13w": 198,
     "prior_13w": 28,
     "growth": 7.07,
@@ -1158,7 +1158,7 @@
     ],
     "signal": [
      "227 open roles (9% of NVIDIA's open postings)",
-     "5.2× the share at the other three companies",
+     "5.8× the share at the other three companies",
      "198 new in the last 13 weeks vs 28 in the 13 weeks before"
     ],
     "strength": 2724
@@ -1174,7 +1174,7 @@
     "confidence": "likely",
     "open_roles": 111,
     "share_of_open": 0.042,
-    "lift_vs_peers": 12.79,
+    "lift_vs_peers": 14.64,
     "new_13w": 107,
     "prior_13w": 3,
     "growth": 35.67,
@@ -1201,7 +1201,7 @@
     "corroboration": [],
     "signal": [
      "111 open roles (4% of NVIDIA's open postings)",
-     "12.8× the share at the other three companies",
+     "14.6× the share at the other three companies",
      "107 new in the last 13 weeks vs 3 in the 13 weeks before"
     ],
     "strength": 1332
@@ -1217,7 +1217,7 @@
     "confidence": "confirmed",
     "open_roles": 65,
     "share_of_open": 0.024,
-    "lift_vs_peers": 3.75,
+    "lift_vs_peers": 3.33,
     "new_13w": 60,
     "prior_13w": 4,
     "growth": 15.0,
@@ -1263,10 +1263,10 @@
     ],
     "signal": [
      "65 open roles (2% of NVIDIA's open postings)",
-     "3.7× the share at the other three companies",
+     "3.3× the share at the other three companies",
      "60 new in the last 13 weeks vs 4 in the 13 weeks before"
     ],
-    "strength": 1168.68
+    "strength": 1040.52
    },
    {
     "key_fact": "24 → 319 new roles per 13 weeks (13.3×)",
@@ -1298,10 +1298,10 @@
      ]
     ],
     "examples": [
-     "Senior Solutions Architect - Generative AI",
      "Senior Solutions Architect, Agent Infrastructure and Security",
+     "Senior Solutions Architect - Generative AI",
      "Senior Solutions Architect, AI Performance Engineering",
-     "Senior Solutions Architect, AI Infrastructure"
+     "Senior Solutions Architect, Open Models"
     ],
     "corroboration": [
      {
@@ -1328,7 +1328,7 @@
      "0.5× the share at the other three companies",
      "319 new in the last 13 weeks vs 24 in the 13 weeks before"
     ],
-    "strength": 508.9
+    "strength": 509.72
    }
   ],
   "expansions": []
@@ -1341,12 +1341,12 @@
    "size": {
     "metric": "Google open roles",
     "week": "2026-12-14",
-    "value": 2705.0
+    "value": 2755.5
    },
-   "postings_analysed": 842,
-   "change_6m_pct": -24,
-   "forecast_next_8_weeks_pct": 50,
-   "technical_share_pct": 40,
+   "postings_analysed": 846,
+   "change_6m_pct": -23,
+   "forecast_next_8_weeks_pct": 49,
+   "technical_share_pct": 41,
    "pay_mid_usd": null,
    "top_roles": [
     [
@@ -1355,7 +1355,7 @@
     ],
     [
      "Infrastructure & SRE",
-     14
+     13
     ],
     [
      "Software Engineering",
@@ -1365,38 +1365,38 @@
    "distinctive_skills": [
     [
      "Natural Language Processing",
-     7.6
-    ],
-    [
-     "Java",
-     5.5
-    ],
-    [
-     "Google Cloud",
-     5.2
+     8.0
     ],
     [
      "Ranking & Search",
-     5.1
+     5.4
+    ],
+    [
+     "Java",
+     4.8
+    ],
+    [
+     "Generative AI",
+     4.7
     ]
    ],
    "top_hubs": [
     [
      "Singapore",
-     7
+     8
     ],
     [
      "Tokyo",
      7
     ],
     [
-     "Bangalore",
+     "New York",
      6
     ]
    ],
    "nearest_peer": [
     "OpenAI",
-    0.5819
+    0.6311
    ],
    "recent_models": [
     [
@@ -1424,92 +1424,95 @@
     "change_pct": -18,
     "source": "EPO Open Patent Services (publications naming the company as applicant)",
     "recent_patent_titles": [
+     "Multi-cloud resource authorization",
      "Attention direction for conversational visual reasoning in sequence processing neural networks",
      "Ai-powered system for automated collaborative document review",
      "Entity retrieval for sequence processing neural network-based automatic speech recognition contextualization",
-     "Efficient preparation of non-clifford quantum states via cultivation",
      "Version control when writing data from in-memory structure to disk in a database",
-     "Batching-aware load balancing mechanism for distributed machine-learning inference workloads"
+     "Efficient preparation of non-clifford quantum states via cultivation"
     ]
    },
    "funding": []
   },
   "claims": [
    {
-    "key_fact": "38 open roles, 4.9× the share at peers",
+    "key_fact": "37 open roles, 4.7× the share at peers",
     "concentrated_in": [
-     "Haifa",
-     "Tel Aviv"
+     "Tel Aviv",
+     "Haifa"
     ],
     "id": "chips",
     "label": "Designing its own chips",
     "reading": "Chip-design and verification roles mean in-house silicon, which cuts dependence on GPU suppliers.",
     "confidence": "likely",
-    "open_roles": 38,
-    "share_of_open": 0.045,
-    "lift_vs_peers": 4.87,
+    "open_roles": 37,
+    "share_of_open": 0.044,
+    "lift_vs_peers": 4.72,
     "new_13w": null,
     "prior_13w": null,
     "growth": null,
     "cities": [
      [
-      "Haifa",
-      24
-     ],
-     [
       "Tel Aviv",
-      23
+      19
      ],
      [
-      "Taipei",
-      5
+      "Haifa",
+      19
+     ],
+     [
+      "Bangalore",
+      6
      ]
     ],
     "examples": [
-     "Silicon Test and DFT Engineer, Google Cloud",
-     "Silicon SoC RTL Design Lead, Google Cloud",
-     "Silicon Manufacturing Intern, 2027",
-     "IP Design Verification Lead, Google Cloud"
+     "Senior Silicon DFT Lead, Google Cloud",
+     "Senior Silicon Design Verification Engineer",
+     "Staff Software Engineer, Machine Learning, TPU Workload Optimization",
+     "Senior SoC Formal Verification Engineer, Google Cloud"
     ],
     "corroboration": [],
     "signal": [
-     "38 open roles (5% of Google's open postings)",
-     "4.9× the share at the other three companies"
+     "37 open roles (4% of Google's open postings)",
+     "4.7× the share at the other three companies"
     ],
-    "strength": 243.2
+    "strength": 236.8
    },
    {
-    "key_fact": "19 open roles, 1.9× the share at peers",
-    "concentrated_in": [],
+    "key_fact": "21 open roles, 2.1× the share at peers",
+    "concentrated_in": [
+     "New York",
+     "Council Bluffs"
+    ],
     "id": "dc_build",
     "label": "Building its own data centers",
     "reading": "Power, cooling, construction and site roles mean the company is building or running its own compute sites instead of only renting cloud capacity.",
     "confidence": "confirmed",
-    "open_roles": 19,
-    "share_of_open": 0.023,
-    "lift_vs_peers": 1.92,
+    "open_roles": 21,
+    "share_of_open": 0.025,
+    "lift_vs_peers": 2.11,
     "new_13w": null,
     "prior_13w": null,
     "growth": null,
     "cities": [
      [
-      "Austin",
-      3
+      "New York",
+      5
      ],
      [
-      "Sydney NSW",
-      2
+      "Council Bluffs",
+      5
      ],
      [
-      "Thornton",
-      2
+      "Atlanta",
+      4
      ]
     ],
     "examples": [
+     "Technical Program Manager, Electrical Commissioning Lead",
+     "Technical Program Manager, Data Center Construction/Projects",
      "Data Center Technician, Global Server Operations",
-     "Data Center Technician, Data Center Server Operations",
-     "Data Center Operations Management, APAC",
-     "Electrical Facilities Engineer, Data Center Operations"
+     "Data Center Technician, Data Center Server Operations"
     ],
     "corroboration": [
      {
@@ -1520,10 +1523,10 @@
      }
     ],
     "signal": [
-     "19 open roles (2% of Google's open postings)",
-     "1.9× the share at the other three companies"
+     "21 open roles (2% of Google's open postings)",
+     "2.1× the share at the other three companies"
     ],
-    "strength": 58.42
+    "strength": 71.03
    },
    {
     "key_fact": "15 open roles",
@@ -1545,7 +1548,7 @@
     "cities": [
      [
       "Washington",
-      4
+      5
      ],
      [
       "Reston",
@@ -1553,14 +1556,14 @@
      ],
      [
       "Sao Paulo",
-      3
+      4
      ]
     ],
     "examples": [
      "Government Affairs and Public Policy Manager",
-     "State Attorneys General Strategic Engagement Lead, Government Affairs and Public Policy",
-     "Director, Government Affairs and Public Policy, YouTube Product Public Policy",
-     "Industry Manager, Telco, Entertainment, Media, Government, Large Customer Sales"
+     "Senior Software Engineer, AI/ML, Technical Delivery, Google Public Sector",
+     "Director, Customer Engineering SLED, Google Public Sector",
+     "Customer Engineering Manager, SLED, Central, Google Public Sector"
     ],
     "corroboration": [
      {
@@ -1574,7 +1577,7 @@
      "15 open roles (2% of Google's open postings)",
      "1.4× the share at the other three companies"
     ],
-    "strength": 32.72
+    "strength": 32.57
    }
   ],
   "expansions": []
